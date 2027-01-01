@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T13:36:07.779Z",
+  "lastSyncedAt": "2027-01-01T14:36:01.311Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 37,
+  "totalArticles": 38,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1755,6 +1755,53 @@
         "Jumlah Shade": "Total 12 shade pilihan",
         "Finish": "Velvet Matte dan Soft Ombre",
         "Kelebihan": "Multifungsi, tahan lama, tidak patchy"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "mop-beauty-foundation",
+      "title": "Review MOP Beauty di Jakarta X Beauty: Worth It?",
+      "productName": "MOP Beauty Foundation",
+      "brand": "MOP Beauty",
+      "category": "makeup",
+      "priceIdr": 150000,
+      "priceLabel": "~Rp 150 rb",
+      "score": 9.2,
+      "verdictBadge": "Wajib Dicoba",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-12-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1vUg6YQsCCo",
+      "youtubeTitle": "JAKARTA X BEAUTYY MOP DPT AWARDSS!!!",
+      "image": "mop-beauty-foundation.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: MOP Beauty Foundation",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMOP%2520Beauty%2520Foundation&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_mopbeautyfou",
+      "subId": "webapp_tasyafarasya_makeup_mopbeautyfou",
+      "tldr": "MOP Beauty Foundation menawarkan coverage optimal dan hasil akhir memukau sepanjang hari. Sangat worth it untuk penggemar makeup flawless.",
+      "highlights": [
+        "Memiliki coverage tinggi yang menutupi ketidaksempurnaan wajah dengan sempurna",
+        "Tahan lama digunakan seharian penuh bahkan dalam aktivitas padat di event",
+        "Formula ringan dan nyaman di kulit tanpa terasa berat",
+        "Dipamerkan secara meriah dalam ajang kecantikan bergengsi Jakarta X Beauty",
+        "Mendapat banyak ulasan positif dari beauty enthusiast dan selebgram"
+      ],
+      "pros": [
+        "Hasil akhir makeup tampak mulus dan natural",
+        "Ketahanan luar biasa untuk penggunaan seharian",
+        "Brand lokal berkualitas tinggi dengan standar internasional"
+      ],
+      "cons": [
+        "Ketersediaan produk sering cepat habis karena peminat sangat tinggi",
+        "Pilihan shade harus dicocokkan dengan teliti agar sesuai undertone"
+      ],
+      "buyIf": "Kamu mencari foundation lokal dengan performa tinggi yang tahan seharian untuk berbagai acara.",
+      "skipIf": "Kamu lebih menyukai produk complexion dengan coverage tipis atau sheer finish.",
+      "specs": {
+        "Brand": "MOP Beauty",
+        "Kategori": "Makeup",
+        "Jenis Produk": "Foundation",
+        "Keunggulan": "Long-lasting dan high coverage"
       },
       "featured": false,
       "status": "publish"

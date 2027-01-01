@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T13:36:05.631Z",
-  "lastResult": "published:mother-of-pearl-bloom-maximum-intensity-pigment-blusher-tender",
+  "lastRunAt": "2027-01-01T14:35:57.961Z",
+  "lastResult": "published:mop-beauty-foundation",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -42,7 +42,8 @@
     "DQvpGv_MI4k",
     "KEXPB4JOLHA",
     "P9oAvPocHQg",
-    "YXdcdPgMRQ8"
+    "YXdcdPgMRQ8",
+    "1vUg6YQsCCo"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -462,6 +463,12 @@
       "title": "REKAP KEGIATAN TASYA FARASYA DI BULAN JANUARI",
       "reason": "no_beauty_product_signal",
       "at": "2027-01-01T12:36:13.222Z"
+    },
+    {
+      "videoId": "nWY3NWwsI1I",
+      "title": "LAST DAY JXB LANJUT ZUMBA SAMA KEANU NAGITA & RACHEL VENNYA",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T14:35:52.879Z"
     }
   ],
   "videos": [
@@ -1420,11 +1427,11 @@
     {
       "videoId": "1vUg6YQsCCo",
       "title": "JAKARTA X BEAUTYY MOP DPT AWARDSS!!!",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-12-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1407,
-      "description": ""
+      "description": "thank you so much guys find me on ig @tasyafarasya"
     },
     {
       "videoId": "fxxXPSD2PJM",
@@ -6145,6 +6152,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T14:35:57.961Z",
+      "trigger": "cron",
+      "runId": "53152710349",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "mop-beauty-foundation",
+          "productName": "MOP Beauty Foundation",
+          "videoId": "1vUg6YQsCCo",
+          "videoDate": "2023-12-26",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "nWY3NWwsI1I",
+          "title": "LAST DAY JXB LANJUT ZUMBA SAMA KEANU NAGITA & RACHEL VENNYA",
+          "reason": "no_beauty_product_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T13:36:05.631Z",
       "trigger": "cron",
