@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T20:36:06.564Z",
-  "lastResult": "published:mac-cosmetics-fragrance",
+  "lastRunAt": "2027-01-01T21:36:02.607Z",
+  "lastResult": "published:azura-luminous-cushion-dan-lip-cream",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -49,7 +49,8 @@
     "TfMUeEOxa2M",
     "C8I5qfn5IzE",
     "RJjEUNZ-By0",
-    "lXX3AOpRrlY"
+    "lXX3AOpRrlY",
+    "OtIwlyMUSRs"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -661,6 +662,42 @@
       "title": "LAST DAY IN JAPAN DARI TAMAN BUNGA HIMAWARI LANJUT KE YOKOHAMA THEME PARK",
       "reason": "non_beauty_video",
       "at": "2027-01-01T20:36:01.010Z"
+    },
+    {
+      "videoId": "VWCDBdqJj8Q",
+      "title": "GALA DINNER DI JEPANG + SURPRISE VIRTUAL BU ALA IN STYLE",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T21:35:56.047Z"
+    },
+    {
+      "videoId": "C-CcHDZKtqI",
+      "title": "AKU KE JEPANG LAGIII - BARU 2 HARI UDAH KALAP BELANJA",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T21:35:56.048Z"
+    },
+    {
+      "videoId": "nbYBmkkEejs",
+      "title": "Latihan Mermaid sama Pentolan mermaid RiaRicis & Nandaarsynta - Runaway Walk with ka KimmyJayanti",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T21:35:56.048Z"
+    },
+    {
+      "videoId": "iw8BBsY5M8g",
+      "title": "TEBAK PRODUK BIO AQUA",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T21:35:56.048Z"
+    },
+    {
+      "videoId": "ce_YzwGRlrg",
+      "title": "BIOAQUA ILLEGAL?? #Talksya Eps 15 - Riyanto Owner BioAqua",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T21:35:56.048Z"
+    },
+    {
+      "videoId": "FVD36HA1rbM",
+      "title": "JEROME POLIN JADI ARAB SEHARIAN PLUS AKU NYELEM SAMPE KEDALAMAN 10M! 😱",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T21:35:56.050Z"
     }
   ],
   "videos": [
@@ -2015,11 +2052,11 @@
     {
       "videoId": "OtIwlyMUSRs",
       "title": "MAKEUP 10 MENIT REALISTIS - cuma pake 5 produk",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-08-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 541,
-      "description": ""
+      "description": "Thank you so much, guys. Find me on Instagram @tasyafarasya.\n\nYou can buy the product at https://shope.ee/4pmrN8p0ys💄😍"
     },
     {
       "videoId": "ZDvqpGECS8M",
@@ -6344,6 +6381,59 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T21:36:02.607Z",
+      "trigger": "cron",
+      "runId": "53203210741",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 6,
+      "articles": [
+        {
+          "slug": "azura-luminous-cushion-dan-lip-cream",
+          "productName": "Azura Luminous Cushion dan Lip Cream",
+          "videoId": "OtIwlyMUSRs",
+          "videoDate": "2023-08-23",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "VWCDBdqJj8Q",
+          "title": "GALA DINNER DI JEPANG + SURPRISE VIRTUAL BU ALA IN STYLE",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "C-CcHDZKtqI",
+          "title": "AKU KE JEPANG LAGIII - BARU 2 HARI UDAH KALAP BELANJA",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "nbYBmkkEejs",
+          "title": "Latihan Mermaid sama Pentolan mermaid RiaRicis & Nandaarsynta - Runaway Walk with ka KimmyJayanti",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "iw8BBsY5M8g",
+          "title": "TEBAK PRODUK BIO AQUA",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "ce_YzwGRlrg",
+          "title": "BIOAQUA ILLEGAL?? #Talksya Eps 15 - Riyanto Owner BioAqua",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "FVD36HA1rbM",
+          "title": "JEROME POLIN JADI ARAB SEHARIAN PLUS AKU NYELEM SAMPE KEDALAMAN 10M! 😱",
+          "reason": "no_beauty_product_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 6 dilewati"
+    },
     {
       "at": "2027-01-01T20:36:06.564Z",
       "trigger": "cron",

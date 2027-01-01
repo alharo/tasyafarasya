@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T20:36:09.116Z",
+  "lastSyncedAt": "2027-01-01T21:36:05.910Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 44,
+  "totalArticles": 45,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -2083,6 +2083,53 @@
         "Jenis": "Eau de Parfum",
         "Negara Asal": "Kanada",
         "Ketahanan": "6 hingga 8 jam"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "azura-luminous-cushion-dan-lip-cream",
+      "title": "Review Azura Luminous Cushion & Makeup Routine 10 Menit",
+      "productName": "Azura Luminous Cushion dan Lip Cream",
+      "brand": "Azura",
+      "category": "makeup",
+      "priceIdr": 150000,
+      "priceLabel": "~Rp 150 rb",
+      "score": 8.8,
+      "verdictBadge": "Andalan Emak-Emak",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-08-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OtIwlyMUSRs",
+      "youtubeTitle": "MAKEUP 10 MENIT REALISTIS - cuma pake 5 produk",
+      "image": "azura-luminous-cushion-dan-lip-cream.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Azura Luminous Cushion dan Lip Cream",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAzura%2520Luminous%2520Cushion&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_azuraluminou",
+      "subId": "webapp_tasyafarasya_makeup_azuraluminou",
+      "tldr": "Tutorial makeup kilat 10 menit menggunakan produk Azura yang praktis, halal, dan affordable untuk tampilan segar saat mengantar anak sekolah.",
+      "highlights": [
+        "Tutorial makeup realistis khusus ibu-ibu cepat kilat 10 menit.",
+        "Menggunakan Azura Luminous Cushion dengan coverage tinggi.",
+        "Penggunaan lip cream Azura untuk blush on dan lip tint.",
+        "Dilengkapi compact powder untuk mengunci makeup agar tidak geser.",
+        "Praktis dan mudah diaplikasikan tanpa ribet untuk aktivitas pagi."
+      ],
+      "pros": [
+        "Produk halal dan sangat ramah di kantong.",
+        "Cushion memiliki coverage tinggi dan hasil luminous segar.",
+        "Sangat efisien dan hemat waktu untuk ibu sibuk."
+      ],
+      "cons": [
+        "Perlu hati-hati saat aplikasi agar tidak berlebihan.",
+        "Beberapa shade mungkin perlu dicampur agar warnanya pas."
+      ],
+      "buyIf": "Kamu adalah ibu sibuk atau wanita pekerja yang butuh makeup kilat namun tetap terlihat segar dan natural.",
+      "skipIf": "Kamu mencari produk makeup dengan hasil akhir matte ekstrem atau punya waktu luang untuk riasan glamor.",
+      "specs": {
+        "Finish": "Luminous",
+        "Durasi Makeup": "10 Menit",
+        "Keunggulan": "Praktis dan pigmented",
+        "Kategori Produk": "Cushion dan Lip Cream"
       },
       "featured": false,
       "status": "publish"
