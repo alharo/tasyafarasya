@@ -1,0 +1,158 @@
+{
+  "channelId": "UCJCSL8IJfD4d5nunRrmrT1Q",
+  "channelHandle": "@tasyafarasya25",
+  "backfillComplete": false,
+  "lastCatalogSyncAt": "2027-01-01T06:30:00.000Z",
+  "lastRunAt": "2027-01-01T06:30:00.000Z",
+  "lastResult": "seeded:10-latest-videos",
+  "processedIds": [
+    "vyrd_dD14Pk",
+    "hmQQhTkJB9g",
+    "8N6LXtRgYP0",
+    "sA4pp9HUNfg",
+    "KCIrnRAi964",
+    "MtEbJZiO8SQ",
+    "ycovWNUJFOU",
+    "q00puUK_hJs",
+    "Q2EbL31qvTQ",
+    "MIMtI2HpKoU"
+  ],
+  "skippedIds": [],
+  "skipped": [],
+  "videos": [
+    {
+      "videoId": "vyrd_dD14Pk",
+      "title": "VLOG AMATIR - ALHAMDULILLAH AKU Menang Tiktok Award Southeast Asia!!",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "videoId": "hmQQhTkJB9g",
+      "title": "UNBOXING YSL ADVENT CALENDAR 2026",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "videoId": "8N6LXtRgYP0",
+      "title": "WE DID IT! TIKTOK AWARDS 2026! 🏆 INI UNTUK KALIAN SEMUA ❤️",
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "videoId": "sA4pp9HUNfg",
+      "title": "RAHASIA MAKEUP MUA HITS -  Dari Kuliah Psikologi Jadi MUA Hits! With FIKRI HALIM",
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "videoId": "KCIrnRAi964",
+      "title": "TALKSYA EPISODE 28 - Hipnoterapi apakah di hipnotis? With  dr.Yuliana.cht",
+      "publishedAt": "2026-09-12"
+    },
+    {
+      "videoId": "MtEbJZiO8SQ",
+      "title": "RAHASIA MAKEUP MUA HITS - BELAJAR OBRAS BULU MATA",
+      "publishedAt": "2026-09-08"
+    },
+    {
+      "videoId": "ycovWNUJFOU",
+      "title": "VLOG AMATIR - BELIIN BU ALA KADO",
+      "publishedAt": "2026-09-04"
+    },
+    {
+      "videoId": "q00puUK_hJs",
+      "title": "Keseruan 17an di Kantor - Vlog amatir",
+      "publishedAt": "2026-08-22"
+    },
+    {
+      "videoId": "Q2EbL31qvTQ",
+      "title": "YUHUUUU LESSSGOOO TOUR LAPANGAN PADEL AKUUU!!!! Alhamdulillah udh jadiii🥹🥹🥹🔥🔥🔥🔥🔥",
+      "publishedAt": "2026-05-29"
+    },
+    {
+      "videoId": "MIMtI2HpKoU",
+      "title": "AKHIRNYA TASYA FARASYA BISA HOUSE TOUR - Vlog amatir",
+      "publishedAt": "2026-05-24"
+    }
+  ],
+  "catalog": [],
+  "runLogs": [
+    {
+      "at": "2027-01-01T06:30:00.000Z",
+      "trigger": "local",
+      "runId": "initial-seed",
+      "batchTarget": 10,
+      "status": "published",
+      "publishedCount": 10,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "vlog-amatir-menang-tiktok-award-southeast-asia",
+          "productName": "Vlog Amatir: Menang TikTok Award Southeast Asia",
+          "videoId": "vyrd_dD14Pk",
+          "videoDate": "2026-12-03",
+          "category": "vlog-amatir"
+        },
+        {
+          "slug": "unboxing-ysl-advent-calendar-2026",
+          "productName": "YSL Advent Calendar 2026",
+          "videoId": "hmQQhTkJB9g",
+          "videoDate": "2026-11-30",
+          "category": "unboxing-beauty"
+        },
+        {
+          "slug": "tiktok-awards-2026-tasya-farasya",
+          "productName": "Momen TikTok Awards 2026 Tasya Farasya",
+          "videoId": "8N6LXtRgYP0",
+          "videoDate": "2026-11-18",
+          "category": "vlog-amatir"
+        },
+        {
+          "slug": "rahasia-makeup-mua-hits-fikri-halim",
+          "productName": "Rahasia Makeup MUA Hits bersama Fikri Halim",
+          "videoId": "sA4pp9HUNfg",
+          "videoDate": "2026-11-18",
+          "category": "makeup-mua"
+        },
+        {
+          "slug": "talksya-ep-28-hipnoterapi-dr-yuliana",
+          "productName": "Talksya Ep. 28: Hipnoterapi bersama dr. Yuliana.cht",
+          "videoId": "KCIrnRAi964",
+          "videoDate": "2026-09-12",
+          "category": "talksya"
+        },
+        {
+          "slug": "rahasia-makeup-mua-hits-belajar-obras-bulu-mata",
+          "productName": "Teknik Obras Bulu Mata bersama Kunsoo MUA",
+          "videoId": "MtEbJZiO8SQ",
+          "videoDate": "2026-09-08",
+          "category": "makeup-mua"
+        },
+        {
+          "slug": "vlog-amatir-beliin-bu-ala-kado",
+          "productName": "Vlog Amatir: Beliin Kado untuk Bu Ala",
+          "videoId": "ycovWNUJFOU",
+          "videoDate": "2026-09-04",
+          "category": "vlog-amatir"
+        },
+        {
+          "slug": "keseruan-17an-di-kantor-vlog-amatir",
+          "productName": "Vlog Amatir: Keseruan 17an di Kantor",
+          "videoId": "q00puUK_hJs",
+          "videoDate": "2026-08-22",
+          "category": "vlog-amatir"
+        },
+        {
+          "slug": "tour-lapangan-padel-tasya-farasya",
+          "productName": "Tour Lapangan Padel Tasya Farasya",
+          "videoId": "Q2EbL31qvTQ",
+          "videoDate": "2026-05-29",
+          "category": "tour-lifestyle"
+        },
+        {
+          "slug": "house-tour-tasya-farasya-vlog-amatir",
+          "productName": "House Tour Rumah Tasya Farasya",
+          "videoId": "MIMtI2HpKoU",
+          "videoDate": "2026-05-24",
+          "category": "tour-lifestyle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "tasyafarasya",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ringkasan video beauty, makeup MUA hits, unboxing luxury, Talksya & vlog Tasya Farasya — padat, jujur, ringan di HP (Static SEO Affiliate Pipeline)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-build.mjs",
+    "preview": "npx -y firebase-tools@latest emulators:start --only hosting",
+    "auto-article": "node scripts/auto-publish-tasyafarasya.mjs",
+    "sync-dates": "node scripts/auto-publish-tasyafarasya.mjs --sync-dates",
+    "submit-seo": "node scripts/submit-search-engines.mjs",
+    "deploy": "npm run build && npm run verify && npx -y firebase-tools@latest deploy --only hosting --project tasyafarasya --non-interactive"
+  },
+  "devDependencies": {
+    "@google/genai": "^3.12.0",
+    "esbuild": "^0.28.2",
+    "firebase": "^13.5.1",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,106 @@
+name: Hourly Tasya Farasya Auto-Article & Deploy
+run-name: ${{ github.event_name == 'workflow_dispatch' && (inputs.source == 'cron' && 'Auto Cron (Cloudflare)' || 'Manual Dispatch') || 'Hourly Tasya Farasya Auto-Article & Deploy' }}
+
+on:
+  # Penjadwalan per jam ditangani oleh Cloudflare Worker cron
+  # yang memanggil workflow_dispatch agar tidak pernah di-drop oleh scheduler GitHub Actions.
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Override jumlah artikel (1-25, kosongkan untuk pakai setting Dashboard)'
+        required: false
+        default: ''
+        type: string
+      source:
+        description: 'Sumber pemicu (manual atau cron)'
+        required: false
+        default: 'manual'
+        type: choice
+        options:
+          - manual
+          - cron
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tasyafarasya-deploy
+  cancel-in-progress: false
+
+jobs:
+  publish-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Buat artikel otomatis dari channel YouTube Tasya Farasya (sesuai setting Dashboard)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SHOPEE_AFFILIATE_ID: ${{ secrets.SHOPEE_AFFILIATE_ID }}
+          AUTO_PUBLISH_COUNT: ${{ inputs.count }}
+          AUTO_PUBLISH_SOURCE: ${{ inputs.source }}
+        run: node scripts/auto-publish-tasyafarasya.mjs
+
+      - name: Sinkronisasi artikel (CSV + Firestore + optional Sheet/OpenAPI)
+        env:
+          GOOGLE_SHEET_CSV_URL: ${{ secrets.GOOGLE_SHEET_CSV_URL }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+          SHOPEE_AFFILIATE_ID: ${{ secrets.SHOPEE_AFFILIATE_ID }}
+        run: npm run sync -- --source=auto
+
+      - name: Build halaman statis & sitemap
+        run: npm run build
+
+      - name: Verifikasi hasil build & kepatuhan Shopee
+        run: npm run verify
+
+      - name: Commit artikel & antrean terbaru
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if [ -n "$(git status --porcelain data/ src/assets/images/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ src/assets/images/
+            git commit -m "chore(auto): publish hourly Tasya Farasya video batch [skip ci]"
+            git push
+          else
+            echo "Tidak ada perubahan data/gambar baru untuk di-commit."
+          fi
+
+      - name: Deploy ke Firebase Hosting (tasyafarasya.web.app)
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+        run: |
+          if [ -z "${FIREBASE_TOKEN}" ]; then
+            echo "::warning::Secret FIREBASE_TOKEN belum diisi di repository Settings -> Secrets and variables -> Actions. Melewati langkah deploy."
+            exit 0
+          fi
+          npx -y firebase-tools@latest deploy --only hosting --project tasyafarasya --non-interactive
+
+      - name: Submit URL terbaru ke IndexNow & WebSub
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+        run: |
+          if [ -z "${FIREBASE_TOKEN}" ]; then
+            echo "Melewati submit IndexNow/WebSub karena deploy Firebase Hosting dilewati."
+            exit 0
+          fi
+          node scripts/submit-search-engines.mjs --wait-key=20 --soft

@@ -1,0 +1,509 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: /telemetry_events/{eventId}
+// Document ID: 16-32 alphanumeric characters (^[A-Za-z0-9]{16,32}$)
+//   (Anonymous, zero-PII web analytics; append-only write-only for public visitors)
+//   NOTE (Hardening): Firestore Security Rules cannot enforce per-IP rate limiting
+//   or bot protection on public creates. Enforce Firebase App Check (reCAPTCHA
+//   Enterprise / Play Integrity) and monitor write quotas + configure periodic
+//   TTL/cleanup in production to mitigate spam/cost-exhaustion attacks.
+// Fields (10 required + 7 optional, strict allowlist, immutable — updates are denied):
+//   - type: string (required, enum: 'page_view' | 'affiliate_click' | 'compare_open' | 'search') - event type
+//   - path: string (required, len 1..120, ^/([a-zA-Z0-9_-]+(/[a-zA-Z0-9_-]+)*/?)?$) - relative page path (no '//')
+//   - slug: string (required, len 0..80, ^[a-z0-9-]*$) - article slug(s) or empty string
+//   - subId: string (required, len 0..80, ^[a-zA-Z0-9_-]*$) - Shopee affiliate sub_id or empty string
+//   - category: string (required, len 0..40, ^[a-z0-9-]*$) - gadget category slug or empty string
+//   - device: string (required, enum: 'mobile' | 'tablet' | 'desktop') - viewport/pointer device class
+//   - referrerHost: string (required, len 1..100, ^[a-zA-Z0-9]([a-zA-Z0-9.-]*[a-zA-Z0-9])?$) - referrer hostname, 'direct', or 'admin-test'
+//   - day: string (required, len 10, YYYY-MM-DD bound to authoritative request.time in WIB UTC+7 +/- 1 day) - logical calendar date validated against server time
+//   - sessionHash: string (required, len 8..16, ^[a-zA-Z0-9]+$) - ephemeral per-tab random ID (not a user identity)
+//   - createdAt: timestamp (required, must equal request.time) - authoritative server timestamp
+//   - os: string (optional, enum: 'Android' | 'iOS' | 'Windows' | 'macOS' | 'Linux' | 'ChromeOS' | 'Other') - coarse OS family
+//   - browser: string (optional, enum: 'Chrome' | 'Safari' | 'Edge' | 'Firefox' | 'Samsung Internet' | 'Opera' | 'In-App' | 'Other') - coarse browser family
+//   - country: string (optional, len 0..2, ^$|^[A-Z]{2}$) - ISO 3166-1 alpha-2 country code or empty string (no IP stored)
+//   - region: string (optional, len 0..60, ^[a-zA-Z0-9 .,'()/_-]{0,60}$) - coarse region/city label or empty string (no IP stored)
+//   - tz: string (optional, len 0..60, ^[A-Za-z0-9_/+.-]{0,60}$) - browser IANA timezone or empty string
+//   - lang: string (optional, len 0..16, ^$|^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$) - browser language tag or empty string
+//   - screen: string (optional, len 0..12, ^$|^[0-9]{2,4}x[0-9]{2,4}$) - coarse screen resolution WxH or empty string
+//
+// Collection: /articles/{slug}
+// Document ID: slug (^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$) matching data.slug (immutable via path binding)
+//   (Gadget review articles managed from Admin Dashboard; zero PII)
+// Fields (all 27 required, exact schema):
+//   - slug: string (required, len 2..80, ^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$, must equal docId) - article URL slug
+//   - title: string (required, len 3..200) - article headline
+//   - productName: string (required, len 2..120) - product display name
+//   - brand: string (required, len 1..60) - manufacturer/brand name
+//   - category: string (required, len 2..40, ^[a-z0-9]+(?:-[a-z0-9]+)*$) - dynamic kebab-case slug (lowercase alphanumeric, single hyphens)
+//   - priceIdr: int (required, 0..500000000) - estimated price in IDR
+//   - priceLabel: string (required, len 1..40) - formatted short price label
+//   - score: number (required, 0..10) - review score (accepts int or float)
+//   - verdictBadge: string (required, len 0..40) - short verdict badge label
+//   - sellerTier: string (required, enum: 'Shopee Mall' | 'Shopee Supermarket' | 'Star+' | 'Star Seller')
+//   - readTime: string (required, len 0..30) - estimated read time text
+//   - videoDate: string (required, len 10, ^20[2-9][0-9]-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$) - reference video date (format check only, not leap-year/month-length calendar logic)
+//   - youtubeUrl: string (required, len 0..300, '' or valid https:// URL with domain hostname) - optional YouTube reference URL
+//   - youtubeTitle: string (required, len 0..200) - reference YouTube title
+//   - image: string (required, len 0..500, '', valid https:// URL with domain hostname, or local filename ^[a-zA-Z0-9_][a-zA-Z0-9._-]*$)
+//   - imageAlt: string (required, len 0..240) - image alt text
+//   - affiliateUrl: string (required, len 10..1000, valid https:// URL with domain hostname) - Shopee affiliate link
+//   - subId: string (required, len 0..80, ^[a-zA-Z0-9_-]*$) - Shopee tracking sub_id
+//   - tldr: string (required, len 10..600) - short summary verdict
+//   - highlights: list (required, max 10 items, each string len 0..280) - key review points
+//   - pros: list (required, max 8 items, each string len 0..240) - pros list
+//   - cons: list (required, max 8 items, each string len 0..240) - cons list
+//   - buyIf: string (required, len 0..300) - buy recommendation
+//   - skipIf: string (required, len 0..300) - skip recommendation
+//   - status: string (required, enum: 'publish' | 'draft') - publication visibility
+//   - source: string (required, enum: 'manual' | 'auto' | 'seed', IMMUTABLE on update) - article origin
+//   - updatedAt: timestamp (required, must equal request.time) - authoritative server timestamp
+//
+// Collection: /site_settings/{docId}
+// Document ID: strictly 'general' or 'seo' (explicitly requested non-PII public site config)
+//
+// docId == 'general' — Fields (13 required + 2 optional, strict allowlist):
+//   - siteTitle: string (optional, len 3..160) - homepage title / H1 headline (backward-compatible)
+//   - tagline: string (required, len 0..240) - homepage hero subtitle
+//   - footerText: string (optional, len 0..240) - footer tagline text (backward-compatible)
+//   - noticeText: string (required, len 0..240) - top independence notice bar text
+//   - disclosureText: string (required, len 0..500) - footer affiliate disclosure text
+//   - bannerEnabled: bool (required) - promo banner visibility toggle
+//   - bannerText: string (required, len 0..200) - promo banner label
+//   - bannerUrl: string (required, len 0..400, '' or valid https:// URL with domain hostname) - optional promo banner link
+//   - defaultSubId: string (required, len 1..40, ^[a-zA-Z0-9_-]{1,40}$) - default affiliate sub_id prefix
+//   - shopeeAffiliateId: string (required, len 0..24, ^$|^[0-9]{4,24}$) - numeric Shopee Affiliate ID (or empty string)
+//   - autoPublishEnabled: bool (required) - GitHub Actions auto-publisher toggle
+//   - autoBatchSize: int (required, 1..25) - max auto-published articles per hourly run
+//   - autoSkipNonReview: bool (required) - skip non-review/prohibited videos toggle
+//   - hiddenSlugs: list (required, max 50 items, each string matching ^[a-z0-9-]{2,80}$) - slugs hidden from public feed
+//   - updatedAt: timestamp (required, must equal request.time) - authoritative server timestamp
+//
+// docId == 'seo' — Fields (all 19 required, exact schema; non-PII public SEO & AI Answers config):
+//   - metaDescription: string (required, len 0..320) - default site meta description
+//   - titleTemplate: string (required, len 5..120) - title tag template
+//   - googleSiteVerification: string (required, len 0..120, ^[A-Za-z0-9._-]{0,120}$) - Google Search Console verification token
+//   - bingSiteVerification: string (required, len 0..120, ^[A-Za-z0-9._-]{0,120}$) - Bing Webmaster verification token
+//   - defaultOgImage: string (required, len 0..400, '', valid https:// URL with domain hostname, or local filename ^[a-zA-Z0-9_][a-zA-Z0-9._-]*$) - default Open Graph image
+//   - twitterHandle: string (required, len 0..40, ^$|^@?[A-Za-z0-9_]{1,30}$) - Twitter/X handle or empty string
+//   - robotsIndex: bool (required) - allow search engine indexing
+//   - robotsMaxImagePreview: string (required, enum: 'large' | 'standard' | 'none') - robots max-image-preview directive
+//   - orgSameAs: list (required, max 8 items, each valid https:// URL len 10..300) - Organization JSON-LD sameAs URLs
+//   - aiSearchBotsPolicy: string (required, enum: 'allow' | 'disallow') - robots.txt policy for AI search bots
+//   - aiTrainingBotsPolicy: string (required, enum: 'allow' | 'disallow') - robots.txt policy for AI training bots
+//   - llmsEnabled: bool (required) - enable llms.txt / AI Answers output
+//   - llmsSummary: string (required, len 0..500) - summary paragraph for llms.txt
+//   - llmsGuidance: string (required, len 0..600) - citation/answer guidance for llms.txt
+//   - llmsMaxArticles: int (required, 10..200) - max articles included in llms.txt
+//   - faqSchemaEnabled: bool (required) - toggle FAQPage JSON-LD schema
+//   - speakableSchemaEnabled: bool (required) - toggle Speakable JSON-LD schema
+//   - keyTakeawaysInLlms: bool (required) - include key takeaways in llms.txt
+//   - updatedAt: timestamp (required, must equal request.time) - authoritative server timestamp
+//
+// ===============================================================
+// Access Matrix
+// ===============================================================
+//
+// Principal:
+//   - admin: authenticated user with verified token email 'alh4ro@gmail.com'
+//     (safe optional claim access via request.auth.token.get(...))
+//   - public: anonymous website visitor / GitHub Actions public REST reader
+//
+// /telemetry_events/{eventId}:
+//   - get, list, delete: admin only (matches dashboard orderBy createdAt desc, limit 1500 & batch delete)
+//   - create: public or admin, strictly validated schema/types/bounds/regex/request.time/WIB day + eventId format
+//     (App Check & rate-limit monitoring recommended in production)
+//   - update: denied (false) — append-only immutable records
+//
+// /articles/{slug}:
+//   - get, list: admin (all docs) or public when resource.data.status == 'publish'
+//     (matches app.js, sync.mjs, and auto-publish-gadgetin.mjs queries filtering where('status', '==', 'publish'), plus dashboard full listener)
+//   - create: admin only, slug matches ^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$, data.slug == slug, full isValidArticle()
+//   - update: admin only, slug matches ^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$, data.slug == slug, data.source immutable, full isValidArticle()
+//   - delete: admin only
+//
+// /site_settings/{docId}:
+//   - get: public for docId == 'general' or docId == 'seo' only (explicitly requested non-PII config
+//     read by app.js, sync.mjs, dashboard.js, and GitHub Actions auto-publisher/build pipelines)
+//   - list: admin only
+//   - create, update: admin only; docId == 'general' with isValidSiteSettings(), or docId == 'seo' with isValidSeoSettings()
+//   - delete: admin only, docId == 'general' or docId == 'seo'
+//
+// /{document=**}:
+//   - read, write: denied (false) — default deny all other paths
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated()
+        && request.auth.token.get('email', '') == 'alh4ro@gmail.com'
+        && request.auth.token.get('email_verified', false) == true;
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function hasExactFields(data, fields) {
+      return hasRequiredFields(data, fields) && hasOnlyAllowedFields(data, fields);
+    }
+
+    function matchesDatePart(strPart, numVal) {
+      return (numVal < 10 && strPart == '0' + string(numVal))
+        || (numVal >= 10 && strPart == string(numVal));
+    }
+
+    function isDayMatchingWib(dayStr, wib) {
+      return dayStr.size() == 10
+        && dayStr[0:4] == string(wib.year())
+        && dayStr[4:5] == '-'
+        && matchesDatePart(dayStr[5:7], wib.month())
+        && dayStr[7:8] == '-'
+        && matchesDatePart(dayStr[8:10], wib.day());
+    }
+
+    function isValidRecentWibDay(dayStr) {
+      return isDayMatchingWib(dayStr, request.time + duration.value(7, 'h'))
+        || isDayMatchingWib(dayStr, request.time - duration.value(1, 'd') + duration.value(7, 'h'))
+        || isDayMatchingWib(dayStr, request.time + duration.value(1, 'd') + duration.value(7, 'h'));
+    }
+
+    function isValidHttpsUrlMax(url, maxLen) {
+      return url is string
+        && url.size() >= 10
+        && url.size() <= maxLen
+        && url.matches("^https://[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?(\\.[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?)+(:[0-9]{1,5})?([/?#].*)?$");
+    }
+
+    function isValidHttpsUrl(url) {
+      return isValidHttpsUrlMax(url, 500);
+    }
+
+    function isValidHttpsUrlItem(items, idx, maxLen) {
+      return items.size() <= idx || isValidHttpsUrlMax(items[idx], maxLen);
+    }
+
+    function isValidHttpsUrlList8(items, maxLen) {
+      return items is list
+        && items.size() <= 8
+        && isValidHttpsUrlItem(items, 0, maxLen)
+        && isValidHttpsUrlItem(items, 1, maxLen)
+        && isValidHttpsUrlItem(items, 2, maxLen)
+        && isValidHttpsUrlItem(items, 3, maxLen)
+        && isValidHttpsUrlItem(items, 4, maxLen)
+        && isValidHttpsUrlItem(items, 5, maxLen)
+        && isValidHttpsUrlItem(items, 6, maxLen)
+        && isValidHttpsUrlItem(items, 7, maxLen);
+    }
+
+    function isValidStringItem(items, idx, maxLen) {
+      return items.size() <= idx || (items[idx] is string && items[idx].size() <= maxLen);
+    }
+
+    function isValidStringList8(items, maxLen) {
+      return items is list
+        && items.size() <= 8
+        && isValidStringItem(items, 0, maxLen)
+        && isValidStringItem(items, 1, maxLen)
+        && isValidStringItem(items, 2, maxLen)
+        && isValidStringItem(items, 3, maxLen)
+        && isValidStringItem(items, 4, maxLen)
+        && isValidStringItem(items, 5, maxLen)
+        && isValidStringItem(items, 6, maxLen)
+        && isValidStringItem(items, 7, maxLen);
+    }
+
+    function isValidStringList10(items, maxLen) {
+      return items is list
+        && items.size() <= 10
+        && isValidStringItem(items, 0, maxLen)
+        && isValidStringItem(items, 1, maxLen)
+        && isValidStringItem(items, 2, maxLen)
+        && isValidStringItem(items, 3, maxLen)
+        && isValidStringItem(items, 4, maxLen)
+        && isValidStringItem(items, 5, maxLen)
+        && isValidStringItem(items, 6, maxLen)
+        && isValidStringItem(items, 7, maxLen)
+        && isValidStringItem(items, 8, maxLen)
+        && isValidStringItem(items, 9, maxLen);
+    }
+
+    // Anchored RE2 full-match bounds length to 2..80 ASCII chars in one expression
+    // so validating up to 50 items stays safely below Firestore's 1,000-expression limit.
+    function isValidSlugItem(s) {
+      return s is string && s.matches("^[a-z0-9-]{2,80}$");
+    }
+
+    function isValidSlugs0_9(a, n) {
+      return (n <= 0 || isValidSlugItem(a[0]))
+        && (n <= 1 || isValidSlugItem(a[1]))
+        && (n <= 2 || isValidSlugItem(a[2]))
+        && (n <= 3 || isValidSlugItem(a[3]))
+        && (n <= 4 || isValidSlugItem(a[4]))
+        && (n <= 5 || isValidSlugItem(a[5]))
+        && (n <= 6 || isValidSlugItem(a[6]))
+        && (n <= 7 || isValidSlugItem(a[7]))
+        && (n <= 8 || isValidSlugItem(a[8]))
+        && (n <= 9 || isValidSlugItem(a[9]));
+    }
+
+    function isValidSlugs10_19(a, n) {
+      return (n <= 10 || isValidSlugItem(a[10]))
+        && (n <= 11 || isValidSlugItem(a[11]))
+        && (n <= 12 || isValidSlugItem(a[12]))
+        && (n <= 13 || isValidSlugItem(a[13]))
+        && (n <= 14 || isValidSlugItem(a[14]))
+        && (n <= 15 || isValidSlugItem(a[15]))
+        && (n <= 16 || isValidSlugItem(a[16]))
+        && (n <= 17 || isValidSlugItem(a[17]))
+        && (n <= 18 || isValidSlugItem(a[18]))
+        && (n <= 19 || isValidSlugItem(a[19]));
+    }
+
+    function isValidSlugs20_29(a, n) {
+      return (n <= 20 || isValidSlugItem(a[20]))
+        && (n <= 21 || isValidSlugItem(a[21]))
+        && (n <= 22 || isValidSlugItem(a[22]))
+        && (n <= 23 || isValidSlugItem(a[23]))
+        && (n <= 24 || isValidSlugItem(a[24]))
+        && (n <= 25 || isValidSlugItem(a[25]))
+        && (n <= 26 || isValidSlugItem(a[26]))
+        && (n <= 27 || isValidSlugItem(a[27]))
+        && (n <= 28 || isValidSlugItem(a[28]))
+        && (n <= 29 || isValidSlugItem(a[29]));
+    }
+
+    function isValidSlugs30_39(a, n) {
+      return (n <= 30 || isValidSlugItem(a[30]))
+        && (n <= 31 || isValidSlugItem(a[31]))
+        && (n <= 32 || isValidSlugItem(a[32]))
+        && (n <= 33 || isValidSlugItem(a[33]))
+        && (n <= 34 || isValidSlugItem(a[34]))
+        && (n <= 35 || isValidSlugItem(a[35]))
+        && (n <= 36 || isValidSlugItem(a[36]))
+        && (n <= 37 || isValidSlugItem(a[37]))
+        && (n <= 38 || isValidSlugItem(a[38]))
+        && (n <= 39 || isValidSlugItem(a[39]));
+    }
+
+    function isValidSlugs40_49(a, n) {
+      return (n <= 40 || isValidSlugItem(a[40]))
+        && (n <= 41 || isValidSlugItem(a[41]))
+        && (n <= 42 || isValidSlugItem(a[42]))
+        && (n <= 43 || isValidSlugItem(a[43]))
+        && (n <= 44 || isValidSlugItem(a[44]))
+        && (n <= 45 || isValidSlugItem(a[45]))
+        && (n <= 46 || isValidSlugItem(a[46]))
+        && (n <= 47 || isValidSlugItem(a[47]))
+        && (n <= 48 || isValidSlugItem(a[48]))
+        && (n <= 49 || isValidSlugItem(a[49]));
+    }
+
+    function isValidHiddenSlugs50(a) {
+      return a is list
+        && a.size() <= 50
+        && (a.size() <= 0 || isValidSlugs0_9(a, a.size()))
+        && (a.size() <= 10 || isValidSlugs10_19(a, a.size()))
+        && (a.size() <= 20 || isValidSlugs20_29(a, a.size()))
+        && (a.size() <= 30 || isValidSlugs30_39(a, a.size()))
+        && (a.size() <= 40 || isValidSlugs40_49(a, a.size()));
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidTelemetryEvent(data) {
+      return hasRequiredFields(data, [
+          'type', 'path', 'slug', 'subId', 'category',
+          'device', 'referrerHost', 'day', 'sessionHash', 'createdAt'
+        ])
+        && hasOnlyAllowedFields(data, [
+          'type', 'path', 'slug', 'subId', 'category',
+          'device', 'referrerHost', 'day', 'sessionHash', 'createdAt',
+          'os', 'browser', 'country', 'region', 'tz', 'lang', 'screen'
+        ])
+        && data.type is string && data.type in ['page_view', 'affiliate_click', 'compare_open', 'search']
+        && data.path is string && data.path.size() >= 1 && data.path.size() <= 120 && data.path.matches("^/([a-zA-Z0-9_-]+(/[a-zA-Z0-9_-]+)*/?)?$")
+        && data.slug is string && data.slug.size() <= 80 && data.slug.matches("^[a-z0-9-]*$")
+        && data.subId is string && data.subId.size() <= 80 && data.subId.matches("^[a-zA-Z0-9_-]*$")
+        && data.category is string && data.category.size() <= 40 && data.category.matches("^[a-z0-9-]*$")
+        && data.device is string && data.device in ['mobile', 'tablet', 'desktop']
+        && data.referrerHost is string && data.referrerHost.size() >= 1 && data.referrerHost.size() <= 100 && data.referrerHost.matches("^[a-zA-Z0-9]([a-zA-Z0-9.-]*[a-zA-Z0-9])?$")
+        && data.day is string && isValidRecentWibDay(data.day)
+        && data.sessionHash is string && data.sessionHash.size() >= 8 && data.sessionHash.size() <= 16 && data.sessionHash.matches("^[a-zA-Z0-9]+$")
+        && data.createdAt is timestamp && data.createdAt == request.time
+        && (!('os' in data) || (data.os is string && data.os in ['Android', 'iOS', 'Windows', 'macOS', 'Linux', 'ChromeOS', 'Other']))
+        && (!('browser' in data) || (data.browser is string && data.browser in ['Chrome', 'Safari', 'Edge', 'Firefox', 'Samsung Internet', 'Opera', 'In-App', 'Other']))
+        && (!('country' in data) || (data.country is string && data.country.size() <= 2 && data.country.matches("^$|^[A-Z]{2}$")))
+        && (!('region' in data) || (data.region is string && data.region.size() <= 60 && data.region.matches("^[a-zA-Z0-9 .,'()/_-]{0,60}$")))
+        && (!('tz' in data) || (data.tz is string && data.tz.size() <= 60 && data.tz.matches("^[A-Za-z0-9_/+.-]{0,60}$")))
+        && (!('lang' in data) || (data.lang is string && data.lang.size() <= 16 && data.lang.matches("^$|^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})?$")))
+        && (!('screen' in data) || (data.screen is string && data.screen.size() <= 12 && data.screen.matches("^$|^[0-9]{2,4}x[0-9]{2,4}$")));
+    }
+
+    function isValidArticle(data) {
+      return hasExactFields(data, [
+          'slug', 'title', 'productName', 'brand', 'category',
+          'priceIdr', 'priceLabel', 'score', 'verdictBadge', 'sellerTier',
+          'readTime', 'videoDate', 'youtubeUrl', 'youtubeTitle', 'image',
+          'imageAlt', 'affiliateUrl', 'subId', 'tldr', 'highlights',
+          'pros', 'cons', 'buyIf', 'skipIf', 'status', 'source', 'updatedAt'
+        ])
+        && data.slug is string && data.slug.size() >= 2 && data.slug.size() <= 80 && data.slug.matches("^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$")
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 200
+        && data.productName is string && data.productName.size() >= 2 && data.productName.size() <= 120
+        && data.brand is string && data.brand.size() >= 1 && data.brand.size() <= 60
+        && data.category is string && data.category.size() >= 2 && data.category.size() <= 40 && data.category.matches("^[a-z0-9]+(?:-[a-z0-9]+)*$")
+        && data.priceIdr is int && data.priceIdr >= 0 && data.priceIdr <= 500000000
+        && data.priceLabel is string && data.priceLabel.size() >= 1 && data.priceLabel.size() <= 40
+        && data.score is number && data.score >= 0 && data.score <= 10
+        && data.verdictBadge is string && data.verdictBadge.size() <= 40
+        && data.sellerTier is string && data.sellerTier in ['Shopee Mall', 'Shopee Supermarket', 'Star+', 'Star Seller']
+        && data.readTime is string && data.readTime.size() <= 30
+        && data.videoDate is string && data.videoDate.size() == 10 && data.videoDate.matches("^20[2-9][0-9]-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
+        && data.youtubeUrl is string && data.youtubeUrl.size() <= 300 && (data.youtubeUrl == '' || isValidHttpsUrl(data.youtubeUrl))
+        && data.youtubeTitle is string && data.youtubeTitle.size() <= 200
+        && data.image is string && data.image.size() <= 500 && (data.image == '' || isValidHttpsUrl(data.image) || data.image.matches("^[a-zA-Z0-9_][a-zA-Z0-9._-]*$"))
+        && data.imageAlt is string && data.imageAlt.size() <= 240
+        && isValidHttpsUrlMax(data.affiliateUrl, 1000)
+        && data.subId is string && data.subId.size() <= 80 && data.subId.matches("^[a-zA-Z0-9_-]*$")
+        && data.tldr is string && data.tldr.size() >= 10 && data.tldr.size() <= 600
+        && isValidStringList10(data.highlights, 280)
+        && isValidStringList8(data.pros, 240)
+        && isValidStringList8(data.cons, 240)
+        && data.buyIf is string && data.buyIf.size() <= 300
+        && data.skipIf is string && data.skipIf.size() <= 300
+        && data.status is string && data.status in ['publish', 'draft']
+        && data.source is string && data.source in ['manual', 'auto', 'seed']
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidSiteSettings(data) {
+      return hasRequiredFields(data, [
+          'tagline', 'noticeText', 'disclosureText', 'bannerEnabled',
+          'bannerText', 'bannerUrl', 'defaultSubId', 'shopeeAffiliateId',
+          'autoPublishEnabled', 'autoBatchSize', 'autoSkipNonReview',
+          'hiddenSlugs', 'updatedAt'
+        ])
+        && hasOnlyAllowedFields(data, [
+          'tagline', 'noticeText', 'disclosureText', 'bannerEnabled',
+          'bannerText', 'bannerUrl', 'defaultSubId', 'shopeeAffiliateId',
+          'autoPublishEnabled', 'autoBatchSize', 'autoSkipNonReview',
+          'hiddenSlugs', 'updatedAt', 'siteTitle', 'footerText'
+        ])
+        && (!('siteTitle' in data) || (data.siteTitle is string && data.siteTitle.size() >= 3 && data.siteTitle.size() <= 160))
+        && data.tagline is string && data.tagline.size() <= 240
+        && (!('footerText' in data) || (data.footerText is string && data.footerText.size() <= 240))
+        && data.noticeText is string && data.noticeText.size() <= 240
+        && data.disclosureText is string && data.disclosureText.size() <= 500
+        && data.bannerEnabled is bool
+        && data.bannerText is string && data.bannerText.size() <= 200
+        && data.bannerUrl is string && data.bannerUrl.size() <= 400 && (data.bannerUrl == '' || isValidHttpsUrl(data.bannerUrl))
+        && data.defaultSubId is string && data.defaultSubId.size() >= 1 && data.defaultSubId.size() <= 40 && data.defaultSubId.matches("^[a-zA-Z0-9_-]{1,40}$")
+        && data.shopeeAffiliateId is string && data.shopeeAffiliateId.size() <= 24 && data.shopeeAffiliateId.matches("^$|^[0-9]{4,24}$")
+        && data.autoPublishEnabled is bool
+        && data.autoBatchSize is int && data.autoBatchSize >= 1 && data.autoBatchSize <= 25
+        && data.autoSkipNonReview is bool
+        && isValidHiddenSlugs50(data.hiddenSlugs)
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidSeoSettings(data) {
+      return hasExactFields(data, [
+          'metaDescription', 'titleTemplate', 'googleSiteVerification', 'bingSiteVerification',
+          'defaultOgImage', 'twitterHandle', 'robotsIndex', 'robotsMaxImagePreview',
+          'orgSameAs', 'aiSearchBotsPolicy', 'aiTrainingBotsPolicy',
+          'llmsEnabled', 'llmsSummary', 'llmsGuidance', 'llmsMaxArticles',
+          'faqSchemaEnabled', 'speakableSchemaEnabled', 'keyTakeawaysInLlms', 'updatedAt'
+        ])
+        && data.metaDescription is string && data.metaDescription.size() <= 320
+        && data.titleTemplate is string && data.titleTemplate.size() >= 5 && data.titleTemplate.size() <= 120
+        && data.googleSiteVerification is string && data.googleSiteVerification.size() <= 120 && data.googleSiteVerification.matches("^[A-Za-z0-9._-]{0,120}$")
+        && data.bingSiteVerification is string && data.bingSiteVerification.size() <= 120 && data.bingSiteVerification.matches("^[A-Za-z0-9._-]{0,120}$")
+        && data.defaultOgImage is string && data.defaultOgImage.size() <= 400 && (data.defaultOgImage == '' || isValidHttpsUrlMax(data.defaultOgImage, 400) || data.defaultOgImage.matches("^[a-zA-Z0-9_][a-zA-Z0-9._-]*$"))
+        && data.twitterHandle is string && data.twitterHandle.size() <= 40 && data.twitterHandle.matches("^$|^@?[A-Za-z0-9_]{1,30}$")
+        && data.robotsIndex is bool
+        && data.robotsMaxImagePreview is string && data.robotsMaxImagePreview in ['large', 'standard', 'none']
+        && isValidHttpsUrlList8(data.orgSameAs, 300)
+        && data.aiSearchBotsPolicy is string && data.aiSearchBotsPolicy in ['allow', 'disallow']
+        && data.aiTrainingBotsPolicy is string && data.aiTrainingBotsPolicy in ['allow', 'disallow']
+        && data.llmsEnabled is bool
+        && data.llmsSummary is string && data.llmsSummary.size() <= 500
+        && data.llmsGuidance is string && data.llmsGuidance.size() <= 600
+        && data.llmsMaxArticles is int && data.llmsMaxArticles >= 10 && data.llmsMaxArticles <= 200
+        && data.faqSchemaEnabled is bool
+        && data.speakableSchemaEnabled is bool
+        && data.keyTakeawaysInLlms is bool
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Anonymous web analytics: public append-only creates with strict validation
+    // (enable Firebase App Check + quota monitoring in production to limit spam);
+    // reads and deletes restricted to the verified admin; updates permanently denied.
+    match /telemetry_events/{eventId} {
+      allow get, list, delete: if isAdmin();
+      allow update: if false;
+      allow create: if isValidTelemetryEvent(request.resource.data)
+        && eventId.matches("^[A-Za-z0-9]{16,32}$");
+    }
+
+    // Gadget review articles: published articles readable publicly (aligned with
+    // where('status', '==', 'publish') queries); drafts and all mutations admin-only.
+    // Split create/update to enforce source immutability on update.
+    match /articles/{slug} {
+      allow get: if isAdmin() || (resource != null && resource.data.status == 'publish');
+      allow list: if isAdmin() || resource.data.status == 'publish';
+      allow create: if isAdmin()
+        && slug.matches("^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$")
+        && request.resource.data.slug == slug
+        && isValidArticle(request.resource.data);
+      allow update: if isAdmin()
+        && slug.matches("^[a-z0-9][a-z0-9-]{0,78}[a-z0-9]$")
+        && request.resource.data.slug == slug
+        && request.resource.data.source == resource.data.source
+        && isValidArticle(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Public non-PII site configuration: docId 'general' and 'seo' readable by public clients
+    // and scripts/sync.mjs via public Firestore REST API during GitHub Actions build/auto-publish;
+    // listing and mutations admin-only.
+    match /site_settings/{docId} {
+      allow get: if docId == 'general' || docId == 'seo';
+      allow list: if isAdmin();
+      allow create, update: if (isAdmin() && docId == 'general' && isValidSiteSettings(request.resource.data))
+        || (isAdmin() && docId == 'seo' && isValidSeoSettings(request.resource.data));
+      allow delete: if isAdmin() && (docId == 'general' || docId == 'seo');
+    }
+
+    // Default deny all other collections and documents.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
