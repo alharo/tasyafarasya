@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T19:36:04.719Z",
-  "lastResult": "published:wown-satin-glow-primer",
+  "lastRunAt": "2027-01-01T20:36:06.564Z",
+  "lastResult": "published:mac-cosmetics-fragrance",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -48,7 +48,8 @@
     "iaDOPMSa6IQ",
     "TfMUeEOxa2M",
     "C8I5qfn5IzE",
-    "RJjEUNZ-By0"
+    "RJjEUNZ-By0",
+    "lXX3AOpRrlY"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -654,6 +655,12 @@
       "title": "TERTEKAN UNTUK JADI LUCU !  FADIL JAIDI & AUL TUTORAL HIDUB  #Talksya Eps 16",
       "reason": "non_beauty_video",
       "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "7mcGkZ_tASA",
+      "title": "LAST DAY IN JAPAN DARI TAMAN BUNGA HIMAWARI LANJUT KE YOKOHAMA THEME PARK",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T20:36:01.010Z"
     }
   ],
   "videos": [
@@ -1945,11 +1952,11 @@
     {
       "videoId": "lXX3AOpRrlY",
       "title": "PERGI KE SHIBUYA SKY JEPANG - DAN BELANJA PARFUME WANGINYA KYK TOILET 😱",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-09-06",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1443,
-      "description": ""
+      "description": "thank you so much guys find me on ig @tasyafarasya"
     },
     {
       "videoId": "VWCDBdqJj8Q",
@@ -6337,6 +6344,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T20:36:06.564Z",
+      "trigger": "cron",
+      "runId": "53196034045",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "mac-cosmetics-fragrance",
+          "productName": "MAC Cosmetics Fragrance",
+          "videoId": "lXX3AOpRrlY",
+          "videoDate": "2023-09-06",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "7mcGkZ_tASA",
+          "title": "LAST DAY IN JAPAN DARI TAMAN BUNGA HIMAWARI LANJUT KE YOKOHAMA THEME PARK",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T19:36:04.719Z",
       "trigger": "cron",
