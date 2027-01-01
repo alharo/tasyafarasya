@@ -48,7 +48,7 @@ const NUM_FMT = new Intl.NumberFormat('id-ID');
 const LEGACY_LABEL = 'Belum tercatat (data lama)';
 
 const DEFAULT_SITE_SETTINGS = {
-  siteTitle: 'Review Produk Kecantikan Tasya Farasya',
+  siteTitle: 'Tasya Farasya Approved',
   tagline: 'Ringkasan review produk kecantikan terbaru dari referensi video publik Tasya Farasya (@tasyafarasya25): makeup, skincare, parfum, unboxing luxury, plus-minus jujur, estimasi harga, dan link toko resmi.',
   footerText: 'Ringkasan Review Produk Kecantikan Tasya Farasya — Padat, Jujur, Informatif',
   noticeText: 'Ringkasan review produk kecantikan independen — bukan situs resmi channel YouTube Tasya Farasya.',
