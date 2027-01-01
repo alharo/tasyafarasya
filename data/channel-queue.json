@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T07:29:53.670Z",
-  "lastResult": "published:6 (bulletproof-set-and-protect-continuous-mist...)",
+  "lastRunAt": "2027-01-01T07:36:31.537Z",
+  "lastResult": "published:parfum-racikan-vs-asli-blind-test",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -35,7 +35,8 @@
     "3zyBViiWQjY",
     "Omk50ZvtdUU",
     "tlFUygXJfMA",
-    "emLw6RPLMVc"
+    "emLw6RPLMVc",
+    "xtHaiPHfvjM"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -371,6 +372,36 @@
       "title": "VLOG AMATIR - BELANJA 3 KOPER ABIS BERAPA RATUS YA? AAA",
       "reason": "non_beauty_video",
       "at": "2027-01-01T07:29:31.823Z"
+    },
+    {
+      "videoId": "8PidQwtuXZo",
+      "title": "VLOG AMATIR - WALAUPUN GEJALA TIPES TETEP HARUS ONN - BUKBER BIKIN ES BUAH PAKEE GAREMM",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:36:09.096Z"
+    },
+    {
+      "videoId": "ElNHq7jtOpc",
+      "title": "MOTHER OF POUT",
+      "reason": "short_video:48s",
+      "at": "2027-01-01T07:36:09.096Z"
+    },
+    {
+      "videoId": "9qbrmmaIQy8",
+      "title": "VLOG AMATIR KE BALI NIKAHAN SAHABAT AKU - REVIEW FIRST CLASS GARUDA INDONESIA! WORTH IT GA YA?",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:36:09.097Z"
+    },
+    {
+      "videoId": "tqgW8r6t5Zo",
+      "title": "Teh ocha kaget denger tanggapan anaknya soal dia #Talksya Eps 23 - Teh ocha Rossa!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:36:09.098Z"
+    },
+    {
+      "videoId": "n2yaRBycGXo",
+      "title": "AHMAD TIBA TIBA CULIK AKU KE DUBAIII!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T07:36:09.099Z"
     }
   ],
   "videos": [
@@ -5982,6 +6013,54 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T07:36:31.537Z",
+      "trigger": "cron",
+      "runId": "53107734362",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 5,
+      "articles": [
+        {
+          "slug": "parfum-racikan-vs-asli-blind-test",
+          "productName": "Parfum Racikan vs Asli Blind Test",
+          "videoId": "xtHaiPHfvjM",
+          "videoDate": "2025-01-01",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "8PidQwtuXZo",
+          "title": "VLOG AMATIR - WALAUPUN GEJALA TIPES TETEP HARUS ONN - BUKBER BIKIN ES BUAH PAKEE GAREMM",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "ElNHq7jtOpc",
+          "title": "MOTHER OF POUT",
+          "reason": "short_video:48s"
+        },
+        {
+          "videoId": "9qbrmmaIQy8",
+          "title": "VLOG AMATIR KE BALI NIKAHAN SAHABAT AKU - REVIEW FIRST CLASS GARUDA INDONESIA! WORTH IT GA YA?",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "tqgW8r6t5Zo",
+          "title": "Teh ocha kaget denger tanggapan anaknya soal dia #Talksya Eps 23 - Teh ocha Rossa!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "n2yaRBycGXo",
+          "title": "AHMAD TIBA TIBA CULIK AKU KE DUBAIII!!",
+          "reason": "no_beauty_product_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 5 dilewati"
+    },
     {
       "at": "2027-01-01T07:29:53.670Z",
       "trigger": "workflow_dispatch",
