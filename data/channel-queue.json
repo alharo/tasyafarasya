@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T07:12:25.665Z",
-  "lastResult": "published:mother-of-pearl-ultimate-makeup-collection",
+  "lastRunAt": "2027-01-01T07:20:00.210Z",
+  "lastResult": "published:3 (soft-matte-complete-foundation...)",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -16,7 +16,10 @@
     "bf7t_uoX8mo",
     "IZaazeYX51Q",
     "To2TDdOYPHk",
-    "gABIpw6eWik"
+    "gABIpw6eWik",
+    "8CJNSFGjLss",
+    "LEzmIYAPWu4",
+    "RMeOJdV027w"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -76,6 +79,30 @@
       "title": "VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY ❤️",
       "reason": "non_beauty:vlog",
       "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "9dcSlmiHp3c",
+      "title": "VLOG AMATIR - LAST DAY IN DUBAI",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:19:46.021Z"
+    },
+    {
+      "videoId": "pUFg1JzKwYw",
+      "title": "VLOG AMATIR DAY 3 & 4 - SIAP-SIAP KETEMU MY HABIBTI HUDA!!!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:19:46.022Z"
+    },
+    {
+      "videoId": "fMhWAz6ZOLI",
+      "title": "VLOG AMATIR DAY 1 & 2 - HABIBIEE COME TO DUBAI 😄",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:19:46.023Z"
+    },
+    {
+      "videoId": "6P9Y3Xg9XXs",
+      "title": "KONSPIRASI DUNIA BEAUTY - DR INCOGNITO  #TALKSYA EPS 27",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:19:46.023Z"
     }
   ],
   "videos": [
@@ -179,11 +206,11 @@
     {
       "videoId": "8CJNSFGjLss",
       "title": "RAHASIA MUA HITS -  BEAUTIFUL GLAM MAKE UP LOOK WITH PETTY KALIGIS",
-      "publishedAt": "2026-01-01",
-      "publishedText": "1 thn lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-11-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1025,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya  \nMUA : @petty_kaligis"
     },
     {
       "videoId": "d4nQSUfryq4",
@@ -242,20 +269,20 @@
     {
       "videoId": "LEzmIYAPWu4",
       "title": "BUKAN BELAJAR MAKEUP TAPI NGAJAR MAKEUP DI LUAR NEGERI - MUA HITS WITH OLIS HERAWATI",
-      "publishedAt": "2026-01-01",
-      "publishedText": "1 thn lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2571,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya  \nMUA : @olisherawati\nHairdo: @a_mank\n @tasyafarasya25 ​"
     },
     {
       "videoId": "RMeOJdV027w",
       "title": "RAHASIA MUA HITS WITH REDBERRY - FOUNDATIONNYA CUMAN 1 TETES (KOTO GADANG)",
-      "publishedAt": "2026-01-01",
-      "publishedText": "1 thn lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-06",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2026,
-      "description": ""
+      "description": "Thank you so much, guys!\nFind me on Instagram @tasyafarasya\nMakeup Artist: @erniaredberry @redberrywedding\nHairdo: @bayu_anggara87\n\n@tasyafarasya25"
     },
     {
       "videoId": "R6ci1TkvTkI",
@@ -5687,6 +5714,67 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T07:20:00.210Z",
+      "trigger": "workflow_dispatch",
+      "runId": "53106016833",
+      "batchTarget": 3,
+      "status": "published",
+      "publishedCount": 3,
+      "skippedCount": 4,
+      "articles": [
+        {
+          "slug": "soft-matte-complete-foundation",
+          "productName": "Soft Matte Complete Foundation",
+          "videoId": "8CJNSFGjLss",
+          "videoDate": "2025-11-28",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "mother-of-pearl-painting-the-sound-of-love-matte-primer",
+          "productName": "Mother of Pearl Painting the Sound of Love Matte Primer",
+          "videoId": "LEzmIYAPWu4",
+          "videoDate": "2025-08-17",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "redberry-wedding-koto-gadang-makeup-service",
+          "productName": "Redberry Wedding Koto Gadang Makeup Service",
+          "videoId": "RMeOJdV027w",
+          "videoDate": "2025-08-06",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "9dcSlmiHp3c",
+          "title": "VLOG AMATIR - LAST DAY IN DUBAI",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "pUFg1JzKwYw",
+          "title": "VLOG AMATIR DAY 3 & 4 - SIAP-SIAP KETEMU MY HABIBTI HUDA!!!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "fMhWAz6ZOLI",
+          "title": "VLOG AMATIR DAY 1 & 2 - HABIBIEE COME TO DUBAI 😄",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "6P9Y3Xg9XXs",
+          "title": "KONSPIRASI DUNIA BEAUTY - DR INCOGNITO  #TALKSYA EPS 27",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "3 artikel diposting, 4 dilewati"
+    },
     {
       "at": "2027-01-01T07:12:25.665Z",
       "trigger": "workflow_dispatch",
