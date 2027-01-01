@@ -1,10 +1,10 @@
 {
   "channelId": "UCJCSL8IJfD4d5nunRrmrT1Q",
   "channelHandle": "@tasyafarasya25",
-  "backfillComplete": false,
-  "lastCatalogSyncAt": "2027-01-01T06:30:00.000Z",
-  "lastRunAt": "2027-01-01T06:48:02.256Z",
-  "lastResult": "idle: menunggu video baru",
+  "backfillComplete": true,
+  "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
+  "lastRunAt": "2027-01-01T06:51:05.333Z",
+  "lastResult": "queue_initialized:625",
   "processedIds": [
     "vyrd_dD14Pk",
     "hmQQhTkJB9g",
@@ -23,52 +23,5607 @@
     {
       "videoId": "vyrd_dD14Pk",
       "title": "VLOG AMATIR - ALHAMDULILLAH AKU Menang Tiktok Award Southeast Asia!!",
-      "publishedAt": "2026-12-03"
+      "publishedAt": "2026-12-04",
+      "publishedText": "4 mgg lalu",
+      "durationSec": 1506
     },
     {
       "videoId": "hmQQhTkJB9g",
       "title": "UNBOXING YSL ADVENT CALENDAR 2026",
-      "publishedAt": "2026-11-30"
+      "publishedAt": "2026-12-02",
+      "publishedText": "1 bln lalu",
+      "durationSec": 61
     },
     {
       "videoId": "8N6LXtRgYP0",
       "title": "WE DID IT! TIKTOK AWARDS 2026! 🏆 INI UNTUK KALIAN SEMUA ❤️",
-      "publishedAt": "2026-11-18"
+      "publishedAt": "2026-12-02",
+      "publishedText": "1 bln lalu",
+      "durationSec": 729
     },
     {
       "videoId": "sA4pp9HUNfg",
       "title": "RAHASIA MAKEUP MUA HITS -  Dari Kuliah Psikologi Jadi MUA Hits! With FIKRI HALIM",
-      "publishedAt": "2026-11-18"
+      "publishedAt": "2026-12-02",
+      "publishedText": "1 bln lalu",
+      "durationSec": 2600
     },
     {
       "videoId": "KCIrnRAi964",
       "title": "TALKSYA EPISODE 28 - Hipnoterapi apakah di hipnotis? With  dr.Yuliana.cht",
-      "publishedAt": "2026-09-12"
+      "publishedAt": "2026-10-03",
+      "publishedText": "3 bln lalu",
+      "durationSec": 5322
     },
     {
       "videoId": "MtEbJZiO8SQ",
       "title": "RAHASIA MAKEUP MUA HITS - BELAJAR OBRAS BULU MATA",
-      "publishedAt": "2026-09-08"
+      "publishedAt": "2026-10-03",
+      "publishedText": "3 bln lalu",
+      "durationSec": 1513
     },
     {
       "videoId": "ycovWNUJFOU",
       "title": "VLOG AMATIR - BELIIN BU ALA KADO",
-      "publishedAt": "2026-09-04"
+      "publishedAt": "2026-10-03",
+      "publishedText": "3 bln lalu",
+      "durationSec": 932
     },
     {
       "videoId": "q00puUK_hJs",
       "title": "Keseruan 17an di Kantor - Vlog amatir",
-      "publishedAt": "2026-08-22"
+      "publishedAt": "2026-09-03",
+      "publishedText": "4 bln lalu",
+      "durationSec": 465
     },
     {
       "videoId": "Q2EbL31qvTQ",
       "title": "YUHUUUU LESSSGOOO TOUR LAPANGAN PADEL AKUUU!!!! Alhamdulillah udh jadiii🥹🥹🥹🔥🔥🔥🔥🔥",
-      "publishedAt": "2026-05-29"
+      "publishedAt": "2026-06-05",
+      "publishedText": "7 bln lalu",
+      "durationSec": 1014
     },
     {
       "videoId": "MIMtI2HpKoU",
       "title": "AKHIRNYA TASYA FARASYA BISA HOUSE TOUR - Vlog amatir",
-      "publishedAt": "2026-05-24"
+      "publishedAt": "2026-06-05",
+      "publishedText": "7 bln lalu",
+      "durationSec": 1916
+    },
+    {
+      "videoId": "3OWzWqwZm9c",
+      "title": "VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY ❤️",
+      "publishedAt": "2026-06-05",
+      "publishedText": "7 bln lalu",
+      "publishedExact": false,
+      "durationSec": 450,
+      "description": ""
+    },
+    {
+      "videoId": "gABIpw6eWik",
+      "title": "7 TAHUN SEKALI MAKE UP IN BU ALA!!😂🥰",
+      "publishedAt": "2026-06-05",
+      "publishedText": "7 bln lalu",
+      "publishedExact": false,
+      "durationSec": 1036,
+      "description": ""
+    },
+    {
+      "videoId": "11Q4KjXfoYk",
+      "title": "RAHASIA MUA HITS - TREND MAKEUP GEN Z 2026",
+      "publishedAt": "2026-05-06",
+      "publishedText": "8 bln lalu",
+      "publishedExact": false,
+      "durationSec": 2095,
+      "description": ""
+    },
+    {
+      "videoId": "8CJNSFGjLss",
+      "title": "RAHASIA MUA HITS -  BEAUTIFUL GLAM MAKE UP LOOK WITH PETTY KALIGIS",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1025,
+      "description": ""
+    },
+    {
+      "videoId": "d4nQSUfryq4",
+      "title": "Rahasia Hairdo Hits - diajarin cara sasak yang bener sama Koko Sanggul!",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1654,
+      "description": ""
+    },
+    {
+      "videoId": "6RmYPJqrbJk",
+      "title": "RAHASIA MUA HITS - Behind The Winning Look! Tips and trik Pemenang MUA Hunt Mother Of Pearl ✨🏆",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1753,
+      "description": ""
+    },
+    {
+      "videoId": "9dcSlmiHp3c",
+      "title": "VLOG AMATIR - LAST DAY IN DUBAI",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1915,
+      "description": ""
+    },
+    {
+      "videoId": "pUFg1JzKwYw",
+      "title": "VLOG AMATIR DAY 3 & 4 - SIAP-SIAP KETEMU MY HABIBTI HUDA!!!",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1297,
+      "description": ""
+    },
+    {
+      "videoId": "fMhWAz6ZOLI",
+      "title": "VLOG AMATIR DAY 1 & 2 - HABIBIEE COME TO DUBAI 😄",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1000,
+      "description": ""
+    },
+    {
+      "videoId": "6P9Y3Xg9XXs",
+      "title": "KONSPIRASI DUNIA BEAUTY - DR INCOGNITO  #TALKSYA EPS 27",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 3657,
+      "description": ""
+    },
+    {
+      "videoId": "LEzmIYAPWu4",
+      "title": "BUKAN BELAJAR MAKEUP TAPI NGAJAR MAKEUP DI LUAR NEGERI - MUA HITS WITH OLIS HERAWATI",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2571,
+      "description": ""
+    },
+    {
+      "videoId": "RMeOJdV027w",
+      "title": "RAHASIA MUA HITS WITH REDBERRY - FOUNDATIONNYA CUMAN 1 TETES (KOTO GADANG)",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2026,
+      "description": ""
+    },
+    {
+      "videoId": "R6ci1TkvTkI",
+      "title": "VLOG AMATIR - BAWA 60 ORANG MOP TEAM  KE KOREA",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1577,
+      "description": ""
+    },
+    {
+      "videoId": "W30ulxx_soA",
+      "title": "Efflortless glam ala Dubai with Imel Vilentcia! Pernah belajar make up sama MUAnya Huda Beauty!",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2118,
+      "description": ""
+    },
+    {
+      "videoId": "Rur1C6NE1rk",
+      "title": "VLOG AMATIR - BAWA 20 ORANG KE BANGKOK",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1703,
+      "description": ""
+    },
+    {
+      "videoId": "-ZNmcC5voss",
+      "title": "ONE BRAND MAKE UP TUTORIAL MUAQ - FOUNDATION INI VIRAL? MARI KITA TEST",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 1874,
+      "description": ""
+    },
+    {
+      "videoId": "bf7t_uoX8mo",
+      "title": "FOUNDATION MOP AKHIRNYA KEMBALI !",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 344,
+      "description": ""
+    },
+    {
+      "videoId": "B9KQ54OQNPU",
+      "title": "RAHASIA MUA HITS  CHINESE BRIDAL MAKE UP DI MUKA ARAB",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2852,
+      "description": ""
+    },
+    {
+      "videoId": "Vs9paKbY5dU",
+      "title": "VLOG AMATIR - AKHIRNYA KETEMU HUDA BEAUTY💙💙",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2866,
+      "description": ""
+    },
+    {
+      "videoId": "ClRQO5PWZRk",
+      "title": "VLOG AMATIR - PERSIAPAN KETEMU HUDA BEAUTY & NGINEP VILLA HOROR DI ZURICH",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 thn lalu",
+      "publishedExact": false,
+      "durationSec": 2167,
+      "description": ""
+    },
+    {
+      "videoId": "GQnZj1hzfwI",
+      "title": "VLOG AMATIR -  MELUNCUR KE SINGAPORE",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 724,
+      "description": ""
+    },
+    {
+      "videoId": "JtmTwmHDAQI",
+      "title": "VLOG AMATIR - BUKBER BERSAMA KEPALA BPOM  NAGITA SLAVINA, LUNA MAYA, FATYA BIYA DLL",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1357,
+      "description": ""
+    },
+    {
+      "videoId": "gA51KbqA-5o",
+      "title": "Di dandanin jadi miss universe sama ka arie khayz - rahasia makeup mua hitz",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2191,
+      "description": ""
+    },
+    {
+      "videoId": "nKDhO7K12OI",
+      "title": "VLOG AMATIR - JALAN JALAN HARI TERAKHIR DI KOREA",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1500,
+      "description": ""
+    },
+    {
+      "videoId": "1uLClmaJvS8",
+      "title": "RAHASIA MAKE UP MUA HITS! makeup kamera wartawan approved with dany barca",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1658,
+      "description": ""
+    },
+    {
+      "videoId": "9HGxvDHCrdw",
+      "title": "VLOG AMATIR: KETEMU K POP IDOL KOREA",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1800,
+      "description": ""
+    },
+    {
+      "videoId": "t2GqXVKh9gY",
+      "title": "VLOG AMATIR  KOREA - LIAT MESIN 10 JUTA DOLLAR DI KOREA",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1679,
+      "description": ""
+    },
+    {
+      "videoId": "A0lUNqBUzA8",
+      "title": "VLOG AMATIR KE KOREA - PERTAMA KALI AKU NGERASAIN MINUS 10 DERAJAT",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1106,
+      "description": ""
+    },
+    {
+      "videoId": "TYkNqEqQHS8",
+      "title": "VLOG Amatir - Photoshoot with Isa dan Ayang bikin tarik nafass!!",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1288,
+      "description": ""
+    },
+    {
+      "videoId": "oR-mFtBsKSE",
+      "title": "Tasyafarasya pernah ga disukain sama dosen pas kuliah - FKG TEAM #Talksya 26",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4303,
+      "description": ""
+    },
+    {
+      "videoId": "LxWRhAsUhMU",
+      "title": "RAHASIA MAKE UP MUA HITS!   Douyin makeup turorial bersama ka fauziah hanum",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2826,
+      "description": ""
+    },
+    {
+      "videoId": "ECNRbB8cAzA",
+      "title": "Tasya Farasya best products 2024",
+      "publishedAt": "2026-01-01",
+      "publishedText": "1 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1219,
+      "description": ""
+    },
+    {
+      "videoId": "2BpR10RqjVo",
+      "title": "Kasus skincare overclaim with Doktif - Dokter Detektif #Talksya Eps 25",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2595,
+      "description": ""
+    },
+    {
+      "videoId": "IZaazeYX51Q",
+      "title": "SKINMURCH RETINAL - apa aja sih manfaat pakai retinal?",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 410,
+      "description": ""
+    },
+    {
+      "videoId": "_UIaugHwHf8",
+      "title": "ULANG TAHUN AYANG DAN ISA 💙 maryam and isa land!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2289,
+      "description": ""
+    },
+    {
+      "videoId": "yYRmwd7E3to",
+      "title": "korean idol makeup look di muka arab - naomilane makeup",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2537,
+      "description": ""
+    },
+    {
+      "videoId": "TwfxOcpWJpY",
+      "title": "HORROR BGT penulusuran di kantor aku bareng jurnal risa",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1563,
+      "description": ""
+    },
+    {
+      "videoId": "0gNM1eZ3Qgk",
+      "title": "Kupas tuntas permasalahan kulit bareng expertnya - Tasya feat Dr. Adhi dari Bamed #Talksya Eps 24",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4185,
+      "description": ""
+    },
+    {
+      "videoId": "6F0WyQ2oytQ",
+      "title": "BERHASIL GAK?! Korean Make Up look buat muka arab",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 703,
+      "description": ""
+    },
+    {
+      "videoId": "8V1saQ7Gy5s",
+      "title": "Ngobrol sama penunggu rumah aku with Jurnal Risa",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2039,
+      "description": ""
+    },
+    {
+      "videoId": "Ktv0-mM_h0M",
+      "title": "SELAMAT ULANG TAHUN BU ALA! ❤️",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1495,
+      "description": ""
+    },
+    {
+      "videoId": "7Cc3zq1QLPw",
+      "title": "Vlog Amatir : ngetest kemampuan anak magang Fujian! + 17an bersama TFJA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1202,
+      "description": ""
+    },
+    {
+      "videoId": "JmERNo6B--g",
+      "title": "VLOG AMATIR - Diving, Home Shopping, Playdate With Sophia Al Jufri & Uchel!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1062,
+      "description": ""
+    },
+    {
+      "videoId": "To2TDdOYPHk",
+      "title": "BLIND TEST PARFUME MYKONOS - JUARA 1 HARUS VIRAL",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 660,
+      "description": ""
+    },
+    {
+      "videoId": "xiJh93wOFbg",
+      "title": "REACTION VIDEO YOUTUBE PERTAMA AKU!! 😭",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 809,
+      "description": ""
+    },
+    {
+      "videoId": "1rM8bjsIlms",
+      "title": "MAMPIR KE RUMAH BANG ARIEF MUHAMMAD DI MALL",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1214,
+      "description": ""
+    },
+    {
+      "videoId": "pQp6gBw66pw",
+      "title": "FACIAL WASH LOKAL 300 RIBU? - BIO BEAUTY LAB",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 470,
+      "description": ""
+    },
+    {
+      "videoId": "dboAf8Bdxzc",
+      "title": "NO CUT!! DANDAN BARENG AKU YUK",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1538,
+      "description": ""
+    },
+    {
+      "videoId": "GPYQxwR7UdQ",
+      "title": "VLOG AMATIR - SPESIAL AYANG YANG NGEVLOG",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1307,
+      "description": ""
+    },
+    {
+      "videoId": "QQpW5tsQwGI",
+      "title": "VLOG AMATIR - JALAN-JALAN KE BANGKOK THAILAND!!!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1029,
+      "description": ""
+    },
+    {
+      "videoId": "wu2j_pcwRrk",
+      "title": "BELANJA BULANAN FIRST IMPRESSION - GLAD 2 GLOW, TAVI, QL COSMETICS, EMINA, SALSA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1382,
+      "description": ""
+    },
+    {
+      "videoId": "z6sb-1uQdq8",
+      "title": "VLOG AMATIR - SLEEP OVER WITH BUNA & ERICA, WISUDA AYANG, JXB KETEMU LUCINTA LUNA & GANTA SERU BGT!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1540,
+      "description": ""
+    },
+    {
+      "videoId": "FKeGCKg5moc",
+      "title": "Blind review parfum celebrity top indonesia dari nagita slavina, jessica mila, nicholas saputra",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1391,
+      "description": ""
+    },
+    {
+      "videoId": "wUYX--F3x68",
+      "title": "VLOG AMATIR - MEMONG ULANG TAHUN KE 32❤️❤️",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 935,
+      "description": ""
+    },
+    {
+      "videoId": "KsHTKIsoQ1o",
+      "title": "VLOG AMATIR EROPA TERAKHIR - MEMONG BELI JAM 1MILYAR 🙂‍↔️",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2086,
+      "description": ""
+    },
+    {
+      "videoId": "X1dqRXQhGd8",
+      "title": "PRODUK MOP IMPIAN AKU LAUNCHING!!! BULLETPROOF SET & PROTECT CONTINUOUS MIST",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 399,
+      "description": ""
+    },
+    {
+      "videoId": "VxD5BeOdtuI",
+      "title": "Belanja bulanan first impression: o.two.o,BLP butterfudge, mad for make up, barenbliss Etc",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1414,
+      "description": ""
+    },
+    {
+      "videoId": "ivH__-KxkFA",
+      "title": "VLOG AMATIR PART 9 - BELANJAIN TITIPAN IBU ALAAA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1193,
+      "description": ""
+    },
+    {
+      "videoId": "asiyoJQH3s0",
+      "title": "VLOG AMATIR EROPA PART 8 - GALIH KEHILANGAN PASPORR",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1917,
+      "description": ""
+    },
+    {
+      "videoId": "X60glNiy9xM",
+      "title": "VLOG AMATIR -KOPER TANIA KECOPETAN DAN BUOH JATOH DARI MOTOR DI LISBON!! - EUROPE TOUR PART 7",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1488,
+      "description": ""
+    },
+    {
+      "videoId": "HvvhpBptUBk",
+      "title": "VLOG AMATIR - MENEMUKAN LADANG TULIP DIPINGGIR JALAN - EUROPE TOUR PART 6",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1675,
+      "description": ""
+    },
+    {
+      "videoId": "pe1OjfYiDcM",
+      "title": "VLOG AMATIR - DRAMA PESAWAT DI CANCEL - EUROPE TOUR PART 5",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1157,
+      "description": ""
+    },
+    {
+      "videoId": "dhbFV_6rM2U",
+      "title": "VLOG AMATIR - OTW KE PRAGUE BAWA 40++ KOPER - EUROPE TOUR PART 4",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1552,
+      "description": ""
+    },
+    {
+      "videoId": "IwYxZY3TbRU",
+      "title": "VLOG AMATIR - AKHIRNYA NGELIHAT SALJU ASLI - EUROPE TOUR PART 3",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2022,
+      "description": ""
+    },
+    {
+      "videoId": "_XnIUE4iiiI",
+      "title": "VLOG AMATIR - GAGAL KE SWISS KARENA LUPA BAWA PASPOR - EUROPE TOUR PART 2",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1604,
+      "description": ""
+    },
+    {
+      "videoId": "x5hb4MySagw",
+      "title": "VLOG AMATIR - LET’S GO TO EROPAAAAH!!!!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1411,
+      "description": ""
+    },
+    {
+      "videoId": "3zyBViiWQjY",
+      "title": "RAHASIA MUA HITS - RHAY DAVID MATTE GLAM LOOK PAKAI TEKNIK RAHASIA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2025,
+      "description": ""
+    },
+    {
+      "videoId": "h6cwxIYtylo",
+      "title": "VLOG AMATIR - BUKBER AKBAR TFJA, GB DAN MOP BAGI BAGI DOORPRIZE PULUHAN JUTAAA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 983,
+      "description": ""
+    },
+    {
+      "videoId": "Omk50ZvtdUU",
+      "title": "REVIEW LENGKAP PRODUK ITSMYBASE HABISIN 5 BOTOL BODYWASH +++  SALAH TAU BODYWASH TERUNIK WANGINYA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 784,
+      "description": ""
+    },
+    {
+      "videoId": "lS2zKw0M7TM",
+      "title": "VLOG AMATIR - BUKA PUASA DI ISTANA IBU ALAA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1070,
+      "description": ""
+    },
+    {
+      "videoId": "23Fa7f-U3e0",
+      "title": "NYOBAIN BARANG-BARANG UNIK ADA VACUM 600RIBU BISA NYEDOT DOSA - WHAT TO BUY BY TASYAFARASYA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 992,
+      "description": ""
+    },
+    {
+      "videoId": "XDoB94hzu3c",
+      "title": "VLOG AMATIR - BELANJA 3 KOPER ABIS BERAPA RATUS YA? AAA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1690,
+      "description": ""
+    },
+    {
+      "videoId": "tlFUygXJfMA",
+      "title": "sebulan pake skincare murah dan….",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 464,
+      "description": ""
+    },
+    {
+      "videoId": "emLw6RPLMVc",
+      "title": "Belanja bulanan first impression : guelle , hanasui , dearme beauty etc",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1900,
+      "description": ""
+    },
+    {
+      "videoId": "8PidQwtuXZo",
+      "title": "VLOG AMATIR - WALAUPUN GEJALA TIPES TETEP HARUS ONN - BUKBER BIKIN ES BUAH PAKEE GAREMM",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 878,
+      "description": ""
+    },
+    {
+      "videoId": "ElNHq7jtOpc",
+      "title": "MOTHER OF POUT",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 48,
+      "description": ""
+    },
+    {
+      "videoId": "9qbrmmaIQy8",
+      "title": "VLOG AMATIR KE BALI NIKAHAN SAHABAT AKU - REVIEW FIRST CLASS GARUDA INDONESIA! WORTH IT GA YA?",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1139,
+      "description": ""
+    },
+    {
+      "videoId": "tqgW8r6t5Zo",
+      "title": "Teh ocha kaget denger tanggapan anaknya soal dia #Talksya Eps 23 - Teh ocha Rossa!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4291,
+      "description": ""
+    },
+    {
+      "videoId": "n2yaRBycGXo",
+      "title": "AHMAD TIBA TIBA CULIK AKU KE DUBAIII!!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1365,
+      "description": ""
+    },
+    {
+      "videoId": "xtHaiPHfvjM",
+      "title": "Gak nyangka aku salah banyak!!  Battle Parfume Racikan vs Asli",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 692,
+      "description": ""
+    },
+    {
+      "videoId": "xExJdFT_GEQ",
+      "title": "Tutorial Makeup Photoshoot 'My Perfect Nude Lip Cream' with Dany Barca!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 805,
+      "description": ""
+    },
+    {
+      "videoId": "LV5O6UK97w8",
+      "title": "Pernah sampe di telfon haters karena konten! - Talksya Eps #22 RayeAndrePila",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4872,
+      "description": ""
+    },
+    {
+      "videoId": "r2HazQ0_cjU",
+      "title": "RETINOL RINGAN DAN AMAN UNTUK PEMULA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 506,
+      "description": ""
+    },
+    {
+      "videoId": "Hta1M2WGLM4",
+      "title": "BTS PHOTOSHOOT BARENG NAGITA RACHEL VENNYA DKK  & AKU DIPACKING-IN BAJU BUAT KE DUBAI!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1022,
+      "description": ""
+    },
+    {
+      "videoId": "DQvpGv_MI4k",
+      "title": "MOP launching lip product lagi !!! Please welcome, My Perfect Nude Lip Cream 🦋",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 984,
+      "description": ""
+    },
+    {
+      "videoId": "KEXPB4JOLHA",
+      "title": "BELANJA BULANAN FIRST IMPRESSION !! originote , pinkflash, luxcrime , sea makeup etc",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1557,
+      "description": ""
+    },
+    {
+      "videoId": "oBml2inkEzI",
+      "title": "REKAP KEGIATAN TASYA FARASYA DI BULAN JANUARI",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1385,
+      "description": ""
+    },
+    {
+      "videoId": "P9oAvPocHQg",
+      "title": "Tasya Farasya Approved 2023 - Best skincare , makeup , tools !",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2576,
+      "description": ""
+    },
+    {
+      "videoId": "YXdcdPgMRQ8",
+      "title": "KENAPA SIH BLUSH ON MOP KAYAK GITU?!?!",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1060,
+      "description": ""
+    },
+    {
+      "videoId": "nWY3NWwsI1I",
+      "title": "LAST DAY JXB LANJUT ZUMBA SAMA KEANU NAGITA & RACHEL VENNYA",
+      "publishedAt": "2025-01-01",
+      "publishedText": "2 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1082,
+      "description": ""
+    },
+    {
+      "videoId": "1vUg6YQsCCo",
+      "title": "JAKARTA X BEAUTYY MOP DPT AWARDSS!!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1407,
+      "description": ""
+    },
+    {
+      "videoId": "fxxXPSD2PJM",
+      "title": "BODY SERUM TONE UP FAVORITE AKU SAAT INI",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 372,
+      "description": ""
+    },
+    {
+      "videoId": "rXlJtG9cvdo",
+      "title": "BEHIND THE SCENE TALKSYA KEDATANGAN HABIB HUSEIN JAFAR DAN KEANUAGLLL!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 615,
+      "description": ""
+    },
+    {
+      "videoId": "xUo1UA_2C0Q",
+      "title": "REPOOTT MAIN GAMES SAMA KEANU #TalkSya Games Eps 21",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 557,
+      "description": ""
+    },
+    {
+      "videoId": "Sfk5veaSXpg",
+      "title": "KEANU UDAH MENTOK PANSOS KE NAGITA #talksya Eps 21",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3319,
+      "description": ""
+    },
+    {
+      "videoId": "iaDOPMSa6IQ",
+      "title": "Omg ini rasanya makan nasi padang di padang 🤤",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1547,
+      "description": ""
+    },
+    {
+      "videoId": "JD9oyST29o8",
+      "title": "HABIB HUSEIN JA’FAR MAU POLIGAMI GAK? #talksya Eps 20",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4254,
+      "description": ""
+    },
+    {
+      "videoId": "JfAb03I2yuo",
+      "title": "HABIB HUSEIN JAFAR BAHAS MENTAL HEALTH APAKAH KURANG IMAN?  Part 1 #talksya Eps 20",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3226,
+      "description": ""
+    },
+    {
+      "videoId": "NZf06Lu8VWk",
+      "title": "CLAIMNYA SIH BISA KERINGIN RAMBUT DALAM 4 MENIT AFFA IYAAA?",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 507,
+      "description": ""
+    },
+    {
+      "videoId": "dNOlg7ZGYXA",
+      "title": "VLOG AMATIR SPESIAL UNTUK SAUDARA KITA DI PALESTINA💙",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1279,
+      "description": ""
+    },
+    {
+      "videoId": "-Gla98yA-Ok",
+      "title": "TOUR KANTOR CINTA LAURA GEDE BGTT",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1099,
+      "description": ""
+    },
+    {
+      "videoId": "l8nYCCctwB8",
+      "title": "BELIIN BABA MOBILLL + NGINEP DI PRESIDENTIAL SUITE PULLMAN BUAT FASHION SHOW BARENG KA LUCKY HALIM",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1695,
+      "description": ""
+    },
+    {
+      "videoId": "AcOwNlE08d8",
+      "title": "YANG PUNYA PERMASALAHAN BIBIR KERING DAN PECAH2 KUMPUL",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 427,
+      "description": ""
+    },
+    {
+      "videoId": "NKd3PyzQoM8",
+      "title": "PERTAMA KALI NYOBAIN PARAGLAIDING TERUS AKU BELI MOBIL BARUU",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1042,
+      "description": ""
+    },
+    {
+      "videoId": "QAVO4ydM_1A",
+      "title": "AKU DIUNDANG KA NAJWA SHIHAB DEGDEGAAAN AAA",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 947,
+      "description": ""
+    },
+    {
+      "videoId": "RcmXlTSGfmM",
+      "title": "KEREN BGT ACTING MAUDYY!! GAMES TALKSYA EPS 19 #talksya Eps 19",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 281,
+      "description": ""
+    },
+    {
+      "videoId": "TfMUeEOxa2M",
+      "title": "3 Product Scarlett Best of the Best 2023",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 356,
+      "description": ""
+    },
+    {
+      "videoId": "oB3SfBdI6ao",
+      "title": "TERNYATA ADA LOH PELAJARAN YANG MAUDY GASUKA! Maudy Ayunda #talksya Eps 19",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3858,
+      "description": ""
+    },
+    {
+      "videoId": "7sMztdxq1Ls",
+      "title": "SEMPET RAGU TP TERNYATA LO WORTH IT BGT MS GLOWWW!!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 514,
+      "description": ""
+    },
+    {
+      "videoId": "Lx5oYs_r5ic",
+      "title": "ILMU PENGETAHUAN TALKSYA TEST KEMAMPUAN PARA IBU2 PAKE SOAL SD #Talksya Eps 18",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 557,
+      "description": ""
+    },
+    {
+      "videoId": "skmG8U-pRjs",
+      "title": "GOLDEN BLACK COFFEE ADA DI BOGORR!!!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1130,
+      "description": ""
+    },
+    {
+      "videoId": "2npAfcdzw98",
+      "title": "SUKA DUKA MENJADI JANDA Nathania Angeline & Vicky Alaydrus #Talksya Eps 18",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 5103,
+      "description": ""
+    },
+    {
+      "videoId": "C8I5qfn5IzE",
+      "title": "KUPAS TUNTAS PARFUM MOP TERBARU - mother of pearl perfumery review",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1266,
+      "description": ""
+    },
+    {
+      "videoId": "ZSPyWhb_6kA",
+      "title": "DAY 5 PARIS - HAMPIR BELI BAJU 1.5M!!!! 🥲",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1067,
+      "description": ""
+    },
+    {
+      "videoId": "Ltj9KRl40Ig",
+      "title": "DAY 4 PARIS PINDAH KE HOTEL DI TENGAH OPERA",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1252,
+      "description": ""
+    },
+    {
+      "videoId": "FSyYVN1zKoU",
+      "title": "DAY 3 PARIS TASYA BANTING BANTINGAN SAMA ENZY DI LAB",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1078,
+      "description": ""
+    },
+    {
+      "videoId": "DZ2u9quJK2A",
+      "title": "Day 2 Paris   EXCLUSIVE INTERVIEW KENDALL JENNER NYARANIN DIA PAKE DASTER!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1315,
+      "description": ""
+    },
+    {
+      "videoId": "8ilyZBVt_lw",
+      "title": "Day 1 Paris langsung Interview exclusive sama Aiswarya Rai The most Beautiful Lady in the world!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1371,
+      "description": ""
+    },
+    {
+      "videoId": "ZTtFgqRSNrQ",
+      "title": "PERTAMA KALI JADI MODEL RUNWAY!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 790,
+      "description": ""
+    },
+    {
+      "videoId": "OTdNuxClUQ8",
+      "title": "LATIHAN MERMAID PERTAMA KALI WITH COACH LANJUT KE KAMPUS AKU FKG TRISAKTI!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1337,
+      "description": ""
+    },
+    {
+      "videoId": "d-ynY2nVKKw",
+      "title": "TES PENGETAHUAN FELICYA!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 412,
+      "description": ""
+    },
+    {
+      "videoId": "bQQxolOXxAk",
+      "title": "ALASAN SCARLETT PAKAI K-POP IDOL SEBAGAI BRAND AMBASSADOR - Felicya Angelista #Talksya Eps 17",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3108,
+      "description": ""
+    },
+    {
+      "videoId": "Dr_FBoWgdAk",
+      "title": "BU ALA BIKIN PESTA ULANG TAHUN DI RUMAH HIJAUU SUPER RAMEEE!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1308,
+      "description": ""
+    },
+    {
+      "videoId": "srV563GaT7Q",
+      "title": "FADIL JAIDI AUL TUTORIAL HIDUP GAMESNYA GARING TAPI BISA BIKIN NGAKAK 1 BULAN",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 445,
+      "description": ""
+    },
+    {
+      "videoId": "ntzLUl1VYr4",
+      "title": "TERTEKAN UNTUK JADI LUCU !  FADIL JAIDI & AUL TUTORAL HIDUB  #Talksya Eps 16",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4526,
+      "description": ""
+    },
+    {
+      "videoId": "RJjEUNZ-By0",
+      "title": "Douyin Makeup sambil ngecek nama aku di google",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1080,
+      "description": ""
+    },
+    {
+      "videoId": "7mcGkZ_tASA",
+      "title": "LAST DAY IN JAPAN DARI TAMAN BUNGA HIMAWARI LANJUT KE YOKOHAMA THEME PARK",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1224,
+      "description": ""
+    },
+    {
+      "videoId": "lXX3AOpRrlY",
+      "title": "PERGI KE SHIBUYA SKY JEPANG - DAN BELANJA PARFUME WANGINYA KYK TOILET 😱",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1443,
+      "description": ""
+    },
+    {
+      "videoId": "VWCDBdqJj8Q",
+      "title": "GALA DINNER DI JEPANG + SURPRISE VIRTUAL BU ALA IN STYLE",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1693,
+      "description": ""
+    },
+    {
+      "videoId": "C-CcHDZKtqI",
+      "title": "AKU KE JEPANG LAGIII - BARU 2 HARI UDAH KALAP BELANJA",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1628,
+      "description": ""
+    },
+    {
+      "videoId": "nbYBmkkEejs",
+      "title": "Latihan Mermaid sama Pentolan mermaid RiaRicis & Nandaarsynta - Runaway Walk with ka KimmyJayanti",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1474,
+      "description": ""
+    },
+    {
+      "videoId": "iw8BBsY5M8g",
+      "title": "TEBAK PRODUK BIO AQUA",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 283,
+      "description": ""
+    },
+    {
+      "videoId": "ce_YzwGRlrg",
+      "title": "BIOAQUA ILLEGAL?? #Talksya Eps 15 - Riyanto Owner BioAqua",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2285,
+      "description": ""
+    },
+    {
+      "videoId": "FVD36HA1rbM",
+      "title": "JEROME POLIN JADI ARAB SEHARIAN PLUS AKU NYELEM SAMPE KEDALAMAN 10M! 😱",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1886,
+      "description": ""
+    },
+    {
+      "videoId": "OtIwlyMUSRs",
+      "title": "MAKEUP 10 MENIT REALISTIS - cuma pake 5 produk",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 541,
+      "description": ""
+    },
+    {
+      "videoId": "ZDvqpGECS8M",
+      "title": "MARMER KRISTAL 20JT SEMETER - OTW KERJA KERAS 😭",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1227,
+      "description": ""
+    },
+    {
+      "videoId": "-QFhzHU5GHQ",
+      "title": "JXB HARI KE 2 SAMPAI HARI KE 4 BU ALA BUKA BOOTH MOP PAS LAGI DITUTUP!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1352,
+      "description": ""
+    },
+    {
+      "videoId": "BNwX1ffv1Nc",
+      "title": "JXB DAY 1 BOOTH MOP RASANYA MAU ROBOH + KETEMU PAK ANIES BASWEDAN DI BOOTH😱😱",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1297,
+      "description": ""
+    },
+    {
+      "videoId": "1wZoRRVZcP4",
+      "title": "FINALLY SELESAI JUGA ROADSHOW AKU TERAKHIR DI JAKARTA!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 933,
+      "description": ""
+    },
+    {
+      "videoId": "c46OXfQNVFk",
+      "title": "ROADSHOW KE BANDUNG SETELAH SEKIAN LAMA GA KE BANDUNG!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1192,
+      "description": ""
+    },
+    {
+      "videoId": "78jJc8lf_9w",
+      "title": "ROADSHOW KEDUA AKU KE SURABAYA SAMBIL TREATMENT DI CHANEL 😍😍",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1755,
+      "description": ""
+    },
+    {
+      "videoId": "KKj2JX0qUwE",
+      "title": "BALI DAY 1 - GULAT SAMA BABA AHMAD + KESERUAN ROADSHOW MOP",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1897,
+      "description": ""
+    },
+    {
+      "videoId": "jWu7aDAvwsQ",
+      "title": "DRAMA KOPER KETINGGALAN JADI DI COLOMBO - SRI LANKA GABAWA APA APA🙂🙂",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2128,
+      "description": ""
+    },
+    {
+      "videoId": "shd9OuCwweM",
+      "title": "KERJA KERAS DI MALDIVES SEHARIAN - part 4",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1121,
+      "description": ""
+    },
+    {
+      "videoId": "U5IhaQ46tpE",
+      "title": "KAMUS PARAGON - PADA BISA JAWAB GA YA?",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 424,
+      "description": ""
+    },
+    {
+      "videoId": "tlChPNnEHnc",
+      "title": "200ribu make up full face jadi snow white - pake OMG beauty!!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 915,
+      "description": ""
+    },
+    {
+      "videoId": "GAzb5SSWAz0",
+      "title": "13 BRAND TERBESAR ! wardah makeover emina labore dll!!  - Dr. Sari Chairunnisa, Sp.KK#TalksyaEps14",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3815,
+      "description": ""
+    },
+    {
+      "videoId": "f3XeTnF2SXs",
+      "title": "nyobain kamar water villa di maldives 170 juta per malem!! worth it !!!  -  Part 3",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1835,
+      "description": ""
+    },
+    {
+      "videoId": "dDU7zmxHerg",
+      "title": "NEKAT BGT KETEMU HIU GABISA BERENANG LEPAS PELAMPUNG! !! Part 2",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2104,
+      "description": ""
+    },
+    {
+      "videoId": "FV52gS-L29Y",
+      "title": "KETINGGALAN PASPOR PAS MAU BERANGKAT KE MALDIVES !! PART 1",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1558,
+      "description": ""
+    },
+    {
+      "videoId": "p-NMBZrXiF4",
+      "title": "beli buah belasan juta rekomendasi Jerome & Ka Nagita - hari terakhir di jepang - vlog amatir part 9",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1163,
+      "description": ""
+    },
+    {
+      "videoId": "0GfNye0BV3g",
+      "title": "RAHAT BGT ACA NGIDAM DANAU-AMAL SALAH HARGA BELI JAKET OFF-WHITE 800 RB TERNYATA  8 JUTA PART 8",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1986,
+      "description": ""
+    },
+    {
+      "videoId": "ca_8VGtxpls",
+      "title": "NGOSONGIN LEMARIII! baju jutaan aku jual ratus ribu ajaa - vlog amatir",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1052,
+      "description": ""
+    },
+    {
+      "videoId": "NKV_S_y6MpQ",
+      "title": "Ayang happy bgt di Tokyo Disneyland  !!!!  - vlog amatir japan part 7",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1539,
+      "description": ""
+    },
+    {
+      "videoId": "pFbUBTzeDTI",
+      "title": "ngakak banget Makeover amal malah jadi Debt collector😂 /Belanja baju lucu buat abel cantika!! part 6",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1509,
+      "description": ""
+    },
+    {
+      "videoId": "fxtaVu0Qj8U",
+      "title": "PERTAMA KALI NONTON BIOSKOP DI JEPANG!! tasya nonton litte mermaid dan keseruan lainnya!!! Part 5",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1669,
+      "description": ""
+    },
+    {
+      "videoId": "B01moKpR72k",
+      "title": "ayang happy dan kita kalap semua di universal!!! seru bgt liat hoghwarts - vlog amatir japan part 4",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1472,
+      "description": ""
+    },
+    {
+      "videoId": "jXayvfC9Z7M",
+      "title": "KETINGGALAN PASPOR DI Tokyo !!!kacauuu - vlog amatir japan part 3",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2497,
+      "description": ""
+    },
+    {
+      "videoId": "kFEpudGSJag",
+      "title": "Vlog amatir Kekenyangan Daging di jepang part 1",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1110,
+      "description": ""
+    },
+    {
+      "videoId": "XNPaZq4qfds",
+      "title": "JALAN2 BORONG SEMUA BELANJAAN DI JEPANG! - vlog amatir japan part 2",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1220,
+      "description": ""
+    },
+    {
+      "videoId": "jb1gDavS2Zk",
+      "title": "Kekenyangan Daging di jepang !!! ampe keleyengan-vlog amatir japan part 1",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 61,
+      "description": ""
+    },
+    {
+      "videoId": "YGt4rbEUY5M",
+      "title": "vlog amatir surprise bday ga selesai2 , kado ultah buat diri sendiri, sampe packing ke japan riweh!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1266,
+      "description": ""
+    },
+    {
+      "videoId": "JmgiCwYxE-k",
+      "title": "Sempat depresi urus anak dan berdarah darah menyusui ! mom talk Mira & Dwi Handa  #Talksya - Eps 13",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 5603,
+      "description": ""
+    },
+    {
+      "videoId": "pjN87N1FmHk",
+      "title": "Fadil jaidi maksa aku makan lele pertama kali! vlog amatir",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2579,
+      "description": ""
+    },
+    {
+      "videoId": "gefQ7WBVEls",
+      "title": "TEBAK LAGU BERSAMA RAISA",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 203,
+      "description": ""
+    },
+    {
+      "videoId": "AcPZYnDWvJY",
+      "title": "MEWAH BGT KERETA 40 JUTA ! - tapi worth it! vlog amatir ke jogja",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1806,
+      "description": ""
+    },
+    {
+      "videoId": "UG5Npj66MrA",
+      "title": "Raisa andriana gamau  di atur parenting anak sampai bahas beauty brandnya !  - #Talksya Eps 12",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3282,
+      "description": ""
+    },
+    {
+      "videoId": "Q94HmCit0Nk",
+      "title": "IPB ilmu pengetahuan Buttonscarves -  produknya banyak banget",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 277,
+      "description": ""
+    },
+    {
+      "videoId": "HyAtBdxrySQ",
+      "title": "Jatuh bangun Buttonscarves jadi brand local luxury - Linda Anggrea #Talksya Eps.11",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3897,
+      "description": ""
+    },
+    {
+      "videoId": "TaBNMmRRY1U",
+      "title": "VLOG AMATIR - gitu gitu aja keseharian saya",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1017,
+      "description": ""
+    },
+    {
+      "videoId": "ZR2ce4BqVjQ",
+      "title": "Perempuan berkharisma dan independent! Mami Titi DJ dan ibu ala instyle #Talksya Eps.10",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3334,
+      "description": ""
+    },
+    {
+      "videoId": "xFKuZBzLUc4",
+      "title": "Jangan Asal Pilih Nama Anak ! - Habib Syahdu #Talksya Eps.9",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2901,
+      "description": ""
+    },
+    {
+      "videoId": "g59sS1S6iag",
+      "title": "KELAS MAKEUP ! - belajar eye makeup look pemula",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1007,
+      "description": ""
+    },
+    {
+      "videoId": "Mh_QOoFh88A",
+      "title": "ELOI COCO GABISA DIEM",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1118,
+      "description": ""
+    },
+    {
+      "videoId": "-pIVPhJGx-E",
+      "title": "Truth or drink with rachel vennya",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 346,
+      "description": ""
+    },
+    {
+      "videoId": "eAlo_75ElCg",
+      "title": "BONGKAR MAKEUP BIKIN PUYENGGGG! skalian giveaway!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 639,
+      "description": ""
+    },
+    {
+      "videoId": "o8FDPuEHphM",
+      "title": "KELAS MAKEUP ! - belajar tirusin pipi chubby",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 939,
+      "description": ""
+    },
+    {
+      "videoId": "WHYSYSwMXlg",
+      "title": "Co parenting ga semudah itu abang biru capek pindah - pindah rumah - Rachel Vennya #Talksya Eps.8",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2692,
+      "description": ""
+    },
+    {
+      "videoId": "YhOLt2v7kFg",
+      "title": "Produk baru focallure mana yg yes mana yg NO ?!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 951,
+      "description": ""
+    },
+    {
+      "videoId": "6lVqCN8YcqQ",
+      "title": "Vlog amatir-Tas hermes aku dilukis cantik bgt sambil talkshow di 8th anniv sociolla bahas sunscreen",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 770,
+      "description": ""
+    },
+    {
+      "videoId": "PC5E6Lq26uQ",
+      "title": "Bisa bisanya body mist kayak gini???!!  Murah banget pulaa!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 726,
+      "description": ""
+    },
+    {
+      "videoId": "5zSMY1xAAD8",
+      "title": "Tebak isi didalam box! Sampe jerit jeritan! - Nagita Slavina",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 426,
+      "description": ""
+    },
+    {
+      "videoId": "b9zqKSvrg-Y",
+      "title": "Nagita Slavina gasuka dipuji?? #Talksya Eps.7",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2986,
+      "description": ""
+    },
+    {
+      "videoId": "6N5X_TqTnsA",
+      "title": "Vlog amatir - MOP collab Jewelry !!! akhirnya bisa di reveal 🥺 mop x croix collection",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 644,
+      "description": ""
+    },
+    {
+      "videoId": "3jULe4J4SH8",
+      "title": "TEBAK NAMA NAMA ARTIS - BANYAK YG BIKIN TASYA HANUM BINGUNG",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 277,
+      "description": ""
+    },
+    {
+      "videoId": "1eUdicm2o5A",
+      "title": "Beban Jaga nama baik keluarga dan tuntutan pekerjaan? - Tasya Sayeed & Hanum Mega #Talksya Eps.6",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3434,
+      "description": ""
+    },
+    {
+      "videoId": "-Iq9sBqzaSs",
+      "title": "RAHASIA MUA HITS - catch up kehidupan sambil belajar makeup wedding vinna gracia",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1836,
+      "description": ""
+    },
+    {
+      "videoId": "B7ryIqEJAJk",
+      "title": "REAL VS FAKE LADY DIOR 70JT VS 6JT",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 215,
+      "description": ""
+    },
+    {
+      "videoId": "fLp0KxXjODQ",
+      "title": "Vlog amatir Dateng Ke Event bareng bu ala sampe fashion show brand galih",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1269,
+      "description": ""
+    },
+    {
+      "videoId": "frKHhZch1ec",
+      "title": "Mother of Pearl x Tex Saverio full info product",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1128,
+      "description": ""
+    },
+    {
+      "videoId": "gdkbygebO_8",
+      "title": "OLD MONEY vs LOUD fashion - APA BEDANYA? - Fendibeau & Harumips #Talksya Eps.5",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 5039,
+      "description": ""
+    },
+    {
+      "videoId": "xSG3YcZpR7s",
+      "title": "IPS - Ilmu Pengetahuan Somethinc😍Tasya vs Ci Irene, siapa pemenangnya???",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 755,
+      "description": ""
+    },
+    {
+      "videoId": "h_avkpqg-b4",
+      "title": "1 bulan pernah cuma laku 3 botol ?? - Irene Ursula Founder Somethinc #Talksya eps. 4",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3972,
+      "description": ""
+    },
+    {
+      "videoId": "BVLGHVK8T8o",
+      "title": "SURABAYA TRIP ! - pertama kali naik pesawat bareng anak2 setelah 3 taun ga kemana mana !",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2289,
+      "description": ""
+    },
+    {
+      "videoId": "qhoYBQgHSuk",
+      "title": "CEK INTUISI - Cuma di Talksya Gloria Elsa Kaya Gini!!!!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 254,
+      "description": ""
+    },
+    {
+      "videoId": "s-jzsfQOlGU",
+      "title": "Jenazah Titip Pesan Terakhir Setelah Dirias - Gloria Elsa Perias Jenazah #Talksya eps. 3",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4307,
+      "description": ""
+    },
+    {
+      "videoId": "cDbyRDiiMA4",
+      "title": "TEBAK NAMA - NAMA ARTIS - MASA PADA GATAU SI?",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 422,
+      "description": ""
+    },
+    {
+      "videoId": "M_kuCYUptug",
+      "title": "Perjuangan untuk bertahan gak mudah!! - Abel Cantika, Nanda Arsyinta, Kiara Leswara #Talksya Eps 2",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 3972,
+      "description": ""
+    },
+    {
+      "videoId": "2wzCojF1QU4",
+      "title": "REVIEW PARFUM SUPERMARKET body mist Côte d'Azur Champagne",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 710,
+      "description": ""
+    },
+    {
+      "videoId": "inwPd0zExa8",
+      "title": "Vlog amatir - ka gigi bawa jajarans ke kantor !",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1276,
+      "description": ""
+    },
+    {
+      "videoId": "8jk34ALCAOY",
+      "title": "THIS or THAT? - mending saldo atm ilang daripada account sosmed 😂 #Talksya",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 187,
+      "description": ""
+    },
+    {
+      "videoId": "FSH3wvPqZus",
+      "title": "Kejamnya Bisnis Beauty  - Titan Tyra & Aghnia Punjabi #Talksya eps. 1",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 4402,
+      "description": ""
+    },
+    {
+      "videoId": "RLB-eMYjfO4",
+      "title": "Vlog Amatir - aku mau bikin podcast!",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1060,
+      "description": ""
+    },
+    {
+      "videoId": "OyL7E2KBQ1o",
+      "title": "Vlog amatir - nganterin ayang daftar sekolah",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 906,
+      "description": ""
+    },
+    {
+      "videoId": "A7XVwTFus_M",
+      "title": "Vlog amatir  -  Cincin berlian aku ilang ! 🥲",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 987,
+      "description": ""
+    },
+    {
+      "videoId": "9hlNNhUn9XU",
+      "title": "WAJIB COBA !! teknik makeup MUAnya hailey bieber dan kendall jenner yg lagi viral",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 815,
+      "description": ""
+    },
+    {
+      "videoId": "2hz1qGavHqk",
+      "title": "Vlog amatir - BACK TO WORK with ayang",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 926,
+      "description": ""
+    },
+    {
+      "videoId": "chfPqEglQFg",
+      "title": "RAHASIA MAKEUP MUA HITS ! - dandanin mba dirumah",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 711,
+      "description": ""
+    },
+    {
+      "videoId": "MWKV42ZWxUw",
+      "title": "Belanja bulanan first impression ! makeup by mario, Rare Beauty, patrick ta",
+      "publishedAt": "2024-01-02",
+      "publishedText": "3 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1314,
+      "description": ""
+    },
+    {
+      "videoId": "m_-u4im41TA",
+      "title": "BEST MAKEUP , PARFUM and TOOLS 2022 ! tasya farasya beauty awards 2022 part 2",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1503,
+      "description": ""
+    },
+    {
+      "videoId": "tnRYx46HzBQ",
+      "title": "BEST SKINCARE BODYCARE HAIRCARE 2022 ! tasya farasya beauty awards 2022 part 1",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1227,
+      "description": ""
+    },
+    {
+      "videoId": "JwuscMS9tOg",
+      "title": "Luxcrime one brand tutorial !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 742,
+      "description": ""
+    },
+    {
+      "videoId": "IygEyNfuoc0",
+      "title": "Review Varian Baru SKIN1004",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 372,
+      "description": ""
+    },
+    {
+      "videoId": "Z10SlbcBxQo",
+      "title": "YANG KALIAN TUNGGU-TUNGGU! REVIEW PARFUM SUPERMARKET PUCELLE Part 1",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 592,
+      "description": ""
+    },
+    {
+      "videoId": "2RfUvtVSUtQ",
+      "title": "VLOG AMATIR Photoshoot Baby Newborn",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 812,
+      "description": ""
+    },
+    {
+      "videoId": "JXQZP1P4k0M",
+      "title": "Welcome Baby Hasan Isa Assegaf",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1592,
+      "description": ""
+    },
+    {
+      "videoId": "CjSfsn0Uo6E",
+      "title": "UNBOXING DAN PACKING SIAP2 MAU LAHIRAN BABY ISA !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1225,
+      "description": ""
+    },
+    {
+      "videoId": "kPf6sWkEAZc",
+      "title": "RAHASIA MAKEUP MUA HITS - MUA paling EFISIEN DAN MINIM PRODUK! danybarca",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1677,
+      "description": ""
+    },
+    {
+      "videoId": "24sJ_TWcsI8",
+      "title": "REVIEW SHAMPOO, TREATMENT, ULTRA SERUM NO 1 DI KOREA",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 627,
+      "description": ""
+    },
+    {
+      "videoId": "2IDL2gLzrIE",
+      "title": "Battle 3 macam toner Pyukang Yul yang berbeda",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 378,
+      "description": ""
+    },
+    {
+      "videoId": "ZTuUlSYDhEQ",
+      "title": "hasilnya flawlesssss bgttt cinta bgt",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 255,
+      "description": ""
+    },
+    {
+      "videoId": "4np-yIzJJnc",
+      "title": "RAHASIA MAKEUP MUA HITS ! - trend editorial celebrity makeup bareng vagueskin",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1752,
+      "description": ""
+    },
+    {
+      "videoId": "cYLe74sTwi4",
+      "title": "Vlog amatir - beli tas chanel cantik banget sampe  seharian bareng Bunda Ashanty",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 892,
+      "description": ""
+    },
+    {
+      "videoId": "igPl5zpN5ts",
+      "title": "Vlog amatir - MAIN KE KANTOR INSTAGRAM !! dan keseruan lainnya",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1240,
+      "description": ""
+    },
+    {
+      "videoId": "wsZB1xuBy5M",
+      "title": "Vlog amatir nginep di hotel 1 team!! mop launching parfum baru",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 881,
+      "description": ""
+    },
+    {
+      "videoId": "eXhu4AB6vVw",
+      "title": "Vlog amatir - Aku dikasih mesin capit seneng bgt!!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 762,
+      "description": ""
+    },
+    {
+      "videoId": "H49mVHqKH6A",
+      "title": "Vlog amatir -  Seru Banget Shooting Bareng Kakjill !! aktivitas bulan ini",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1055,
+      "description": ""
+    },
+    {
+      "videoId": "R4VbKWV9kHE",
+      "title": "PARFUM UNDER 50 RIBU TAPI BENERAN MEWAH ! eloi coco gokil bgt",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 862,
+      "description": ""
+    },
+    {
+      "videoId": "Apdbz-SbNWk",
+      "title": "Shampoo Bumil Friendly, Review SimplyO Haircare from Korea !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 585,
+      "description": ""
+    },
+    {
+      "videoId": "-ggJr-pp_PU",
+      "title": "Bismillah Akhirnya MotherofPearl Launching Foundation, Review SO X TRA Peptides Sunscreen Foundation",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 735,
+      "description": ""
+    },
+    {
+      "videoId": "icZ7vuRF-io",
+      "title": "BELI PULUHAN parfum ZARA !! aku kasi tau mana yg enak dan awet",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 949,
+      "description": ""
+    },
+    {
+      "videoId": "4zzJFTcW2fo",
+      "title": "Seru banget acara ulang taun ayang kayak nikahan !  Vlog amatir",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1524,
+      "description": ""
+    },
+    {
+      "videoId": "NOQd2NNwyCo",
+      "title": "RECREATE MAKE UP LISA BLACKPINK CHECK !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 608,
+      "description": ""
+    },
+    {
+      "videoId": "9yEpNVCFRss",
+      "title": "AKU BELI SEMUA PARFUM DI MINISO ! aku kasi tau mana yang wanginya enak!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 886,
+      "description": ""
+    },
+    {
+      "videoId": "73L9uVWSfwE",
+      "title": "REKOMENDASI PARFUM LOKAL PART 2 !!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 874,
+      "description": ""
+    },
+    {
+      "videoId": "bzKHrGwrByQ",
+      "title": "TUTORIAL MAKE UP WISUDA &  Prom Night 2022(THAI INSPIRED MAKEUP)",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 816,
+      "description": ""
+    },
+    {
+      "videoId": "z5NQS32Z6Ko",
+      "title": "WHAT TO BUY EPISODE 5 !! rekomendasi makanan sampe makeup seru",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 801,
+      "description": ""
+    },
+    {
+      "videoId": "P8cmPri2bd0",
+      "title": "Seru banget Dateng ke Grand Final Puteri Indonesia 2022",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 617,
+      "description": ""
+    },
+    {
+      "videoId": "xAQYq4I2RBM",
+      "title": "Happy Birthday To us , Kerusuhan Ulang tahun si 3 Gemini Tasya,Tasyi dan Ka Cepi",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 960,
+      "description": ""
+    },
+    {
+      "videoId": "NCgPjpHlem8",
+      "title": "Vlog Lebaran Bareng bu ala & sekeluarga, Hari Pertama masuk kerja BTS Gucci Challenge",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 845,
+      "description": ""
+    },
+    {
+      "videoId": "vcA7lCucwj0",
+      "title": "Nonton Gala Premiere KKN di Desa Penari Bareng Team !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 932,
+      "description": ""
+    },
+    {
+      "videoId": "Bob5yGzgr1Y",
+      "title": "Seminggu ini Collab Cherry wish,BUND Lifetainment,Ria Ricis & Bu ala",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1564,
+      "description": ""
+    },
+    {
+      "videoId": "KGv5bhcaWqk",
+      "title": "Dandanin Ria Ricis Sambil Qna ! RICIS MAU GENDER REVEAL",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1330,
+      "description": ""
+    },
+    {
+      "videoId": "NFaQouTMSiQ",
+      "title": "45 JUTA PERMALAM? Cantik Banget ! Bukber Bareng Team Westin Jakarta",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 715,
+      "description": ""
+    },
+    {
+      "videoId": "hOwQYnPF6eg",
+      "title": "Tahan lama ? Kita buktikan  Review YOU Rouge Power Matte Lip Cream",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 631,
+      "description": ""
+    },
+    {
+      "videoId": "Pc2Fx3IVDKs",
+      "title": "MAKEUP IN ANYA GERALDINE SAMPE CURHAT PACAR BARU ANYA !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1090,
+      "description": ""
+    },
+    {
+      "videoId": "-QD9JXlQ0qU",
+      "title": "AKTIVITAS MINGGU INI, KETEMU ANYA DAN KE ULANG TAHUN ANAKNYA TASYI !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 921,
+      "description": ""
+    },
+    {
+      "videoId": "YxlUwvKpph8",
+      "title": "Review All Variant Grace and Glow! Beneran Bagus Gakk Sih?😱”",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 495,
+      "description": ""
+    },
+    {
+      "videoId": "9gToEE9p7r8",
+      "title": "LIBURAN KE RUMAH BU ALA DI SUKABUMI !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1088,
+      "description": ""
+    },
+    {
+      "videoId": "PP_jVieZLrs",
+      "title": "BENER GAK SIH SUNSCREEN AZARINE SPFNYA 45 PA++++ ?!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 474,
+      "description": ""
+    },
+    {
+      "videoId": "1m-I7IAKRk8",
+      "title": "BATTLE PARFUM MURAH SUPERMARKET ! aku kasi tau mana yang paling enak!!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1377,
+      "description": ""
+    },
+    {
+      "videoId": "udiSAsUiVKY",
+      "title": "AKTIVITAS MINGGU INI, AKU LASER MUKA !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 962,
+      "description": ""
+    },
+    {
+      "videoId": "H5lnyeqPZIQ",
+      "title": "DI MAKEUP IN SAMA KAK NAGITA - selalu ngakak bgt 😂",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1129,
+      "description": ""
+    },
+    {
+      "videoId": "UUEqRQWNBpI",
+      "title": "REKOMENDASI PARFUM LOKAL beda2 variasi wangi dan long lasting ! part 1",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 882,
+      "description": ""
+    },
+    {
+      "videoId": "KaLOPRpkf2w",
+      "title": "Vlog Amatir Belanja Dekorasi Studio !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 820,
+      "description": ""
+    },
+    {
+      "videoId": "X2xt53kfJ6c",
+      "title": "Bikin Skincare sendiri di rumah Check !!",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 436,
+      "description": ""
+    },
+    {
+      "videoId": "RkMeGPClvTo",
+      "title": "Tutorial Clean Make Up Look ! sambil Review wardah",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1047,
+      "description": ""
+    },
+    {
+      "videoId": "wns6SrD9dXM",
+      "title": "Kedatangan Shalom Razade dari Virgin The Series !",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1114,
+      "description": ""
+    },
+    {
+      "videoId": "UdzJohyw5CQ",
+      "title": "Vlog Amatir - obsesi hypnotherapy dan jadi bella swan",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 930,
+      "description": ""
+    },
+    {
+      "videoId": "4fXIzeSCpY4",
+      "title": "Vlog Amatir BTS Kalo aku bikin konten.. ribet ! wkwk",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 982,
+      "description": ""
+    },
+    {
+      "videoId": "x46fSyB1CCg",
+      "title": "Make up under 100rb! Review Azzura",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 885,
+      "description": ""
+    },
+    {
+      "videoId": "nNqQvQDu600",
+      "title": "di telfon penipu aku tipu balik 🙂 - vlog amatir 2022",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 926,
+      "description": ""
+    },
+    {
+      "videoId": "ZEp6NzaM8ho",
+      "title": "pas aku lahiran ayang 🥰",
+      "publishedAt": "2023-01-02",
+      "publishedText": "4 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 954,
+      "description": ""
+    },
+    {
+      "videoId": "eO8GNSG82XM",
+      "title": "BONGKAR GUDANG SAMPE REWIND 2021 - vlog amatir",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 824,
+      "description": ""
+    },
+    {
+      "videoId": "W9Ofx32y-kQ",
+      "title": "VLOG AMATIR ! desember recap",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 871,
+      "description": ""
+    },
+    {
+      "videoId": "GqXaO5o29zI",
+      "title": "BTS PHOTOSHOOT BAZAAR SAMA BU ALA DAN AYANG",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 696,
+      "description": ""
+    },
+    {
+      "videoId": "IvwQP9w374Q",
+      "title": "Best of the best MAKEUP 2021 part 2",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 946,
+      "description": ""
+    },
+    {
+      "videoId": "LmrOH1yLaow",
+      "title": "Best of the best SKINCARE 2021 part 1",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 925,
+      "description": ""
+    },
+    {
+      "videoId": "33dYD1WV8C4",
+      "title": "WHY DOES EVERYONE LOVE HAYEJIN?",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 822,
+      "description": ""
+    },
+    {
+      "videoId": "DPiqpjStZFo",
+      "title": "Ambar Janma | Manusia Harum HMNS PERTAMA DI DUNIA",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 762,
+      "description": ""
+    },
+    {
+      "videoId": "wPNDM9NHy6Q",
+      "title": "MY TOP 5 PERFUME 2021",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1500,
+      "description": ""
+    },
+    {
+      "videoId": "c_OPrmMlxTE",
+      "title": "VLOG AMATIR NYOBAIN power of mind sampe skincare beneath !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1381,
+      "description": ""
+    },
+    {
+      "videoId": "l9R7g9-_R8A",
+      "title": "TASYA Belanja Tas (Baghaul2021)",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 967,
+      "description": ""
+    },
+    {
+      "videoId": "9B4XwjMRfUI",
+      "title": "HARUS NONTON! Battle mascara lokal pt 2",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2145,
+      "description": ""
+    },
+    {
+      "videoId": "J-gmro17z3w",
+      "title": "AKU BELANJA MAKEUP LAGI! 😍",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1224,
+      "description": ""
+    },
+    {
+      "videoId": "vPBOvWkkyug",
+      "title": "BATTLE MASKARA LOKAL TERBAIK! part 1",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1336,
+      "description": ""
+    },
+    {
+      "videoId": "yzfCb7eFzyo",
+      "title": "VLOG AMATIR SEHARI BERSAMA BU ALA",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 906,
+      "description": ""
+    },
+    {
+      "videoId": "jCPKalyNEpY",
+      "title": "PAKE SKINCARE HEBOH Avoskin Your Skin Bae Selama 1 Bulan !!!?!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 547,
+      "description": ""
+    },
+    {
+      "videoId": "b99fXxaDxbM",
+      "title": "tetep romantis after punya anak ! LIFEPOD feat. Abel Cantika dan Ray!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1417,
+      "description": ""
+    },
+    {
+      "videoId": "_ipbzCWwbN8",
+      "title": "RAHASIA MAKE UP MUA HITS! // ULY NOVITA ART MAKEUP EXPERT",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 988,
+      "description": ""
+    },
+    {
+      "videoId": "sN25o13-VtU",
+      "title": "MAKEUP HAUL 25 JUTA DAPET APA AJAH ?! vlog amatir",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1209,
+      "description": ""
+    },
+    {
+      "videoId": "Fou7dWgbceE",
+      "title": "ZARA HAUL - hasil belanja aku ! vlog amatir",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 785,
+      "description": ""
+    },
+    {
+      "videoId": "xTpFdmxo3G4",
+      "title": "1 day with me ! keseharian ku yang hectic - vlog amatir part 3",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 838,
+      "description": ""
+    },
+    {
+      "videoId": "R7HBMcWcRiE",
+      "title": "WHAT TO BUY EPISODE 4 - KOK JADI MAKIN ADA ADA AJA YA PRODUKNYA?!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1491,
+      "description": ""
+    },
+    {
+      "videoId": "JVrpzL5_TJQ",
+      "title": "1 day with me vlog amatir part 2 !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 753,
+      "description": ""
+    },
+    {
+      "videoId": "gAJ9s5CRBqc",
+      "title": "PRODUK - PRODUK INI DAPAT 5 STARS DARI GOOGLE!! - KALAU DARI AKU BERAPA YA?",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 623,
+      "description": ""
+    },
+    {
+      "videoId": "8Xn2GcfQ_GA",
+      "title": "ARABIC VS KOREAN MAKEUP TUTORIAL",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 785,
+      "description": ""
+    },
+    {
+      "videoId": "udfUYEmBOeY",
+      "title": "1 day with tasya - makan daging harami",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1000,
+      "description": ""
+    },
+    {
+      "videoId": "Mo7njNmqvyo",
+      "title": "BATTLE SUAMI VS ISTRI bareng kak ussy dan kak andhika ! ep.2",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1750,
+      "description": ""
+    },
+    {
+      "videoId": "WQvAApwqJ3Y",
+      "title": "Bismillah, Brand makeup aku Mother Of Pearl ! FIRST LAUNCH 🦋",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1335,
+      "description": ""
+    },
+    {
+      "videoId": "YRa63L1gLsI",
+      "title": "Kerja sama Tasya farasya jadi Glowing Pt 2!!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 704,
+      "description": ""
+    },
+    {
+      "videoId": "EvE1U_LZL80",
+      "title": "RAHASIA MAKEUP MUA HITS ! lucky hakim MUA expert KILAT TETEP FLAWLESS",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1874,
+      "description": ""
+    },
+    {
+      "videoId": "8gSCV5YZzzk",
+      "title": "MUA NYA RED VELVET PUNYA  BRAND MAKE UP ?mari kita review barenbliss !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 765,
+      "description": ""
+    },
+    {
+      "videoId": "iyxSdZyqSQI",
+      "title": "RAHASIA MAKEUP MUA HITS NYA YSL BEAUTY NATIONAL MAKE UP ARTIST!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1792,
+      "description": ""
+    },
+    {
+      "videoId": "FD1cORHTH0o",
+      "title": "TUTORIAL MAKEUP SIMPLE PEMULA ! skalian colorfit series review",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 798,
+      "description": ""
+    },
+    {
+      "videoId": "KUPxpS3qckU",
+      "title": "TUTORIAL MAKEUP TAHUN 60an HARUS COBA BIKIN JUGA !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 983,
+      "description": ""
+    },
+    {
+      "videoId": "hOnpHdxHz4I",
+      "title": "MAKE UP FILTER TIKTOK TUTORIAL (ﾉ◕ヮ◕)ﾉ❤",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1349,
+      "description": ""
+    },
+    {
+      "videoId": "Yxnissa-kh0",
+      "title": "Level up your cleansing game dengan Aeris Beauté Smart Sonic Facial Cleanser",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 529,
+      "description": ""
+    },
+    {
+      "videoId": "paF9KwueIrY",
+      "title": "AKU BELAJAR NYANYI SAMA AMINDA",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1324,
+      "description": ""
+    },
+    {
+      "videoId": "fddamLq9ASo",
+      "title": "SKINCARE recommendation buat para bumil : Review setelah sebulan SKIN1004",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 677,
+      "description": ""
+    },
+    {
+      "videoId": "o87qBEJOrUQ",
+      "title": "3 HARI KULIT LANGSUNG LEMBAB PAKAI QV SKINCARE!!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 620,
+      "description": ""
+    },
+    {
+      "videoId": "POGo0jYgMO4",
+      "title": "EKSPERIMEN DAN SOLUSI BASAH KETEK AMPUH BGT !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 633,
+      "description": ""
+    },
+    {
+      "videoId": "y6sbxeI0hhk",
+      "title": "produk2 gak jelas tapi ternyata butuh ?tasbelanja - tasya belanja",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 834,
+      "description": ""
+    },
+    {
+      "videoId": "tJIRpiV4qpo",
+      "title": "SETELAH SEKIAN LAMA GAK KE MALL.... belanja check! #sociollahaul",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 958,
+      "description": ""
+    },
+    {
+      "videoId": "yzWTJf6WniI",
+      "title": "5 MAKEUP LOOK TANPA FOUNDATION SAMSEK!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 776,
+      "description": ""
+    },
+    {
+      "videoId": "GAdNLLa_e3A",
+      "title": "mencodet diri sendiri demi mereview produk ini",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 471,
+      "description": ""
+    },
+    {
+      "videoId": "i7kYS4fcxDg",
+      "title": "TERNYATA CONGEK- KU CAIR 😂😂😂WHAT TO BUY EP.3",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1084,
+      "description": ""
+    },
+    {
+      "videoId": "5JV0adydBT8",
+      "title": "😂😂😂 RECREATE KARAKTER PENTHOUSE NGAKAK BGT !!! 😂😂😂",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 817,
+      "description": ""
+    },
+    {
+      "videoId": "PPcJRzPpcd4",
+      "title": "KOLABORASI FENOMENAL GAK SIHH ?BLP X AVOSKIN multi purpose tinted sunscreen",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 573,
+      "description": ""
+    },
+    {
+      "videoId": "l1AqPVlLYk0",
+      "title": "KERJA SAMA TASYA FARASYA JADI GLOWING WKWK !  jerawat dan maskne musnah pake ini",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 936,
+      "description": ""
+    },
+    {
+      "videoId": "qOa7n3muB_0",
+      "title": "NGAPUS 100 LAYER MASKARA CUMA PAKE MICELLAR WATER!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 428,
+      "description": ""
+    },
+    {
+      "videoId": "JA9IL007_oE",
+      "title": "LOVE U LANCOME CLARIFIQUE ! 5 STAR SKINCARE REVIEW",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 730,
+      "description": ""
+    },
+    {
+      "videoId": "xhyBRP9uQgI",
+      "title": "ESENTICA GAPERLU PAKE KAPAS!! BUMIL DAN BUSUI FRIENDLY",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 628,
+      "description": ""
+    },
+    {
+      "videoId": "e29oTcJPpzI",
+      "title": "APA SEMUA LELAKI SAMA AJA ? // Men are from Mars Women are from Venus ep.1",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2005,
+      "description": ""
+    },
+    {
+      "videoId": "6yY6niT7A1M",
+      "title": "NGAKAK! aneh bgt produk2 kali ini 🥲 // What to Buy Ep.2",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1714,
+      "description": ""
+    },
+    {
+      "videoId": "5rVlDqeaqEU",
+      "title": "AKU PUNYA COFFEE SHOP ! brewer-ku juara 7 dunia!!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 999,
+      "description": ""
+    },
+    {
+      "videoId": "om1Kib5DHlM",
+      "title": "FLEK HITAM AKU BERKURANG! sebulan pake somebymi",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 708,
+      "description": ""
+    },
+    {
+      "videoId": "V_VNZpurVCw",
+      "title": "NYOMBLANGIN TEAM AKU  ! 😂",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 907,
+      "description": ""
+    },
+    {
+      "videoId": "e7eSCK8XvqE",
+      "title": "BATTLE CUSHION BLP VS LOOKE ! pada kepo kannn!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 818,
+      "description": ""
+    },
+    {
+      "videoId": "-OOb1fDnLKE",
+      "title": "FOCALLURE PUNYA PRODUK BARUUU ! bersaing gak nihh",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1147,
+      "description": ""
+    },
+    {
+      "videoId": "iobcJf6Xgks",
+      "title": "JANGAN SALAH KAPRAH SAMA KLAIM SKINCARE ! bareng dr. Mita!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1965,
+      "description": ""
+    },
+    {
+      "videoId": "NSRSLRt_iUM",
+      "title": "PRODUK TERBAIKNYA LOKAL !",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1561,
+      "description": ""
+    },
+    {
+      "videoId": "qnvKRede6QE",
+      "title": "REVIEW IMPLORA !! Pensil alis 7000 tp fenomenal bro",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 720,
+      "description": ""
+    },
+    {
+      "videoId": "3Sy33rmC4pw",
+      "title": "PAKE INNERTRUE SELAMA SATU BULAN DAN..",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1473,
+      "description": ""
+    },
+    {
+      "videoId": "1EJjR5Bb138",
+      "title": "BATTLE CUSHION LOKAL TERSENGIT !! makeover vs somethinc",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1112,
+      "description": ""
+    },
+    {
+      "videoId": "Pitv2v7nwj4",
+      "title": "AKU TANYA KE DOKTER LANGSUNG URUSAN FACE OIL ! kupas tuntas bareng dr. Fiza SpKK",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1848,
+      "description": ""
+    },
+    {
+      "videoId": "vegO47VOsak",
+      "title": "CATOKAN INI BISA BIKIN RAMBUT SEHAT !! lumayan kecewa 🤔🤔  Hairbeauron 4d",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1150,
+      "description": ""
+    },
+    {
+      "videoId": "OeNjMpw0uIw",
+      "title": "BEDAKNYA VIRAL BGT ! CUSHIONNYA LUXCRIME GIMANA NIH ..",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1498,
+      "description": ""
+    },
+    {
+      "videoId": "z3-c0HqNeCs",
+      "title": "NYOBA BIKIN HAIRDO SENDIRI SUSAH WOY !!",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 922,
+      "description": ""
+    },
+    {
+      "videoId": "aLUmbjU2KkI",
+      "title": "TONE UP CREAM DENGAN FINISH KAYAK BEDAK! review produk terbaru citra",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 788,
+      "description": ""
+    },
+    {
+      "videoId": "0hSeV88MSJI",
+      "title": "BELI PRODUK REKOMENDASI KALIAN// What to Buy Ep.1",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1283,
+      "description": ""
+    },
+    {
+      "videoId": "R7IkENodnqY",
+      "title": "NEW YEAR NEW SKINCARE ! NATUR",
+      "publishedAt": "2022-01-02",
+      "publishedText": "5 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 601,
+      "description": ""
+    },
+    {
+      "videoId": "omJUSn01vTQ",
+      "title": "Scarlett body care kenapa heboh? ini menurut ku!!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 889,
+      "description": ""
+    },
+    {
+      "videoId": "uSnzvpH4RE4",
+      "title": "RAHASIA MAKEUP MUA HITS ! JANUARY CHRISTY - Bollywood Look",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1737,
+      "description": ""
+    },
+    {
+      "videoId": "VIHSU7rxwB0",
+      "title": "LIPSTICK HAUL !! CAKEP SEMUA PUSING SAMA IM MEME 아랍언니's 초이스",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1014,
+      "description": ""
+    },
+    {
+      "videoId": "rCFu18Z_sVs",
+      "title": "APA KABAR KIMUSEEE? new products swatches dan review",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 990,
+      "description": ""
+    },
+    {
+      "videoId": "yw2twhnYkMk",
+      "title": "PARFUM SUPER KECE DIBAWAH 100 RIBU ! Premiere beaute review",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1214,
+      "description": ""
+    },
+    {
+      "videoId": "FM9agjKff8Y",
+      "title": "SIAPA YANG MAU NGASI HADIAH CANTIK? LIAT INI GUYS!! Perfect diary unboxing",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 743,
+      "description": ""
+    },
+    {
+      "videoId": "104iWodbFsE",
+      "title": "PRODUK AFFORDABLE DAN RACUN BANGET SAYYY!!! Pinkflash cuma 19 ribu!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1021,
+      "description": ""
+    },
+    {
+      "videoId": "dZMcurYxiSE",
+      "title": "SKINCARE YANG AKU RAJIN PAKE TAPI JARANG DIBAHAS! Bhumi review",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1047,
+      "description": ""
+    },
+    {
+      "videoId": "o1AxSUsagjs",
+      "title": "RARE BEAUTY REVIEW YANG DITUNGGU TUNGGU! TERBANYAK DIREQUEST",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1180,
+      "description": ""
+    },
+    {
+      "videoId": "9QrxEzt7wQ4",
+      "title": "PAKE RANGKAIAN WHITELAB SELAMA SEBULAN DANN",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 972,
+      "description": ""
+    },
+    {
+      "videoId": "O9lkJC_6_zU",
+      "title": "Aku beli ini karena viral checkkk",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1025,
+      "description": ""
+    },
+    {
+      "videoId": "W4xMk89iU8g",
+      "title": "BATTLE SERUM FOUNDATION TER-EPIC! Pixy serum foundation vs bobbi brown",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1169,
+      "description": ""
+    },
+    {
+      "videoId": "X648L48iIDM",
+      "title": "PERANG BUTA BEDAK LOKAL VIRAL - LUXCRIME VS MAKE OVER",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 730,
+      "description": ""
+    },
+    {
+      "videoId": "0NX3jJivpnw",
+      "title": "BELANJA BULANAN FIRST IMPRESSION! Purbasari , barry m , polka etc",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 922,
+      "description": ""
+    },
+    {
+      "videoId": "_WiqX4-9cHk",
+      "title": "everything has changed. BAGUSAN YG MANA?",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1457,
+      "description": ""
+    },
+    {
+      "videoId": "JlT496PT51Q",
+      "title": "REVIEW PERFECT DIARY - brand yang ter viral di china!!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1582,
+      "description": ""
+    },
+    {
+      "videoId": "0U7BiAa2vhk",
+      "title": "BABY STUFF YANG WAJIB PUNYA DAN LUCU BUAT MOMS WKWK",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1559,
+      "description": ""
+    },
+    {
+      "videoId": "M_eT-6R7nz8",
+      "title": "KENDALL by KYLIE COSMETICS REVIEW FULL CHECKKKK!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1186,
+      "description": ""
+    },
+    {
+      "videoId": "ZnhtmTRVhpk",
+      "title": "1 Bulan pake Natur- e dan..",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 737,
+      "description": ""
+    },
+    {
+      "videoId": "3tmfBOHa630",
+      "title": "BABY ROOM TOUR! Renovasi kamar super cantik!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 964,
+      "description": ""
+    },
+    {
+      "videoId": "UM09XnutAEA",
+      "title": "REVIEW LIPSTICK HERMES  2,1 JUTA ! Lipstik sultan ;”)",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 705,
+      "description": ""
+    },
+    {
+      "videoId": "eCmzW469moE",
+      "title": "FOUNDATION MANUSIA TANPA PORI2 ! Dear me one brand tutorial",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1374,
+      "description": ""
+    },
+    {
+      "videoId": "6DbPyYHOtY8",
+      "title": "BELANJA BULANAN FIRST IMPRESSION  ! Im meme , vt x bts , dearme ,",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1072,
+      "description": ""
+    },
+    {
+      "videoId": "fe_zCJE-p70",
+      "title": "PERANG LIPGLOSS BENING ! Yang bikin jontor sampe yang bau busuk ada semua",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1525,
+      "description": ""
+    },
+    {
+      "videoId": "b_UGLiRF36Y",
+      "title": "BEBERES SKINCARE DAN PARFUM ! Padahal udah mau lahiran 😂",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 623,
+      "description": ""
+    },
+    {
+      "videoId": "qhKEpKymqus",
+      "title": "REMPONG BANGET AKHIRNYA SELESAI PACKING BUAT LAHIRAN ! wajib nonton !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1410,
+      "description": ""
+    },
+    {
+      "videoId": "OR9FdKeycN8",
+      "title": "NYOBAIN KOPI PAKE  SUPREME MAHAL BGT 😡😡😡 daily vlog",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 617,
+      "description": ""
+    },
+    {
+      "videoId": "y-BbKwlcfhI",
+      "title": "WAJIB COBA GUYS! SOFT GLAM full face pake holika - holika",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1145,
+      "description": ""
+    },
+    {
+      "videoId": "rWH2d7WHGBk",
+      "title": "LIP CREAM 25 RIBUAN ! Tapi bagus ga?? Hanasui lip swatch",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 741,
+      "description": ""
+    },
+    {
+      "videoId": "SI4a7jT0dgk",
+      "title": "SEMUA DIBAWAH 50 RIBU! Skincare natural azarine must try",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 531,
+      "description": ""
+    },
+    {
+      "videoId": "Gy1j4yofVqc",
+      "title": "Teknik operasi plastik dengan makeup ! - Foxy eyes daily makeup routines",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1190,
+      "description": ""
+    },
+    {
+      "videoId": "0hK_meYFoME",
+      "title": "Mencoba melakukan hal2 viral di tiktok ! Kaos tie dye dan nasi kfc  - Weekly vlog part 3",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1435,
+      "description": ""
+    },
+    {
+      "videoId": "lVOZyQso3lw",
+      "title": "NYOBAIN FACIAL FOAM PALING HEBOH DI JEPANG NO 1 😱😱 ! - weekly vlog part 2",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1156,
+      "description": ""
+    },
+    {
+      "videoId": "WDNR17lHpzA",
+      "title": "Ngabuburit! AKU JADI SELENA LEE GUYS !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 913,
+      "description": ""
+    },
+    {
+      "videoId": "DkTsYsKR6wE",
+      "title": "Ngeracunin orang di kehidupan nyata ! #dadahawutawutan",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 653,
+      "description": ""
+    },
+    {
+      "videoId": "lUt7OZ-O5_E",
+      "title": "Dandanin kakak ku yang awet muda ! Full face pake somethinc",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1175,
+      "description": ""
+    },
+    {
+      "videoId": "_aUypgIPK8Q",
+      "title": "SAFI BEAUTY ? Review dan swatch !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 779,
+      "description": ""
+    },
+    {
+      "videoId": "MZt2uhW8LIg",
+      "title": "Mencoba bikin kopi kecap dan resep kopi lainnya ! Vlog dirumah aja",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1369,
+      "description": ""
+    },
+    {
+      "videoId": "emwXr1150Jk",
+      "title": "QNA KELUHAN CEWEK SEPUTAR MAKEUP !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 743,
+      "description": ""
+    },
+    {
+      "videoId": "5qYBs54F9OY",
+      "title": "foto maternity sama suami dirumah aja !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 908,
+      "description": ""
+    },
+    {
+      "videoId": "EJ1SJp9IjVE",
+      "title": "REVIEW DAN SWATCH IMPLORA ! 20 ribu saja",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1007,
+      "description": ""
+    },
+    {
+      "videoId": "Cz4X9xmnHJQ",
+      "title": "BELANJA BULANAN FIRST IMPRESSION DIRUMAH AJA  ! Somethinc, rollover reaction, sasc , etc",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 777,
+      "description": ""
+    },
+    {
+      "videoId": "Oai3w_Yv1QY",
+      "title": "Bongkar koleksi makeup - aku punya 5000 lipstik ! 😂😂",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 609,
+      "description": ""
+    },
+    {
+      "videoId": "_pKSyabSRCo",
+      "title": "Belajar jadi ibu bareng rachel vennya !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1907,
+      "description": ""
+    },
+    {
+      "videoId": "lYH6lIYaMrc",
+      "title": "SATU BULAN PAKE SKINCARE DARI JOYLAB DAN...",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 831,
+      "description": ""
+    },
+    {
+      "videoId": "HLpO6ZTusIs",
+      "title": "Alhamdulillah kehamilan pertama kita ☺️",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1497,
+      "description": ""
+    },
+    {
+      "videoId": "Gu1_U35ohuU",
+      "title": "CHALLENGE MAKEUP BARENG JIHANE ALMIRA",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1128,
+      "description": ""
+    },
+    {
+      "videoId": "sZGFmd2-gnA",
+      "title": "REKOMENDASI SKINCARE MURAH BUAT REMAJA ! Total cuma 150 ribu",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 766,
+      "description": ""
+    },
+    {
+      "videoId": "Vo2YPlu8SKg",
+      "title": "BELANJA BULANAN FIRST IMPRESSION  ! - dari conspiracy palette, tati beauty, dan produk lokal !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1359,
+      "description": ""
+    },
+    {
+      "videoId": "eZXWKes4ghM",
+      "title": "NGE RATAIN GIGI TANPA BEHEL !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1212,
+      "description": ""
+    },
+    {
+      "videoId": "K-0Jg9QpHfA",
+      "title": "KORBAN SKINCARE ABAL ABAL ! Obsesi kulit putih yang menjamur",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1988,
+      "description": ""
+    },
+    {
+      "videoId": "-4lEpOYvBgo",
+      "title": "GOOGLE DIRI SENDIRI sampe cape liatnya...",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1463,
+      "description": ""
+    },
+    {
+      "videoId": "GKpSAdZJk04",
+      "title": "LOVELY NATASHA! UMUR 9 TAUN UDAH JADI MUA HITS JUNIOR!",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1068,
+      "description": ""
+    },
+    {
+      "videoId": "CFyB4r3oGbc",
+      "title": "JADI MANTEN PADANG SEHARI! - Rahasia makeup MUA Hits Adi Rustana",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1679,
+      "description": ""
+    },
+    {
+      "videoId": "NF0qFNqDoiw",
+      "title": "ADA MAKEUP EKONOMIS CANTIK Dari Y.O.U! Simplicity collection review",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1098,
+      "description": ""
+    },
+    {
+      "videoId": "x7MFLXFKvc0",
+      "title": "BRUSH LOKAL BUAT BERSIHIN MAKEUP ! - votre peau full skincare try on",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 588,
+      "description": ""
+    },
+    {
+      "videoId": "QJ1PxPgbqpo",
+      "title": "STUDIO TOUR + CARA SETUP LAMPU dan AUDIO buat video beauty !",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 874,
+      "description": ""
+    },
+    {
+      "videoId": "8bt2abHXW50",
+      "title": "FOUNDATION DI BAKAR TAMBAH CANTIK ?! bahas dari sisi pabrik kosmetik dan mua",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1629,
+      "description": ""
+    },
+    {
+      "videoId": "hvuDvjcP-JI",
+      "title": "TASYA FARASYA'S BEAUTY AWARDS 2019 - PRODUK TERBAIK 2019",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1724,
+      "description": ""
+    },
+    {
+      "videoId": "ZvihiKeHTDM",
+      "title": "PALING DI TUNGGU TUNGGU ! - kimuse one brand tutorial dan review",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1095,
+      "description": ""
+    },
+    {
+      "videoId": "v4x1PY6T7s4",
+      "title": "KORBAN TUKANG GIGI ! Selebgram dan konsumen wajib nonton",
+      "publishedAt": "2021-01-02",
+      "publishedText": "6 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1868,
+      "description": ""
+    },
+    {
+      "videoId": "2JaCjz7fZAA",
+      "title": "Apakah pake primer itu penting?",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 680,
+      "description": ""
+    },
+    {
+      "videoId": "hzVoGwMjkdI",
+      "title": "TEKNIK BOTOX MAKEUP DI RAHASIA MAKEUP MUA HITS!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1536,
+      "description": ""
+    },
+    {
+      "videoId": "O8Lp7ui-nmc",
+      "title": "SATU BULAN PAKE SKINCARE MEWAH WARDAH DAN... review crystallure by wardah",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 969,
+      "description": ""
+    },
+    {
+      "videoId": "s0hzyY8PKZ8",
+      "title": "NYAMPURIN 150 BOTOL PARFUM DAN WANGINYA....",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 824,
+      "description": ""
+    },
+    {
+      "videoId": "mEbqnf8Ktx8",
+      "title": "TEBAK WANGI PARFUM SAMBIL TUTUP MATA!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 733,
+      "description": ""
+    },
+    {
+      "videoId": "7N8ut4O43Fg",
+      "title": "KOLEKSI 150+ PARFUM KU + tips biar wangi awet seharian",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1403,
+      "description": ""
+    },
+    {
+      "videoId": "suXeh6QpXzA",
+      "title": "BAHAYA MAKEUP PALSU PAKE KENCING MANUSIA !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1547,
+      "description": ""
+    },
+    {
+      "videoId": "FoPlWJCw-o8",
+      "title": "MADAM GIE - Review dan test ketahanan produknya",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1342,
+      "description": ""
+    },
+    {
+      "videoId": "NQrwf0ZmhpM",
+      "title": "QnA sama dokter + kupas tuntas gunanya micellar water",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 651,
+      "description": ""
+    },
+    {
+      "videoId": "OzTX0mu2zYA",
+      "title": "Lipbalm favorite ku dari jaman SMA ! Swatches and review",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 526,
+      "description": ""
+    },
+    {
+      "videoId": "fqnO9JtF-Eg",
+      "title": "dandan sambil qna - PRODUK LOKAL TERBAIK MENURUT SAYA !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1244,
+      "description": ""
+    },
+    {
+      "videoId": "1AjjTd6UtHQ",
+      "title": "Bukan kapas biasa! Silcot bisa buat maskeran 😱",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 554,
+      "description": ""
+    },
+    {
+      "videoId": "lFamZ0_kvUs",
+      "title": "MAKEUP KE KANTOR ANTI TERLIHAT LEMBUR ! 😂",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1305,
+      "description": ""
+    },
+    {
+      "videoId": "tRcqXdSOvQw",
+      "title": "Botol magic 100 ribuan dari SAFI - youth elixir",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 708,
+      "description": ""
+    },
+    {
+      "videoId": "db-smIjmr7s",
+      "title": "PRODUK LOKAL BARU WORTH TO TRY ! Girly makeup look",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 934,
+      "description": ""
+    },
+    {
+      "videoId": "NkYuUdEGAZA",
+      "title": "MASALAH KULIT NO 1 ! Qna plus giveaway",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 770,
+      "description": ""
+    },
+    {
+      "videoId": "r5lA1J7SS2Q",
+      "title": "Pergi ke amerika lalu belanja makeup 20 juta seperti biasa ; judul cuma bercanda gausa lebay wk🙂🙏🏻",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1192,
+      "description": ""
+    },
+    {
+      "videoId": "sfKs56FhKOA",
+      "title": "EXTRA NGAKAK BGT ! Didandanin sambil adu bacot sama jovi",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 683,
+      "description": ""
+    },
+    {
+      "videoId": "qOFXqKp5rlM",
+      "title": "BELANJA BULANAN ! Wardah exclusives series , cathydoll dll",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 927,
+      "description": ""
+    },
+    {
+      "videoId": "wQp4__waaf8",
+      "title": "MITOS AREA KEWANITAAN YANG HARUS KALIAN TAU !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 870,
+      "description": ""
+    },
+    {
+      "videoId": "f4r66MfZxNY",
+      "title": "JADI MISS UNIVERSE DI RAHASIA MAKEUP MUA HITS KALI INI !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1679,
+      "description": ""
+    },
+    {
+      "videoId": "SsKrtcNH7_U",
+      "title": "DIDANDANIN MAMA PAKE PRODUK SIS2SIS - ceritanya korean makeup",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 909,
+      "description": ""
+    },
+    {
+      "videoId": "1QhbDxzda1o",
+      "title": "KENAPA SKINCARE INI HEBOH BANGET ?!! Skin1004 review tuntas",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 971,
+      "description": ""
+    },
+    {
+      "videoId": "pPP15RNqGqk",
+      "title": "MAKEUP SACHETAN 20 RIBUAN ! nyobain moko-moko",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 585,
+      "description": ""
+    },
+    {
+      "videoId": "HLUIcxwlzYY",
+      "title": "SKIN CARE ROUTINES KU ! Tipe kulit : glowing sparkling 😂",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1003,
+      "description": ""
+    },
+    {
+      "videoId": "PAtxC_vz-Gg",
+      "title": "SOLO VLOG ! Main ke pabrik herbana di wonogiri",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 976,
+      "description": ""
+    },
+    {
+      "videoId": "QaRj0aW7Gmg",
+      "title": "Y.O.U MAKEUPS X VANESHA PRESCILLA BAGUS GA ?!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 799,
+      "description": ""
+    },
+    {
+      "videoId": "CEAcGPcpOJ8",
+      "title": "UNBOXING TIME !! Dari bts sampe blp",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1073,
+      "description": ""
+    },
+    {
+      "videoId": "tkMrfcKf_Eo",
+      "title": "PABRIK KOSMETIK LOKAL TERBESAR ! - ga nyangka banget makeover 😱😱",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 791,
+      "description": ""
+    },
+    {
+      "videoId": "JOvCdih_3uQ",
+      "title": "LATIHAN PUNYA ANAK - sulit menjadi ibu",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 865,
+      "description": ""
+    },
+    {
+      "videoId": "SIE0gAHi5QI",
+      "title": "GET READY WITH ME ! Gatau mau kemana padahal",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1201,
+      "description": ""
+    },
+    {
+      "videoId": "0uYMlCU4skw",
+      "title": "Surprise buat supir dan mba dirumah - sangat romantis 😂😂",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1134,
+      "description": ""
+    },
+    {
+      "videoId": "lgzC9X5S30w",
+      "title": "Dibalik keindahan produk makeup 😱! - DATENGIN PABRIK BLP",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1149,
+      "description": ""
+    },
+    {
+      "videoId": "r2lOmK268Y0",
+      "title": "Makeup tergampang untuk anak muda ! Daily makeup routines updates",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 723,
+      "description": ""
+    },
+    {
+      "videoId": "PuP4vJIWj4M",
+      "title": "Nontonin video yang di anggap lucu oleh orang2 -  mama ternyata receh crispy",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1015,
+      "description": ""
+    },
+    {
+      "videoId": "z6Rbq-OVeMM",
+      "title": "Skin care untuk awet muda - Wardah renew you !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 854,
+      "description": ""
+    },
+    {
+      "videoId": "kSCDSZmqpkY",
+      "title": "BELANJA BULANAN FIRST IMPRESSION! brand thailand, jepang, korea , etc",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 815,
+      "description": ""
+    },
+    {
+      "videoId": "SH-3kH__LyA",
+      "title": "Berusaha nge prank sebelum di makeover dan ..",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1095,
+      "description": ""
+    },
+    {
+      "videoId": "Tmmq-gaX-Js",
+      "title": "MAKEUP KE SEKOLAH ANTI DI OMELIN GURU !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 941,
+      "description": ""
+    },
+    {
+      "videoId": "8HKxBqTSp4M",
+      "title": "Nyobain brand makeup punya artis indonesia 🤨",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1248,
+      "description": ""
+    },
+    {
+      "videoId": "yyxTPb747pk",
+      "title": "Battle setengah muka !  -makeup lokal VS import",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1249,
+      "description": ""
+    },
+    {
+      "videoId": "TLdFVSGWFRQ",
+      "title": "segar cantik rosalinda - PIXY tint me dan twin blush review",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 632,
+      "description": ""
+    },
+    {
+      "videoId": "ucldFojhWtQ",
+      "title": "Kupas tuntas isi CETAPHIL ! Beneran gentle skin cleanser ?! harus nonton",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 842,
+      "description": ""
+    },
+    {
+      "videoId": "jsgCh3Odb-g",
+      "title": "Ke turki bareng suami dan influencer !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 987,
+      "description": ""
+    },
+    {
+      "videoId": "UgD1AC6NTFU",
+      "title": "Kulit sensitif harus nyoba ini ! Safi dermasafe",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 587,
+      "description": ""
+    },
+    {
+      "videoId": "TVyfoW1BGWU",
+      "title": "Tasya menikah lagi dengan bollywood makeup !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1045,
+      "description": ""
+    },
+    {
+      "videoId": "KdPn2PJhTQA",
+      "title": "gimana caranya jahit mata ???",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 239,
+      "description": ""
+    },
+    {
+      "videoId": "iTmZNu6z9XE",
+      "title": "Belajar makeup thailand di RAHASIA MAKEUP MUA HITS !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1260,
+      "description": ""
+    },
+    {
+      "videoId": "94vJjWBra0M",
+      "title": "Cushion make over ini punya 9 KLAIM ... lebay ga?",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1027,
+      "description": ""
+    },
+    {
+      "videoId": "XviUxF9f7BU",
+      "title": "Produk2 kecantikan terlaris!  Karena bagus apa murah?",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1139,
+      "description": ""
+    },
+    {
+      "videoId": "bUDjeJK2DvQ",
+      "title": "Baikan sama wardah !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 952,
+      "description": ""
+    },
+    {
+      "videoId": "VBFWIbcEMRs",
+      "title": "Yang terbaik dari urban decay !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1329,
+      "description": ""
+    },
+    {
+      "videoId": "jDtv0FqtPXQ",
+      "title": "mua ter hits di RAHASIA MAKEUP MUA HITS !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1602,
+      "description": ""
+    },
+    {
+      "videoId": "5TY9wF-FT70",
+      "title": "Ngecat rambut sendiri dirumah dan...",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 716,
+      "description": ""
+    },
+    {
+      "videoId": "cHKriiOdnHk",
+      "title": "makeup anak jaman sekarang...",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1333,
+      "description": ""
+    },
+    {
+      "videoId": "C5lOF7LnbyM",
+      "title": "FULL MAKE OVER SUBSCRIBERS - tante yunita jadi kris jenner!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1502,
+      "description": ""
+    },
+    {
+      "videoId": "8lKiN-7UiDk",
+      "title": "Yang harus dibeli di jepang .. japan haul dear",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1551,
+      "description": ""
+    },
+    {
+      "videoId": "vKtzW8yr2Ig",
+      "title": "RAHASIA MAKEUP MUA HITS - ka petty kaligis menjadikan ku princess jasmine !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1462,
+      "description": ""
+    },
+    {
+      "videoId": "585XqUfHIz4",
+      "title": "hotel 50 juta semalem itu worth it ga .. japan vlog!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1704,
+      "description": ""
+    },
+    {
+      "videoId": "_HI_pJ2EQB8",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! Emina, makeover , rollover reaction, rose all day etc",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1462,
+      "description": ""
+    },
+    {
+      "videoId": "o59b_qsEecU",
+      "title": "FULL MAKEOVER BUAT SUBSCRIBER ! EP. 1 - JUNI",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1335,
+      "description": ""
+    },
+    {
+      "videoId": "d4cqLb6ZJgk",
+      "title": "Q&A TIME ! Bacain asumsi orang",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1508,
+      "description": ""
+    },
+    {
+      "videoId": "q3dgwA4eCsc",
+      "title": "ROMBAK SUBSCRIBERS !  Full makeover trailer",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 61,
+      "description": ""
+    },
+    {
+      "videoId": "NPHwfJPo4A8",
+      "title": "PRODUK SAINGAN SOMEBYMI - avoskin miraculous refining series",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 958,
+      "description": ""
+    },
+    {
+      "videoId": "oprPdsXj9wI",
+      "title": "MAKEUP WISUDA GAUSAH KE SALON ! Pake the needs",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1029,
+      "description": ""
+    },
+    {
+      "videoId": "G2EDg0fCL5w",
+      "title": "SKINCARE TERMAHAL DIDUNIA #horangkaya",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1546,
+      "description": ""
+    },
+    {
+      "videoId": "RF9lbt-pzCo",
+      "title": "RICIS JADI MANTEN BENERAN ! Bergosip bareng ria ricis",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1353,
+      "description": ""
+    },
+    {
+      "videoId": "zCjCB8MDOAA",
+      "title": "DANDANIN MUA HITS !  khadijah azzahra",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 949,
+      "description": ""
+    },
+    {
+      "videoId": "cBMlDR2qZpA",
+      "title": "PEMULA BELAJAR MAKEUP !  foundation , bedak dan kawan2nya",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1575,
+      "description": ""
+    },
+    {
+      "videoId": "255ZtYJoiz0",
+      "title": "DANDANIN RIA RICIS ! - kawin lari style",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 759,
+      "description": ""
+    },
+    {
+      "videoId": "TzJP9NS23S0",
+      "title": "NANGIS ! KOLABORASI SAMA FOCALLURE ! The needs",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1896,
+      "description": ""
+    },
+    {
+      "videoId": "i6TkXTCgibk",
+      "title": "DANDAN ALA MILEA BARENG MILEA ! - dilan 1991",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1801,
+      "description": ""
+    },
+    {
+      "videoId": "Ts3Vh0hBGbE",
+      "title": "BELANJA + NYOBA BAJU DI LUMINEE JAKARTA !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 742,
+      "description": ""
+    },
+    {
+      "videoId": "RSvGM7Fpsc0",
+      "title": "CHALLENGE MAKEUP PAKE LIPSTICK !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 845,
+      "description": ""
+    },
+    {
+      "videoId": "C0SJnIZU29Q",
+      "title": "BRATZ MAKEUP ! Produk baru semua",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1363,
+      "description": ""
+    },
+    {
+      "videoId": "aNzHGz5z94k",
+      "title": "DANDAN SAMBIL NGE DRIFT ! feat Maudy ayunda & akbar rais #perfectonchallenge",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 733,
+      "description": ""
+    },
+    {
+      "videoId": "HshO1fYExmg",
+      "title": "DATENGIN PABRIK SKINCARE HALAL TERBESAR DIDUNIA !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 606,
+      "description": ""
+    },
+    {
+      "videoId": "Rv9KwMhPa0s",
+      "title": "DANDAN BARENG HANTU Feat Sara Wijayanto",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 924,
+      "description": ""
+    },
+    {
+      "videoId": "VGsgoyjOPfY",
+      "title": "FULL FACE PRODUK VIRAL MALAYSIA !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1438,
+      "description": ""
+    },
+    {
+      "videoId": "CHhj8vF5QTs",
+      "title": "SKIN CARE LOKAL BARU - EVERWHITE ! bareng jovi",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1252,
+      "description": ""
+    },
+    {
+      "videoId": "hZEDMTnJfkw",
+      "title": "MAKEUP TERMAHAL DIDUNIA #horangkaya",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1243,
+      "description": ""
+    },
+    {
+      "videoId": "RvWPQccz1Y0",
+      "title": "PERAWATAN RAMBUT KERITING",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 814,
+      "description": ""
+    },
+    {
+      "videoId": "I7L0jIZUDmA",
+      "title": "PRODUK LOKAL BARU ! worth to try!",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 799,
+      "description": ""
+    },
+    {
+      "videoId": "GauPmTwSkgY",
+      "title": "TREND MAKEUP 2019???! Hmm",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1461,
+      "description": ""
+    },
+    {
+      "videoId": "g9Gqtw-1NCI",
+      "title": "BELANJA DI ZALORA + NYOBAIN BAJU BARU !",
+      "publishedAt": "2020-01-03",
+      "publishedText": "7 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1587,
+      "description": ""
+    },
+    {
+      "videoId": "qjTF7oIHCEM",
+      "title": "PENEMUAN MAKEUP TERBAIK 2018!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1494,
+      "description": ""
+    },
+    {
+      "videoId": "BwZkU8KmI3w",
+      "title": "TUTORIAL ALIS TERGAMPANG!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 339,
+      "description": ""
+    },
+    {
+      "videoId": "gN0qHaX2yp0",
+      "title": "FOUNDATION TERBAIK 2018 !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 877,
+      "description": ""
+    },
+    {
+      "videoId": "GUub7n6Vat8",
+      "title": "CATRICE ONE BRAND MAKEUP TUTORIAL!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1885,
+      "description": ""
+    },
+    {
+      "videoId": "kfhLdFWQZLk",
+      "title": "CHALLENGE PAKE EYELINER ! ngaaakakk",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1166,
+      "description": ""
+    },
+    {
+      "videoId": "kBu1SOIZC98",
+      "title": "UNBOXING + ONE BRAND TUTORIAL BENEFIT !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1503,
+      "description": ""
+    },
+    {
+      "videoId": "YLJ0mNhTuiM",
+      "title": "DATENGIN PABRIKNYA FOCALLURE ! speechless..",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1837,
+      "description": ""
+    },
+    {
+      "videoId": "nKlE07P5-ec",
+      "title": "MAKEUP UNTUK PEMULA ! PIXY ONE BRAND MAKEUP TUTORIAL",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1087,
+      "description": ""
+    },
+    {
+      "videoId": "uBFLiCdY-yU",
+      "title": "BELANJA BULANAN FIRST IMPRESSION! Wardah instaperfect, moonshot, Makeup revolution, clio etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1433,
+      "description": ""
+    },
+    {
+      "videoId": "Sv5ZQpBBxJw",
+      "title": "DIDANDANIN KEKEYI + MAKAN BARENG",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 751,
+      "description": ""
+    },
+    {
+      "videoId": "gjhHVdeb38A",
+      "title": "NGAJARIN + DANDANIN KEKEYI ! ngakak BGT",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 2321,
+      "description": ""
+    },
+    {
+      "videoId": "BoKMpeVLHnE",
+      "title": "M.A.C OBMT ! kondangan makeup ala tasya farasya",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1746,
+      "description": ""
+    },
+    {
+      "videoId": "KuAL9Hz_KpA",
+      "title": "JADI MODEL RUNWAY DI JFW x MAKEOVER ! jantung copot",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1391,
+      "description": ""
+    },
+    {
+      "videoId": "ftv8ob4eANQ",
+      "title": "RAHASIA MAKEUP MUA HITS ! DIJADIIN  DIVA feat. dhirman putra",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1603,
+      "description": ""
+    },
+    {
+      "videoId": "y58f1ewZjKo",
+      "title": "SAFI AGE DEFY SERIES FULL REVIEW !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1088,
+      "description": ""
+    },
+    {
+      "videoId": "Vi-xkgaiLzA",
+      "title": "UJI KETAHANAN PIXY MAKE IT GLOW SERIES !!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1051,
+      "description": ""
+    },
+    {
+      "videoId": "Db0v21EcVkY",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! Emina , sasc, beauty creation, patmcgrath etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1655,
+      "description": ""
+    },
+    {
+      "videoId": "k9VLcVAkDpY",
+      "title": "RAHASIA MAKEUP MUA HITS ! MANCANEGARA makeup by hendra",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1769,
+      "description": ""
+    },
+    {
+      "videoId": "rQ1e0pmmi9E",
+      "title": "UNBOXING SEGEPOK ! with poppy",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1741,
+      "description": ""
+    },
+    {
+      "videoId": "5C1ycc3X6z4",
+      "title": "BALI VLOG ! Terlalu random",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1373,
+      "description": ""
+    },
+    {
+      "videoId": "LC0b9B1jWp4",
+      "title": "RAHASIA MAKEUP MUA HITS ! MARLENE HARIMAN - makeup wedding raisa",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1539,
+      "description": ""
+    },
+    {
+      "videoId": "IR7rZFZfgjI",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! dear me, studio tropik, jcat, okalan, etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1407,
+      "description": ""
+    },
+    {
+      "videoId": "O-jjtYmrUIQ",
+      "title": "MASKERAN BARENG SUAMI ! hapus racun wajah",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 987,
+      "description": ""
+    },
+    {
+      "videoId": "gaffUlKtfXc",
+      "title": "VLOG - 1 HARI BERSAMA TASYA FARASYA !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1009,
+      "description": ""
+    },
+    {
+      "videoId": "SYaCenqt91A",
+      "title": "RAHASIA MAKEUP MUA HITS ! red carpet look by BUBAH ALFIAN",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1690,
+      "description": ""
+    },
+    {
+      "videoId": "z1KwNyKc0bM",
+      "title": "PEMULA BELAJAR MAKEUP ! - tutup bekas jerawat",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1430,
+      "description": ""
+    },
+    {
+      "videoId": "-9l9MVq2x3Y",
+      "title": "RAHASIA MAKEUP MUA HITS ! KA ANPA SUHA soft glam",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1570,
+      "description": ""
+    },
+    {
+      "videoId": "V1DD5KoR0V8",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! Colourpop, ars fashion , dior , natasha denona etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 961,
+      "description": ""
+    },
+    {
+      "videoId": "Z9BD_lf-nQg",
+      "title": "BLINDFOLD MAKEUP CHALLENGE - ft nagita slavina",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1175,
+      "description": ""
+    },
+    {
+      "videoId": "1IzhCJHnl9Q",
+      "title": "DANDANIN TITI KAMAL ! cantiknya bikin merinding!!! wk maaf",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1490,
+      "description": ""
+    },
+    {
+      "videoId": "Scy-1HE7BD8",
+      "title": "ARISAN MAKEUP CHALLENGE ?!? ft  sarah ayu",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 921,
+      "description": ""
+    },
+    {
+      "videoId": "vM78s7m4OTI",
+      "title": "DANDAN 10 MENIT ! with titi kamal",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 818,
+      "description": ""
+    },
+    {
+      "videoId": "FDbBkZiF9rQ",
+      "title": "RUMPI + DANDANIN NAGITA SLAVINA !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1275,
+      "description": ""
+    },
+    {
+      "videoId": "ZLjO2OmV7fA",
+      "title": "RAHASIA MAKEUP MUA HITS! Khadijah azzahra",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1428,
+      "description": ""
+    },
+    {
+      "videoId": "ufze9evhyvs",
+      "title": "RAHASIA MAKEUP MUA HITS ! drag queen inspired by arman armano",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1473,
+      "description": ""
+    },
+    {
+      "videoId": "oOmU6IdYhDU",
+      "title": "DIDANDANIN SUAMI ! berbakat",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1423,
+      "description": ""
+    },
+    {
+      "videoId": "g2KHT55RrDI",
+      "title": "ALAT MASKERAN TER WOW SEPANJANG MASA!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 901,
+      "description": ""
+    },
+    {
+      "videoId": "UzIiESy_rhI",
+      "title": "RAHASIA MAKEUP MUA HITS ! Pengantin jawa",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1596,
+      "description": ""
+    },
+    {
+      "videoId": "iyT4IPjrfKc",
+      "title": "NGIKUTIN MAKEUP KYLIE JENNER review produk baru !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1232,
+      "description": ""
+    },
+    {
+      "videoId": "TiDWH0-lQpo",
+      "title": "RAHASIA MAKEUP MUA HITS! editorial look",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1474,
+      "description": ""
+    },
+    {
+      "videoId": "63PBbxUanko",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! L.A girl , becca, treechada, etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1525,
+      "description": ""
+    },
+    {
+      "videoId": "yKcmPkVsb78",
+      "title": "RAHASIA MAKEUP MUA HITS ! barbie look",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1510,
+      "description": ""
+    },
+    {
+      "videoId": "nIebrqNE-JI",
+      "title": "RAHASIA MAKEUP MUA HITS ! \"no makeup\" makeup look",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1409,
+      "description": ""
+    },
+    {
+      "videoId": "i9faRf8Uvm8",
+      "title": "LEBARAN CHALLENGE! DANDAN 20 MENIT",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 722,
+      "description": ""
+    },
+    {
+      "videoId": "qnjbL83AEZI",
+      "title": "UNBOXING TIME ! bareng mama",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1674,
+      "description": ""
+    },
+    {
+      "videoId": "BOHayOSEjUU",
+      "title": "SKIN CARE AFFORDABLE BARU ! - SAFI",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 711,
+      "description": ""
+    },
+    {
+      "videoId": "9jTFEeUxKJo",
+      "title": "RAHASIA MAKEUP MUA HITS ! ka bennu sorumba",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1478,
+      "description": ""
+    },
+    {
+      "videoId": "trbMuWy7D-A",
+      "title": "KIKO + SEPHORA HAUL !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1075,
+      "description": ""
+    },
+    {
+      "videoId": "ZYlPSj5EGoc",
+      "title": "NYOBA MAKEUPIN MUA TERNAMA! bagus banget hasilnya :)",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 976,
+      "description": ""
+    },
+    {
+      "videoId": "Ts8BUclt4xk",
+      "title": "MY DAILY MAKEUP ROUTINES UPDATES !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 757,
+      "description": ""
+    },
+    {
+      "videoId": "2dQJXqnE3sU",
+      "title": "GLOWY DEWY SKIN ! tapi awet",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 914,
+      "description": ""
+    },
+    {
+      "videoId": "1upve-8LmMo",
+      "title": "RAHASIA MAKEUP MUA HITS  !  semua produk drugstore",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1670,
+      "description": ""
+    },
+    {
+      "videoId": "CI4LhVy3Dvk",
+      "title": "POLLING INSTAGRAM TUTORIAL ! super bold makeup",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1379,
+      "description": ""
+    },
+    {
+      "videoId": "9I_cjcVhbts",
+      "title": "UNBOXING PAKET TIME ! Overdosis makeup lagi",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1564,
+      "description": ""
+    },
+    {
+      "videoId": "gMRpAGurhbY",
+      "title": "PRODUK LOKAL BARU ! MARTINEZ COSMETIC OBMT",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1011,
+      "description": ""
+    },
+    {
+      "videoId": "rU3-GYq-Qzc",
+      "title": "NYAMPURIN SEMUA FOUNDATION DAN ..",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 962,
+      "description": ""
+    },
+    {
+      "videoId": "eYHjVjZeKkA",
+      "title": "QnA TIME / PERKENALAN SUAMI !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1580,
+      "description": ""
+    },
+    {
+      "videoId": "QsUvhwZmW98",
+      "title": "MAKEUP NGOPI2 CANTIK ! with Maybelline Powder Mattes",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 824,
+      "description": ""
+    },
+    {
+      "videoId": "7TZ1WMQT_08",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! L.A girl , essence ,bourjois , australis, etc",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1245,
+      "description": ""
+    },
+    {
+      "videoId": "vGo-XtCw5cs",
+      "title": "NGIKUTIN MAKEUP TUTORIAL ABEL CANTIKA !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 946,
+      "description": ""
+    },
+    {
+      "videoId": "-7kWS3KbTi8",
+      "title": "VLOG RESEPSI ! bukan gossip",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1202,
+      "description": ""
+    },
+    {
+      "videoId": "IJQYtGyRI8U",
+      "title": "AKAD NIKAH VLOG  ! tasya menikah farasya",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1264,
+      "description": ""
+    },
+    {
+      "videoId": "fGTasv_DfBw",
+      "title": "SKIN CARE ROUTINES / GET UN READY WITH ME !",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 948,
+      "description": ""
+    },
+    {
+      "videoId": "lN4SDzAvPbE",
+      "title": "GET READY WITH ME! - curhat- padahal gak pergi kemana-mana",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1050,
+      "description": ""
+    },
+    {
+      "videoId": "gP1cZTUmvKg",
+      "title": "MY HENNA NIGHT'S COLLECTION X MINERAL BOTANICA !  SUPER EXCITED !!!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1040,
+      "description": ""
+    },
+    {
+      "videoId": "3DOupIdLnmA",
+      "title": "YANG TERJADI DI 2017... kompilasi",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 516,
+      "description": ""
+    },
+    {
+      "videoId": "BtCZdtg-BuA",
+      "title": "HALF LOKAL HALF HIGHEND  - battle lagi !!!",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1025,
+      "description": ""
+    },
+    {
+      "videoId": "5zie9PIByag",
+      "title": "CARA NGAKALIN FOUNDATION SALAH SHADE !  Abu2 dan keputihan",
+      "publishedAt": "2019-01-03",
+      "publishedText": "8 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 960,
+      "description": ""
+    },
+    {
+      "videoId": "7a1xDF4csj4",
+      "title": "PENEMUAN TERBAIK 2017 !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1155,
+      "description": ""
+    },
+    {
+      "videoId": "6MEaYYIxSOc",
+      "title": "PAKE 100 LAPIS LIPSTIK  MAYBELLINE POWDER MATTES + REVIEW best lipstick ever ?",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 479,
+      "description": ""
+    },
+    {
+      "videoId": "kI8BmQiKczo",
+      "title": "2017's GO TO MAKEUP PRODUCTS AND LOOK + giveaway",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1021,
+      "description": ""
+    },
+    {
+      "videoId": "gjMX6ahPlaE",
+      "title": "BOYFRIEND DOES MY VOICE OVER :) - makeup taun baruan",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 350,
+      "description": ""
+    },
+    {
+      "videoId": "YcGdxD-_rRY",
+      "title": "FOUNDATION TERBAIK  2017 ! - top 5",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 894,
+      "description": ""
+    },
+    {
+      "videoId": "AiQi-jEpWYs",
+      "title": "MY TIPS: CARA BLEND EYESHADOW YANG RAPIH ! black smokey eye",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1341,
+      "description": ""
+    },
+    {
+      "videoId": "QpMM0G3g_mc",
+      "title": "KUPAS TUNTAS MAYBELLINE FIT ME FOUNDATION ! - swatch 26 warna + review",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 452,
+      "description": ""
+    },
+    {
+      "videoId": "lu3X79cpLGw",
+      "title": "RECREATING MY LAMARAN MAKEUP ! susah banget",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1326,
+      "description": ""
+    },
+    {
+      "videoId": "ql-is_x8qxE",
+      "title": "MY LAMARAN VLOG ! - siap2 dan drama",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1028,
+      "description": ""
+    },
+    {
+      "videoId": "B5ungBXieE0",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! mineral botanica, laura mercier , body shop etc",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1080,
+      "description": ""
+    },
+    {
+      "videoId": "wPSqZiT-RMI",
+      "title": "PURBASARI ONE BRAND MAKEUP TUTORIAL + REVIEW",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 829,
+      "description": ""
+    },
+    {
+      "videoId": "t0WCECOEDoA",
+      "title": "YANG BARU DARI FOCALLURE !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1111,
+      "description": ""
+    },
+    {
+      "videoId": "YQ49PicwmPY",
+      "title": "CHALLENGE SUZUKI ! dandan ke KUA di mobil lol",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 650,
+      "description": ""
+    },
+    {
+      "videoId": "JujaEPsdPVo",
+      "title": "IVAN GUNAWAN COSMETICS BY INEZ REVIEW !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 722,
+      "description": ""
+    },
+    {
+      "videoId": "pp6VBKKUfZ8",
+      "title": "7 HARI NO MAKEUP CHALLENGE! - barefacewithtasya",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 913,
+      "description": ""
+    },
+    {
+      "videoId": "4mtSBbyQTrc",
+      "title": "MAKEUP UNTUK KULIT SAWO MATANG - with becky !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 577,
+      "description": ""
+    },
+    {
+      "videoId": "MlYs0WEHnco",
+      "title": "MY TIPS : CARA PAKE MAKEUP FULL COVERAGE DAN FLAWLESS",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1068,
+      "description": ""
+    },
+    {
+      "videoId": "Pupc49VZX8Q",
+      "title": "COLOURPOP ONE BRAND MAKEUP TUTORIAL ! ( bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1039,
+      "description": ""
+    },
+    {
+      "videoId": "ydivQhSHHKM",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ! ponds bb magic ,morphe ,the ordinary,  it cosmetics , etc",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1089,
+      "description": ""
+    },
+    {
+      "videoId": "CjycbdgWPVA",
+      "title": "MAYBELLINE HAUL + ngikutin makeup gigi hadid",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 716,
+      "description": ""
+    },
+    {
+      "videoId": "GxY1tz8ljks",
+      "title": "MAKEUP PANGLING ! feat. mba nana",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 735,
+      "description": ""
+    },
+    {
+      "videoId": "z0tyrmzIXDc",
+      "title": "MY NEW HAIRCARE ROUTINE ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 716,
+      "description": ""
+    },
+    {
+      "videoId": "ZmZxT7BmgPY",
+      "title": "BONGKAR MAKEUP + GIVEAWAY !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 855,
+      "description": ""
+    },
+    {
+      "videoId": "zupeBetVpi4",
+      "title": "QNA PART 2 !  Pacar , makeup , kuliah, random etc",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1419,
+      "description": ""
+    },
+    {
+      "videoId": "hcz33cfqYhs",
+      "title": "QNA PART ONE ! - SEPUTAR DIET",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1025,
+      "description": ""
+    },
+    {
+      "videoId": "QXbboitdHMk",
+      "title": "ULTIMA II ONE BRAND MAKEUP TUTORIAL + REVIEW ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1034,
+      "description": ""
+    },
+    {
+      "videoId": "WUS3cLW2QqU",
+      "title": "GRWM ! / makeup untuk  bridesmaid x beautyhaulindo haul (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1034,
+      "description": ""
+    },
+    {
+      "videoId": "QVQCpSs71_Y",
+      "title": "FENTY BEAUTY PRODUCTS REVIEW !(bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 942,
+      "description": ""
+    },
+    {
+      "videoId": "cD3_SRj5YCo",
+      "title": "BELANJAAN SEPHORA NYC AND DRUGSTORE HAUL ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 998,
+      "description": ""
+    },
+    {
+      "videoId": "kSi6k170OzI",
+      "title": "FULL FACE PAKE PRODUK LOKAL BARU ! ( luxcrime, mineral botanica, esqa , makeover , etc)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1000,
+      "description": ""
+    },
+    {
+      "videoId": "BsLjXNgORvY",
+      "title": "KETEMU ADRIANA LIMA !! MAU NANGIS : Maybelline NY Fashion Week!",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 148,
+      "description": ""
+    },
+    {
+      "videoId": "pLo6pExgvUU",
+      "title": "HELLO NEW YORK! Fashion week with maybelline",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 170,
+      "description": ""
+    },
+    {
+      "videoId": "1DIi1xGA9ic",
+      "title": "BELANJA BULANAN FIRST IMPRESSION ( beauty creations, klara, essence , she uemura etc )",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1015,
+      "description": ""
+    },
+    {
+      "videoId": "Rfq3PiJ4q4k",
+      "title": "ANASTASIA BEVERLYHILLS SUBCULTURE PALETTE FIRST IMPRESSION !  (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 709,
+      "description": ""
+    },
+    {
+      "videoId": "0zUrNUetGTY",
+      "title": "TUTORIAL MAKEUP PENGANTIN !",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 824,
+      "description": ""
+    },
+    {
+      "videoId": "m6kEvtvyzJE",
+      "title": "BELANJA BULANAN FAILED !  ( makeup revolution, L.A girl , the balm , maybelline )",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 955,
+      "description": ""
+    },
+    {
+      "videoId": "fZ7-xXmZtLg",
+      "title": "GRWM ! / belanjaan sephora first impression / rumpi",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1131,
+      "description": ""
+    },
+    {
+      "videoId": "orQeqU_rMWQ",
+      "title": "ABSOLUTE NEW YORK OBMT + REVIEW! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1063,
+      "description": ""
+    },
+    {
+      "videoId": "ANKvxt_TfCw",
+      "title": "BACK TO CAMPUS MAKEUP ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 672,
+      "description": ""
+    },
+    {
+      "videoId": "iKPu8XOwMZY",
+      "title": "UNBOXING BELANJAAN SEPHORA / HAUL !!",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1122,
+      "description": ""
+    },
+    {
+      "videoId": "vwxyE87LOSI",
+      "title": "GET UNREADY WITH ME + kultum + pms (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 810,
+      "description": ""
+    },
+    {
+      "videoId": "TmQCzMGR620",
+      "title": "MY TIPS : MAKEUP MATA UNTUK PEMULA ! Terutama yang hooded",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 740,
+      "description": ""
+    },
+    {
+      "videoId": "fw4K8x3ETsk",
+      "title": "CATOKAN MAGIC REMINGTON ! TRY ON AND REVIEW",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 676,
+      "description": ""
+    },
+    {
+      "videoId": "lYdUJ64aCGs",
+      "title": "PRODUK LOKAL - ELSHESKIN LIPSTICK SWATCHES + REVIEW (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 417,
+      "description": ""
+    },
+    {
+      "videoId": "rTlesZnl6Lk",
+      "title": "GET READY WITH ME ! - MAKEUP AND HAIR (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 978,
+      "description": ""
+    },
+    {
+      "videoId": "06xY3TKWHog",
+      "title": "BELANJA BULANAN FIRST IMPRESSION!  (J-cat , Zoya, Dose of colors, Juvias place )",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1351,
+      "description": ""
+    },
+    {
+      "videoId": "PH6Y8cGr_kc",
+      "title": "BLP EYESHADOW PEN FIRST IMPRESSION + REVIEW!",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 971,
+      "description": ""
+    },
+    {
+      "videoId": "ZMp8ncC32Kg",
+      "title": "SISTER DOES MY MAKEUP ! / MAKEUP KE PASAR  (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 784,
+      "description": ""
+    },
+    {
+      "videoId": "x-cbaBV-_ww",
+      "title": "NATURAL + GLOWY LEBARAN MAKEUP ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 939,
+      "description": ""
+    },
+    {
+      "videoId": "qEeeoNVtJiI",
+      "title": "MAKEUP LEBARAN TANPA TOUCH UP ! (drugstore / affordable)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1004,
+      "description": ""
+    },
+    {
+      "videoId": "m7uoW1VzUwk",
+      "title": "FULL FACE USING LIQUID LIPSTICK CHALLENGE!",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1060,
+      "description": ""
+    },
+    {
+      "videoId": "1wZkcGNj064",
+      "title": "JAMAN SMA .. / HOW I DID MY MAKEUP IN HIGHSCHOOL",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 778,
+      "description": ""
+    },
+    {
+      "videoId": "BGXYXG2HxXg",
+      "title": "MINERAL BOTANICA ONE BRAND MAKEUP TUTORIAL + REVIEW + GIVEAWAY!!",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1183,
+      "description": ""
+    },
+    {
+      "videoId": "QjGNmpgfhuE",
+      "title": "I DID MY MOM'S MAKEUP ! + kultum dari mama (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 839,
+      "description": ""
+    },
+    {
+      "videoId": "ULvDNDG_9WA",
+      "title": "MAYBELLINE OBMT + REVIEW + FAUX FRECKLEKS (bahasa INDONESIA kok ..)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1142,
+      "description": ""
+    },
+    {
+      "videoId": "nLFxZzTkwYA",
+      "title": "TUTORIAL ALIS TANPA CUKUR - STUDI EKSPERIMENTAL (lumayan berhasil)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 351,
+      "description": ""
+    },
+    {
+      "videoId": "X3y9vvsZE8o",
+      "title": "DANDANIN ENCUS !! SUPER NGAKAK  (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 308,
+      "description": ""
+    },
+    {
+      "videoId": "aHOHQsDwYOc",
+      "title": "MAKEOVER ONE BRAND MAKEUP TUTORIAL + REVIEW (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1075,
+      "description": ""
+    },
+    {
+      "videoId": "nGiknXnXxOs",
+      "title": "SIAPAKAH TASYA FARASYA  / GET TO KNOW ME ! (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1154,
+      "description": ""
+    },
+    {
+      "videoId": "k9dYGHHkQAM",
+      "title": "FOCALLURE ONE BRAND MAKEUP TUTORIAL!! - MUST WATCH (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 996,
+      "description": ""
+    },
+    {
+      "videoId": "kzb0nh7yPMo",
+      "title": "BELANJA BULANAN FIRST IMPRESSION (silisponge , wetnwild , j-cat, morphe etc)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1089,
+      "description": ""
+    },
+    {
+      "videoId": "k7Nxxzs7nT0",
+      "title": "HALF LOCAL HALF HIGHEND BATTLE - (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 800,
+      "description": ""
+    },
+    {
+      "videoId": "L10wuw5ntqw",
+      "title": "ENGAGEMENT MAKEUP  - REAL BRIDE (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 313,
+      "description": ""
+    },
+    {
+      "videoId": "-Ag8HsCiM6M",
+      "title": "WARDAH ONE BRAND MAKEUP TUTORIAL + REVIEW (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1142,
+      "description": ""
+    },
+    {
+      "videoId": "ea9YqmHRQNI",
+      "title": "MY MASCARA HOW TO - (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 414,
+      "description": ""
+    },
+    {
+      "videoId": "ys94GNr9Xvw",
+      "title": "CARA TUTUP JERAWAT DAN KANTUNG MATA DI KULIT SAWO MATANG - DO'S AND DON'TS (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 344,
+      "description": ""
+    },
+    {
+      "videoId": "zLJKh48qNHQ",
+      "title": "L.A GIRL ONE BRAND MAKEUP TUTORIAL (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1241,
+      "description": ""
+    },
+    {
+      "videoId": "nOeSrmwHWyA",
+      "title": "MOM DOES MY MAKEUP .. and hair (bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 630,
+      "description": ""
+    },
+    {
+      "videoId": "8LHzWqGOrRU",
+      "title": "MY FIRST VIDEO EVER!  (Bahasa)",
+      "publishedAt": "2018-01-03",
+      "publishedText": "9 tahun yang lalu",
+      "publishedExact": false,
+      "durationSec": 1180,
+      "description": ""
     }
   ],
   "catalog": [],

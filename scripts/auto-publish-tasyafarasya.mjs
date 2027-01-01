@@ -2249,9 +2249,11 @@ async function main() {
   const skippedMap = new Map((queue.skipped || []).map((s) => [s.videoId, s]));
 
   // 1. Always check RSS feed first for brand-new uploads
+  let rssOk = false;
   try {
     const rssVideos = await fetchRssVideos();
     queue.videos = mergeVideos(queue.videos || [], rssVideos, true);
+    rssOk = true;
     console.log(`[auto] RSS feed diperiksa: ${rssVideos.length} video terbaru.`);
   } catch (err) {
     console.warn(`[auto] Gagal fetch RSS: ${err.message}`);
@@ -2282,6 +2284,16 @@ async function main() {
       );
     } catch (err) {
       console.warn(`[auto] Gagal indeks penuh channel: ${err.message}`);
+    }
+  } else if (!rssOk) {
+    // Fallback to latest channel videos page when YouTube RSS returns 503
+    try {
+      const latest = await fetchAllChannelVideos(1);
+      if (latest.apiKey) cachedApiKey = latest.apiKey;
+      queue.videos = mergeVideos(queue.videos || [], latest.videos, false);
+      console.log(`[auto] Fallback halaman channel: ${latest.videos.length} video terbaru diperiksa.`);
+    } catch (err) {
+      console.warn(`[auto] Gagal fallback halaman channel: ${err.message}`);
     }
   }
 
