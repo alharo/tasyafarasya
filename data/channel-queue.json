@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T21:36:02.607Z",
-  "lastResult": "published:azura-luminous-cushion-dan-lip-cream",
+  "lastRunAt": "2027-01-01T22:36:08.967Z",
+  "lastResult": "published:mop-beauty-blazing-palette",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -50,7 +50,8 @@
     "C8I5qfn5IzE",
     "RJjEUNZ-By0",
     "lXX3AOpRrlY",
-    "OtIwlyMUSRs"
+    "OtIwlyMUSRs",
+    "-QFhzHU5GHQ"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -698,6 +699,12 @@
       "title": "JEROME POLIN JADI ARAB SEHARIAN PLUS AKU NYELEM SAMPE KEDALAMAN 10M! 😱",
       "reason": "no_beauty_product_signal",
       "at": "2027-01-01T21:35:56.050Z"
+    },
+    {
+      "videoId": "ZDvqpGECS8M",
+      "title": "MARMER KRISTAL 20JT SEMETER - OTW KERJA KERAS 😭",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T22:36:01.993Z"
     }
   ],
   "videos": [
@@ -2070,11 +2077,11 @@
     {
       "videoId": "-QFhzHU5GHQ",
       "title": "JXB HARI KE 2 SAMPAI HARI KE 4 BU ALA BUKA BOOTH MOP PAS LAGI DITUTUP!!",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-08-18",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1352,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya"
     },
     {
       "videoId": "BNwX1ffv1Nc",
@@ -6381,6 +6388,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T22:36:08.967Z",
+      "trigger": "cron",
+      "runId": "53210281106",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "mop-beauty-blazing-palette",
+          "productName": "MOP Beauty Blazing Palette",
+          "videoId": "-QFhzHU5GHQ",
+          "videoDate": "2023-08-18",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "ZDvqpGECS8M",
+          "title": "MARMER KRISTAL 20JT SEMETER - OTW KERJA KERAS 😭",
+          "reason": "no_beauty_product_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T21:36:02.607Z",
       "trigger": "cron",

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T21:36:05.910Z",
+  "lastSyncedAt": "2027-01-01T22:36:11.960Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 45,
+  "totalArticles": 46,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -2130,6 +2130,52 @@
         "Durasi Makeup": "10 Menit",
         "Keunggulan": "Praktis dan pigmented",
         "Kategori Produk": "Cushion dan Lip Cream"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "mop-beauty-blazing-palette",
+      "title": "Review MOP Beauty Blazing Palette Tasya Farasya",
+      "productName": "MOP Beauty Blazing Palette",
+      "brand": "Mother of Pearl",
+      "category": "makeup",
+      "priceIdr": 250000,
+      "priceLabel": "~Rp 250 rb",
+      "score": 8.8,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-08-18",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-QFhzHU5GHQ",
+      "youtubeTitle": "JXB HARI KE 2 SAMPAI HARI KE 4 BU ALA BUKA BOOTH MOP PAS LAGI DITUTUP!!",
+      "image": "mop-beauty-blazing-palette.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: MOP Beauty Blazing Palette",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMOP%2520Beauty%2520Blazing%2520Palette&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_mopbeautybla",
+      "subId": "webapp_tasyafarasya_makeup_mopbeautybla",
+      "tldr": "Palet makeup populer dari Mother of Pearl dengan pilihan warna intens dan formula tahan lama untuk riasan harian hingga acara spesial.",
+      "highlights": [
+        "Pigmentasi warna yang sangat tinggi dan intens dalam sekali pulasan",
+        "Pilihan warna dalam palet sangat versatil untuk berbagai tampilan makeup",
+        "Formula mudah dibaurkan dan nyaman digunakan sepanjang hari",
+        "Packaging elegan dan kokoh khas produk kecantikan premium",
+        "Menjadi salah satu item favorit yang dicari penggemar di berbagai acara"
+      ],
+      "pros": [
+        "Warna keluar dengan maksimal tanpa perlu banyak produk",
+        "Tekstur halus yang minim fall out saat diaplikasikan",
+        "Cocok untuk pemula maupun profesional makeup artist"
+      ],
+      "cons": [
+        "Ketersediaan produk sering cepat habis karena tingginya peminat",
+        "Ukuran palet agak besar untuk dibawa di dalam tas kecil"
+      ],
+      "buyIf": "Kamu mencari palet makeup multifungsi dengan pigmentasi luar biasa dan pilihan warna yang lengkap.",
+      "skipIf": "Kamu lebih menyukai produk riasan praktis berukuran mini yang ringkas untuk dibawa bepergian.",
+      "specs": {
+        "Finish": "Matte and shimmer",
+        "Skin Type": "All skin types",
+        "Function": "Eyeshadow and face contour"
       },
       "featured": false,
       "status": "publish"
