@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T08:36:05.920Z",
-  "lastResult": "published:plan-your-skin-cleansing-balm",
+  "lastRunAt": "2027-01-01T09:36:20.943Z",
+  "lastResult": "published:ms-glow-encapsulated-retinol-elixir",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -37,7 +37,8 @@
     "tlFUygXJfMA",
     "emLw6RPLMVc",
     "xtHaiPHfvjM",
-    "ue3iFVkcMWA"
+    "ue3iFVkcMWA",
+    "r2HazQ0_cjU"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -415,6 +416,36 @@
       "title": "nomor 1 di toko oren ceunah untuk bantu ngilangin darkspot, tapi haris rutin yaa",
       "reason": "no_beauty_product_signal",
       "at": "2027-01-01T08:36:00.321Z"
+    },
+    {
+      "videoId": "1qRmMAuESQA",
+      "title": "2 weeks pemakaiann super love bgt brighteningnyaa!! #review",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T09:35:55.351Z"
+    },
+    {
+      "videoId": "0E8yHGkyb3s",
+      "title": "HAHAHAHAHHAA LES NYETIR AKHIRNYA!!! Day 1 langsung menerjal tb simaptupang chuyyy",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T09:35:55.352Z"
+    },
+    {
+      "videoId": "FKcCBjp3Ers",
+      "title": "my best skin condition ever! salah satunyaa pake pdrn ini🥹❤️",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T09:35:55.354Z"
+    },
+    {
+      "videoId": "xExJdFT_GEQ",
+      "title": "Tutorial Makeup Photoshoot 'My Perfect Nude Lip Cream' with Dany Barca!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T09:35:55.355Z"
+    },
+    {
+      "videoId": "LV5O6UK97w8",
+      "title": "Pernah sampe di telfon haters karena konten! - Talksya Eps #22 RayeAndrePila",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T09:35:55.355Z"
     }
   ],
   "videos": [
@@ -1301,11 +1332,11 @@
     {
       "videoId": "r2HazQ0_cjU",
       "title": "RETINOL RINGAN DAN AMAN UNTUK PEMULA",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-02-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 506,
-      "description": ""
+      "description": "Thank you so much, guys. Find me on Instagram @tasyafarasya.\n\nYou can buy the products at:\nIG: @msglowbeauty\nWebsite: msglowid.com"
     },
     {
       "videoId": "Hta1M2WGLM4",
@@ -6098,6 +6129,54 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T09:36:20.943Z",
+      "trigger": "cron",
+      "runId": "53120151582",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 5,
+      "articles": [
+        {
+          "slug": "ms-glow-encapsulated-retinol-elixir",
+          "productName": "MS Glow Encapsulated Retinol Elixir",
+          "videoId": "r2HazQ0_cjU",
+          "videoDate": "2024-02-28",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "1qRmMAuESQA",
+          "title": "2 weeks pemakaiann super love bgt brighteningnyaa!! #review",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "0E8yHGkyb3s",
+          "title": "HAHAHAHAHHAA LES NYETIR AKHIRNYA!!! Day 1 langsung menerjal tb simaptupang chuyyy",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "FKcCBjp3Ers",
+          "title": "my best skin condition ever! salah satunyaa pake pdrn ini🥹❤️",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "xExJdFT_GEQ",
+          "title": "Tutorial Makeup Photoshoot 'My Perfect Nude Lip Cream' with Dany Barca!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "LV5O6UK97w8",
+          "title": "Pernah sampe di telfon haters karena konten! - Talksya Eps #22 RayeAndrePila",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 5 dilewati"
+    },
     {
       "at": "2027-01-01T08:36:05.920Z",
       "trigger": "cron",
