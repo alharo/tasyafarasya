@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T15:36:02.498Z",
-  "lastResult": "published:lavojoy-let-it-glow-daily-shine-body-serum",
+  "lastRunAt": "2027-01-01T16:36:03.249Z",
+  "lastResult": "published:mother-of-pearl-day-to-day-series",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -44,7 +44,8 @@
     "P9oAvPocHQg",
     "YXdcdPgMRQ8",
     "1vUg6YQsCCo",
-    "fxxXPSD2PJM"
+    "fxxXPSD2PJM",
+    "iaDOPMSa6IQ"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -470,6 +471,24 @@
       "title": "LAST DAY JXB LANJUT ZUMBA SAMA KEANU NAGITA & RACHEL VENNYA",
       "reason": "no_beauty_product_signal",
       "at": "2027-01-01T14:35:52.879Z"
+    },
+    {
+      "videoId": "rXlJtG9cvdo",
+      "title": "BEHIND THE SCENE TALKSYA KEDATANGAN HABIB HUSEIN JAFAR DAN KEANUAGLLL!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T16:35:57.058Z"
+    },
+    {
+      "videoId": "xUo1UA_2C0Q",
+      "title": "REPOOTT MAIN GAMES SAMA KEANU #TalkSya Games Eps 21",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T16:35:57.059Z"
+    },
+    {
+      "videoId": "Sfk5veaSXpg",
+      "title": "KEANU UDAH MENTOK PANSOS KE NAGITA #talksya Eps 21",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T16:35:57.060Z"
     }
   ],
   "videos": [
@@ -1473,11 +1492,11 @@
     {
       "videoId": "iaDOPMSa6IQ",
       "title": "Omg ini rasanya makan nasi padang di padang 🤤",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-12-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1547,
-      "description": ""
+      "description": "thank you so much guys find me on ig @tasyafarasya"
     },
     {
       "videoId": "JD9oyST29o8",
@@ -6153,6 +6172,44 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T16:36:03.249Z",
+      "trigger": "cron",
+      "runId": "53166905778",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 3,
+      "articles": [
+        {
+          "slug": "mother-of-pearl-day-to-day-series",
+          "productName": "Mother of Pearl Day to Day Series",
+          "videoId": "iaDOPMSa6IQ",
+          "videoDate": "2023-12-13",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "rXlJtG9cvdo",
+          "title": "BEHIND THE SCENE TALKSYA KEDATANGAN HABIB HUSEIN JAFAR DAN KEANUAGLLL!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "xUo1UA_2C0Q",
+          "title": "REPOOTT MAIN GAMES SAMA KEANU #TalkSya Games Eps 21",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "Sfk5veaSXpg",
+          "title": "KEANU UDAH MENTOK PANSOS KE NAGITA #talksya Eps 21",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 3 dilewati"
+    },
     {
       "at": "2027-01-01T15:36:02.498Z",
       "trigger": "cron",

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T15:36:05.700Z",
+  "lastSyncedAt": "2027-01-01T16:36:05.416Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 39,
+  "totalArticles": 40,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1849,6 +1849,53 @@
         "kandungan utama": "Niacinamide, Ceramide, Hyaluronic Acid",
         "perlindungan matahari": "SPF 20 PA++",
         "aroma": "Delicate Rose"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "mother-of-pearl-day-to-day-series",
+      "title": "Mother of Pearl Day to Day Series Review & Padang Vlog",
+      "productName": "Mother of Pearl Day to Day Series",
+      "brand": "Mother of Pearl",
+      "category": "makeup",
+      "priceIdr": 129000,
+      "priceLabel": "~Rp 129 rb",
+      "score": 8.8,
+      "verdictBadge": "Must Buy",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-12-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iaDOPMSa6IQ",
+      "youtubeTitle": "Omg ini rasanya makan nasi padang di padang 🤤",
+      "image": "mother-of-pearl-day-to-day-series.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Mother of Pearl Day to Day Series",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520Day%2520to%2520Day%2520Series&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear",
+      "subId": "webapp_tasyafarasya_makeup_motherofpear",
+      "tldr": "Mother of Pearl Day to Day Series hadir dengan formula ringan yang sangat cocok untuk penggunaan sehari-hari, memberikan hasil natural dan tahan lama.",
+      "highlights": [
+        "Rangkaian produk makeup praktis untuk penggunaan sehari-hari",
+        "Formula compact powder tidak pecah di kulit kering dan tetap flawless",
+        "Lip tint dan lip products memiliki varian warna nude baru yang cantik",
+        "Praktis dibawa bepergian dengan kemasan yang ramah travel",
+        "Kolaborasi dan peluncuran produk langsung menyapa para penggemar di berbagai kota"
+      ],
+      "pros": [
+        "Tekstur ringan dan nyaman dipakai seharian tanpa dempul",
+        "Cocok untuk skin prep minimalis yang praktis dan cepat",
+        "Pilihan warna sangat variatif dan inklusif untuk berbagai skintone"
+      ],
+      "cons": [
+        "Ketersediaan produk sering cepat habis karena tingginya peminat",
+        "Perlu touch-up sesekali jika dipakai di area kulit yang sangat berminyak"
+      ],
+      "buyIf": "Kamu mencari produk makeup harian yang praktis, ringan, dan memberikan hasil akhir mulus.",
+      "skipIf": "Kamu lebih menyukai produk makeup dengan coverage tebal ala panggung atau riasan berat.",
+      "specs": {
+        "Finishing": "Flawless & Natural",
+        "Skin Type": "Semua jenis kulit termasuk kulit kering",
+        "Usage": "Day-to-day makeup routine",
+        "Origin": "Indonesia"
       },
       "featured": false,
       "status": "publish"
