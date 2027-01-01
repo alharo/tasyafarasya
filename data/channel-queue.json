@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T17:36:01.051Z",
-  "lastResult": "published:scarlett-body-care-and-c-power-face-mist-series",
+  "lastRunAt": "2027-01-01T18:36:00.723Z",
+  "lastResult": "published:mother-of-pearl-perfumery-10-varian",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -46,7 +46,8 @@
     "1vUg6YQsCCo",
     "fxxXPSD2PJM",
     "iaDOPMSa6IQ",
-    "TfMUeEOxa2M"
+    "TfMUeEOxa2M",
+    "C8I5qfn5IzE"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -550,6 +551,36 @@
       "title": "KEREN BGT ACTING MAUDYY!! GAMES TALKSYA EPS 19 #talksya Eps 19",
       "reason": "non_beauty_video",
       "at": "2027-01-01T17:35:54.141Z"
+    },
+    {
+      "videoId": "oB3SfBdI6ao",
+      "title": "TERNYATA ADA LOH PELAJARAN YANG MAUDY GASUKA! Maudy Ayunda #talksya Eps 19",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T18:35:56.838Z"
+    },
+    {
+      "videoId": "7sMztdxq1Ls",
+      "title": "SEMPET RAGU TP TERNYATA LO WORTH IT BGT MS GLOWWW!!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T18:35:56.840Z"
+    },
+    {
+      "videoId": "Lx5oYs_r5ic",
+      "title": "ILMU PENGETAHUAN TALKSYA TEST KEMAMPUAN PARA IBU2 PAKE SOAL SD #Talksya Eps 18",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T18:35:56.840Z"
+    },
+    {
+      "videoId": "skmG8U-pRjs",
+      "title": "GOLDEN BLACK COFFEE ADA DI BOGORR!!!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T18:35:56.840Z"
+    },
+    {
+      "videoId": "2npAfcdzw98",
+      "title": "SUKA DUKA MENJADI JANDA Nathania Angeline & Vicky Alaydrus #Talksya Eps 18",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T18:35:56.841Z"
     }
   ],
   "videos": [
@@ -1706,11 +1737,11 @@
     {
       "videoId": "C8I5qfn5IzE",
       "title": "KUPAS TUNTAS PARFUM MOP TERBARU - mother of pearl perfumery review",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-10-24",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1266,
-      "description": ""
+      "description": "THANK YOU FOR YOUR PATIENCE, BABES🦋 find me on ig @tasyafarasya @mop.beauty\n\nAkhirnya setelah setahun, Mother of Perfumery kembali lagi dengan packaging baru yang lebih bagus dan gemesss. Ga tanggung-tanggung, MOP langsung launching 10 varian parfum yang terdiri dari gourmand, spice, dan floral. Nonton video ini untuk lebih lengkapnya. Kalian bisa beli Mother of Perfumery di Shopee, Lazada, Tokopedia, Sociolla, dan BeautyHaul🦋\nlinktr.ee/mopbeauty"
     },
     {
       "videoId": "ZSPyWhb_6kA",
@@ -6233,6 +6264,54 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T18:36:00.723Z",
+      "trigger": "cron",
+      "runId": "53181548224",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 5,
+      "articles": [
+        {
+          "slug": "mother-of-pearl-perfumery-10-varian",
+          "productName": "Mother of Pearl Perfumery 10 Varian",
+          "videoId": "C8I5qfn5IzE",
+          "videoDate": "2023-10-24",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "oB3SfBdI6ao",
+          "title": "TERNYATA ADA LOH PELAJARAN YANG MAUDY GASUKA! Maudy Ayunda #talksya Eps 19",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "7sMztdxq1Ls",
+          "title": "SEMPET RAGU TP TERNYATA LO WORTH IT BGT MS GLOWWW!!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "Lx5oYs_r5ic",
+          "title": "ILMU PENGETAHUAN TALKSYA TEST KEMAMPUAN PARA IBU2 PAKE SOAL SD #Talksya Eps 18",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "skmG8U-pRjs",
+          "title": "GOLDEN BLACK COFFEE ADA DI BOGORR!!!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "2npAfcdzw98",
+          "title": "SUKA DUKA MENJADI JANDA Nathania Angeline & Vicky Alaydrus #Talksya Eps 18",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 5 dilewati"
+    },
     {
       "at": "2027-01-01T17:36:01.051Z",
       "trigger": "cron",
