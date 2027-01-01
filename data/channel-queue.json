@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T11:36:08.647Z",
-  "lastResult": "published:the-originote-high-cover-serum-cushion",
+  "lastRunAt": "2027-01-01T12:36:57.767Z",
+  "lastResult": "published:calm-down-skin-relief-moisturizer",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -40,7 +40,8 @@
     "ue3iFVkcMWA",
     "r2HazQ0_cjU",
     "DQvpGv_MI4k",
-    "KEXPB4JOLHA"
+    "KEXPB4JOLHA",
+    "P9oAvPocHQg"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -454,6 +455,12 @@
       "title": "BTS PHOTOSHOOT BARENG NAGITA RACHEL VENNYA DKK  & AKU DIPACKING-IN BAJU BUAT KE DUBAI!",
       "reason": "non_beauty_video",
       "at": "2027-01-01T10:35:58.033Z"
+    },
+    {
+      "videoId": "oBml2inkEzI",
+      "title": "REKAP KEGIATAN TASYA FARASYA DI BULAN JANUARI",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T12:36:13.222Z"
     }
   ],
   "videos": [
@@ -6137,6 +6144,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T12:36:57.767Z",
+      "trigger": "cron",
+      "runId": "53139274134",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "calm-down-skin-relief-moisturizer",
+          "productName": "Calm Down Skin Relief Moisturizer",
+          "videoId": "P9oAvPocHQg",
+          "videoDate": "2025-01-01",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "oBml2inkEzI",
+          "title": "REKAP KEGIATAN TASYA FARASYA DI BULAN JANUARI",
+          "reason": "no_beauty_product_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T11:36:08.647Z",
       "trigger": "cron",
