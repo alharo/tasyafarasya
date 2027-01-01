@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T10:36:02.630Z",
-  "lastResult": "published:mother-of-pearl-my-perfect-nude-lip-cream",
+  "lastRunAt": "2027-01-01T11:36:08.647Z",
+  "lastResult": "published:the-originote-high-cover-serum-cushion",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -39,7 +39,8 @@
     "xtHaiPHfvjM",
     "ue3iFVkcMWA",
     "r2HazQ0_cjU",
-    "DQvpGv_MI4k"
+    "DQvpGv_MI4k",
+    "KEXPB4JOLHA"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -1366,11 +1367,11 @@
     {
       "videoId": "KEXPB4JOLHA",
       "title": "BELANJA BULANAN FIRST IMPRESSION !! originote , pinkflash, luxcrime , sea makeup etc",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-02-09",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1557,
-      "description": ""
+      "description": "thank you so much guys find me on ig @tasyafarasya\nkalian bisa beli produknya dI :\n1. MUAQ HIGH DEFINITION CORRECTING PRIMER https://shope.ee/4fXk7D54LP\n 2. Rosé All Day Cheeky Veil Powder Blush https://shope.ee/5V6r6qLGVj\n 3. LUXCRIME  Sponge-Tip Seamless Liquid Contour https://shope.ee/8UkSgOdpoN\n 5. MOTHER OF PEARL Cover-Age High Coverage Creamy Concealer https://shope.ee/40I3KKuJvc\n6. The Originote High Cover Serum Cushion https://shope.ee/6pcEhUowJS\n 7. BASE Seamless Days 3 in 1 Cheek Lip Eye Color https://shope.ee/LOkxWW9z0\n 8. Raine Beauty The Daily Radiant Matte Setting Powder https://shope.ee/9ewQ43YWDw\n 9. STATEMENT BEAUTY Royal Peach Eyeshadow Palette https://shope.ee/4VEJuWoOEF\n 10. Pinkflash Setting Brow Wax  https://shope.ee/AUVX3VSgvl\n 11. FOCALLURE DIY 3D Highlight Contour Fine Powder Bronzer Pro-Palette https://shope.ee/10eRk1YbIQ\n 12. SEA MAKE UP LACQUER SHAKE LIP INK https://shope.ee/7KYVHcG6MM\n 13. Red-A Lip Glo Color Balm 3in1 https://shope.ee/6zvesxw2gk"
     },
     {
       "videoId": "oBml2inkEzI",
@@ -6136,6 +6137,28 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T11:36:08.647Z",
+      "trigger": "cron",
+      "runId": "53132834011",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "the-originote-high-cover-serum-cushion",
+          "productName": "The Originote High Cover Serum Cushion",
+          "videoId": "KEXPB4JOLHA",
+          "videoDate": "2024-02-09",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T10:36:02.630Z",
       "trigger": "cron",

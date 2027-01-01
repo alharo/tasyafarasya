@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T10:36:05.371Z",
+  "lastSyncedAt": "2027-01-01T11:36:11.244Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 34,
+  "totalArticles": 35,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1614,6 +1614,53 @@
         "Teknologi": "Micro-smooth pigment",
         "Ketahanan": "8-12 jam",
         "Pilihan Shade": "13 shades"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "the-originote-high-cover-serum-cushion",
+      "title": "Review First Impression Aneka Produk Makeup Lokal Viral",
+      "productName": "The Originote High Cover Serum Cushion",
+      "brand": "The Originote",
+      "category": "makeup",
+      "priceIdr": 85000,
+      "priceLabel": "~Rp 85 rb",
+      "score": 8.1,
+      "verdictBadge": "Layak Dicoba",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2024-02-09",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KEXPB4JOLHA",
+      "youtubeTitle": "BELANJA BULANAN FIRST IMPRESSION !! originote , pinkflash, luxcrime , sea makeup etc",
+      "image": "the-originote-high-cover-serum-cushion.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: The Originote High Cover Serum Cushion",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F710619388%2F24011802226%3Fv4%3D1&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_theoriginote",
+      "subId": "webapp_tasyafarasya_makeup_theoriginote",
+      "tldr": "Kompilasi first impression produk makeup lokal viral mulai dari cushion hingga lip ink, layak dibeli jika mencari produk terjangkau untuk harian.",
+      "highlights": [
+        "Menguji primer MUAQ, cushion Originote, hingga contour Luxcrime dalam satu video",
+        "Membahas performa oksidasi dari cushion The Originote pada kulit",
+        "Menyoroti hasil loose powder Raine Beauty yang memberikan efek healthy glow",
+        "Uji coba Sea Makeup Lacquer Shake Lip Ink untuk ketahanan transfer-proof",
+        "Review praktis penggunaan brow wax dari Pinkflash"
+      ],
+      "pros": [
+        "Pilihan produk sangat bervariasi dari berbagai kategori makeup lokal",
+        "Memberikan demonstrasi langsung pemakaian di wajah secara objektif",
+        "Uji ketahanan produk secara real-time seperti oksidasi dan transfer"
+      ],
+      "cons": [
+        "Beberapa shade produk kurang pas di skintone tertentu",
+        "Beberapa formula terasa sedikit kurang tahan lama di pemakaian awal"
+      ],
+      "buyIf": "Kamu penasaran dengan ulasan jujur rangkaian produk makeup lokal baru yang sedang viral di pasaran.",
+      "skipIf": "Kamu mencari produk makeup high-end dengan performa tahan lama seharian tanpa perlu touch-up.",
+      "specs": {
+        "Cushion": "The Originote High Cover Serum Cushion",
+        "Powder": "Raine Beauty The Daily Radiant Matte Setting Powder",
+        "Lips": "Sea Makeup Lacquer Shake Lip Ink",
+        "Brows": "Pinkflash Setting Brow Wax"
       },
       "featured": false,
       "status": "publish"
