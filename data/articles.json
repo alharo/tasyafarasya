@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T06:48:05.433Z",
+  "lastSyncedAt": "2027-01-01T06:53:10.069Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Ringkasan Beauty & Vlog Tasya Farasya",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 10,
+  "totalArticles": 11,
   "articles": [
     {
       "slug": "vlog-amatir-menang-tiktok-award-southeast-asia",
@@ -496,6 +496,53 @@
         "Sumber": "YouTube @tasyafarasya25"
       },
       "featured": true,
+      "status": "publish"
+    },
+    {
+      "slug": "vlog-amatir-studio-bunda-maia",
+      "title": "Vlog Amatir Tasya Farasya Berkunjung ke Studio Bunda Maia",
+      "productName": "Vlog Amatir Studio Bunda Maia",
+      "brand": "Tasya Farasya",
+      "category": "vlog-amatir",
+      "priceIdr": 3999000,
+      "priceLabel": "~Rp 4 jt",
+      "score": 9,
+      "verdictBadge": "Seru & Menginspirasi",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-05-20",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3OWzWqwZm9c",
+      "youtubeTitle": "VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY ❤️",
+      "image": "vlog-amatir-studio-bunda-maia.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Vlog Amatir Studio Bunda Maia",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DVlog%2520Amatir%2520Studio%2520Bunda%2520Maia&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_vlogamatir_vlogamatirst",
+      "subId": "webapp_tasyafarasya_vlogamatir_vlogamatirst",
+      "tldr": "Vlog amatir terbaru Tasya Farasya berkunjung ke studio Bunda Maia Estianty. Menampilkan obrolan seru dan motivasi hidup yang sangat dinantikan.",
+      "highlights": [
+        "Tasya Farasya berkunjung langsung ke studio kerja Bunda Maia Estianty.",
+        "Mengobrol santai seputar perjalanan hidup, karier, dan kekuatan doa.",
+        "Memperlihatkan suasana kantor dan area kerja tim kreatif yang solid.",
+        "Kejadian lucu terkait tag baju Tasya yang belum sempat dicopot.",
+        "Momen hangat dan interaksi akrab layaknya keluarga sendiri."
+      ],
+      "pros": [
+        "Suasana vlog sangat natural, menghibur, dan mengobati kerinduan penggemar.",
+        "Banyak pesan positif dan inspiratif tentang ketangguhan mental.",
+        "Menampilkan sisi lain kebersamaan tim dan kedekatan antar-artis."
+      ],
+      "cons": [
+        "Durasi video terlalu singkat dan membuat penonton merasa kurang.",
+        "Tidak membahas produk kecantikan secara mendalam karena fokus pada vlog."
+      ],
+      "buyIf": "Anda penggemar setia Tasya Farasya dan menyukai konten vlog keseharian yang santai serta inspiratif.",
+      "skipIf": "Anda sedang mencari ulasan produk kecantikan atau tutorial makeup formal.",
+      "specs": {
+        "Platform": "YouTube",
+        "Host": "Tasya Farasya",
+        "Guest": "Maia Estianty",
+        "Format": "Vlog"
+      },
+      "featured": false,
       "status": "publish"
     }
   ]

@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T06:51:05.333Z",
-  "lastResult": "queue_initialized:625",
+  "lastRunAt": "2027-01-01T06:53:06.876Z",
+  "lastResult": "published:vlog-amatir-studio-bunda-maia",
   "processedIds": [
     "vyrd_dD14Pk",
     "hmQQhTkJB9g",
@@ -15,7 +15,8 @@
     "ycovWNUJFOU",
     "q00puUK_hJs",
     "Q2EbL31qvTQ",
-    "MIMtI2HpKoU"
+    "MIMtI2HpKoU",
+    "3OWzWqwZm9c"
   ],
   "skippedIds": [],
   "skipped": [],
@@ -93,9 +94,9 @@
     {
       "videoId": "3OWzWqwZm9c",
       "title": "VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY ❤️",
-      "publishedAt": "2026-06-05",
-      "publishedText": "7 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-05-20",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 450,
       "description": ""
     },
@@ -5628,6 +5629,28 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T06:53:06.876Z",
+      "trigger": "workflow_dispatch",
+      "runId": "53103222171",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "vlog-amatir-studio-bunda-maia",
+          "productName": "Vlog Amatir Studio Bunda Maia",
+          "videoId": "3OWzWqwZm9c",
+          "videoDate": "2026-05-20",
+          "category": "vlog-amatir",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T06:48:02.256Z",
       "trigger": "workflow_dispatch",
