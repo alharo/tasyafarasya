@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T14:35:57.961Z",
-  "lastResult": "published:mop-beauty-foundation",
+  "lastRunAt": "2027-01-01T15:36:02.498Z",
+  "lastResult": "published:lavojoy-let-it-glow-daily-shine-body-serum",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -43,7 +43,8 @@
     "KEXPB4JOLHA",
     "P9oAvPocHQg",
     "YXdcdPgMRQ8",
-    "1vUg6YQsCCo"
+    "1vUg6YQsCCo",
+    "fxxXPSD2PJM"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -1436,11 +1437,11 @@
     {
       "videoId": "fxxXPSD2PJM",
       "title": "BODY SERUM TONE UP FAVORITE AKU SAAT INI",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-12-24",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 372,
-      "description": ""
+      "description": "thank you so much guys find me on ig @tasyafarasya \nyou can check other products at:\nShoope: https://shopee.co.id/-NEW-LAUNCH-LVJ-...\n\nToko pedia: https://www.tokopedia.com/lavojoy/new..."
     },
     {
       "videoId": "rXlJtG9cvdo",
@@ -6152,6 +6153,28 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T15:36:02.498Z",
+      "trigger": "cron",
+      "runId": "53159683181",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "lavojoy-let-it-glow-daily-shine-body-serum",
+          "productName": "Lavojoy Let It Glow Daily Shine Body Serum",
+          "videoId": "fxxXPSD2PJM",
+          "videoDate": "2023-12-24",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T14:35:57.961Z",
       "trigger": "cron",
