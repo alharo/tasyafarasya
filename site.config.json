@@ -4,18 +4,18 @@
   "brandParts": ["Tasya", "Farasya"],
   "handle": "@tasyafarasya25",
   "sourceChannel": "Tasya Farasya",
-  "topicLabel": "Beauty & Lifestyle",
+  "topicLabel": "Produk Kecantikan",
   "githubRepo": "alharo/tasyafarasya",
   "githubWorkflow": "hourly-tasyafarasya.yml",
   "siteUrl": "https://tasyafarasya.web.app",
-  "siteTitle": "Ringkasan Beauty & Vlog Tasya Farasya",
-  "bannerKicker": "Tasya Farasya · Ringkasan Beauty & Lifestyle",
-  "bannerTitle": "Makeup, Unboxing & Vlog Pilihan",
-  "heroSubtitle": "Ringkasan video beauty, rahasia makeup MUA hits, unboxing luxury, Talksya, dan vlog terbaru dari referensi video publik Tasya Farasya (@tasyafarasya25): poin inti, estimasi harga produk, dan link toko resmi.",
-  "tagline": "Ringkasan Beauty, Makeup & Vlog Tasya Farasya — Padat, Jujur, Informatif",
-  "noticeText": "Ringkasan video & ulasan independen — bukan situs resmi channel YouTube Tasya Farasya.",
-  "searchPlaceholder": "Telusuri Tasya Farasya (YSL, MUA Hits, Talksya, House Tour, dll)",
-  "description": "Ringkasan video terbaru Tasya Farasya: rahasia makeup MUA hits, unboxing beauty luxury, Talksya, house tour, dan vlog amatir lengkap dengan poin inti, estimasi harga, serta tautan toko resmi Shopee. Ringan dibuka dari HP.",
+  "siteTitle": "Review Produk Kecantikan Tasya Farasya",
+  "bannerKicker": "Tasya Farasya · Review Kecantikan 2 Menit",
+  "bannerTitle": "Makeup, Skincare & Parfum Pilihan",
+  "heroSubtitle": "Ringkasan review produk kecantikan terbaru dari referensi video publik Tasya Farasya (@tasyafarasya25): makeup, skincare, parfum, unboxing luxury, plus-minus jujur, estimasi harga, dan link toko resmi.",
+  "tagline": "Ringkasan Review Produk Kecantikan Tasya Farasya — Padat, Jujur, Informatif",
+  "noticeText": "Ringkasan review produk kecantikan independen — bukan situs resmi channel YouTube Tasya Farasya.",
+  "searchPlaceholder": "Telusuri Tasya Farasya (YSL, MOP Foundation, Skincare, Parfum, dll)",
+  "description": "Ringkasan review produk kecantikan terbaru dari referensi video publik Tasya Farasya: makeup, skincare, parfum, unboxing luxury beauty, dan haircare lengkap dengan plus-minus jujur, estimasi harga, serta tautan resmi Shopee. Ringan dibuka dari HP.",
   "locale": "id_ID",
   "googleSiteVerification": "",
   "bingSiteVerification": "",
@@ -23,48 +23,48 @@
   "naverSiteVerification": "",
   "indexNowKey": "e4b7c29f1a8d4053b6e2f91c3a7d5804",
   "defaultSubId": "webapp_tasyafarasya",
-  "independenceNotice": "tasyafarasya.web.app adalah situs rangkuman konten beauty, makeup, dan lifestyle independen (bukan situs resmi channel YouTube Tasya Farasya / @tasyafarasya25). Artikel diringkas ulang secara orisinal dengan menyertakan tautan referensi video publik.",
+  "independenceNotice": "tasyafarasya.web.app adalah situs rangkuman review produk kecantikan independen (bukan situs resmi channel YouTube Tasya Farasya / @tasyafarasya25). Artikel diringkas ulang secara orisinal dengan menyertakan tautan referensi video publik.",
   "disclosure": "Tautan tombol Shopee di situs ini menggunakan tautan afiliasi yang membantu operasional situs tanpa biaya tambahan bagi pembeli. Harga dan stok dapat berubah sewaktu-waktu sesuai toko resmi Shopee.",
   "maxCategories": 5,
   "categories": [
     {
-      "slug": "makeup-mua",
-      "name": "Makeup & MUA Hits",
-      "description": "Ringkasan video Rahasia Makeup MUA Hits, teknik riasan profesional, tips makeup harian, dan rekomendasi produk pilihan lengkap dengan tautan toko resmi Shopee."
+      "slug": "makeup",
+      "name": "Makeup & MUA",
+      "description": "Ringkasan review produk makeup, foundation, cushion, lipstik, bulu mata, dan teknik Rahasia Makeup MUA Hits lengkap dengan estimasi harga serta link toko resmi Shopee."
     },
     {
-      "slug": "unboxing-beauty",
-      "name": "Unboxing & Beauty",
-      "description": "Ringkasan unboxing luxury beauty, parfum, skincare, dan kosmetik terbaru dari video publik Tasya Farasya lengkap dengan estimasi harga Indonesia serta tautan resmi Shopee."
+      "slug": "skincare",
+      "name": "Skincare & Perawatan",
+      "description": "Ringkasan review skincare pilihan seperti retinal, retinol, serum, sunscreen, dan pelembap: manfaat kandungan, catatan pemakaian, estimasi harga, serta tautan resmi Shopee."
     },
     {
-      "slug": "talksya",
-      "name": "Talksya & Obrolan",
-      "description": "Ringkasan episode Talksya dan obrolan inspiratif bersama dokter, ahli, serta figur publik seputar kesehatan mental, karier, dan gaya hidup."
+      "slug": "parfum",
+      "name": "Parfum & Fragrance",
+      "description": "Ringkasan review dan blind test parfum lokal maupun luxury: karakter aroma, ketahanan wangi, kelebihan, kekurangan, serta link toko resmi Shopee."
     },
     {
-      "slug": "vlog-amatir",
-      "name": "Vlog Amatir & Award",
-      "description": "Ringkasan Vlog Amatir, momen penghargaan TikTok Awards, keseruan tim kantor, dan kisah hangat keluarga Tasya Farasya."
+      "slug": "unboxing-luxury",
+      "name": "Unboxing & Luxury Beauty",
+      "description": "Ringkasan unboxing koleksi luxury beauty, advent calendar, holiday gift set, dan kosmetik high-end lengkap dengan estimasi harga Indonesia serta tautan resmi Shopee."
     },
     {
-      "slug": "tour-lifestyle",
-      "name": "House & Lifestyle Tour",
-      "description": "Ringkasan house tour, tur lapangan padel, dan konten lifestyle Tasya Farasya lengkap dengan poin menarik serta referensi perlengkapan pilihan."
+      "slug": "hair-tools",
+      "name": "Haircare, Hairdo & Tools",
+      "description": "Ringkasan produk perawatan rambut, teknik hairdo profesional, kuas makeup, dan alat kecantikan pilihan lengkap dengan estimasi harga serta tautan resmi Shopee."
     }
   ],
   "compareGroups": [
-    { "id": "cmp-beauty", "title": "Makeup, MUA Hits & Unboxing Beauty", "cats": ["makeup-mua", "unboxing-beauty"] },
-    { "id": "cmp-talksya-vlog", "title": "Talksya & Vlog Amatir", "cats": ["talksya", "vlog-amatir"] },
-    { "id": "cmp-tour", "title": "House & Lifestyle Tour", "cats": ["tour-lifestyle"] }
+    { "id": "cmp-makeup", "title": "Makeup & MUA", "cats": ["makeup"] },
+    { "id": "cmp-skincare-parfum", "title": "Skincare & Parfum", "cats": ["skincare", "parfum"] },
+    { "id": "cmp-luxury-hair", "title": "Unboxing Luxury, Haircare & Tools", "cats": ["unboxing-luxury", "hair-tools"] }
   ],
   "shopeeOpenApi": {
     "endpoint": "https://open-api.affiliate.shopee.co.id/graphql",
     "defaultKeywords": [
-      { "keyword": "mop beauty mother of pearl official", "category": "makeup-mua", "limit": 4 },
-      { "keyword": "ysl beauty lipstik parfum official", "category": "unboxing-beauty", "limit": 4 },
-      { "keyword": "bulu mata palsu mua profesional", "category": "makeup-mua", "limit": 3 },
-      { "keyword": "raket padel olahraga resmi", "category": "tour-lifestyle", "limit": 3 }
+      { "keyword": "mop beauty mother of pearl official", "category": "makeup", "limit": 4 },
+      { "keyword": "skincare serum retinal sunscreen official", "category": "skincare", "limit": 4 },
+      { "keyword": "parfum mykonos official store", "category": "parfum", "limit": 3 },
+      { "keyword": "ysl beauty lipstik parfum official", "category": "unboxing-luxury", "limit": 3 }
     ]
   }
 }

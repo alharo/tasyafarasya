@@ -1,6 +1,6 @@
 # Tasya Farasya (`tasyafarasya.web.app`)
 
-Situs rangkuman **konten beauty, rahasia makeup MUA hits, unboxing luxury, Talksya, dan vlog terbaru Tasya Farasya** bergaya ringkas, padat, dan ringan di HP (*WebP* terkompresi, *system font*, pipeline statis otomatis ke Firebase Hosting, dilengkapi **Admin Dashboard** & **Auto-Publisher YouTube `@tasyafarasya25`**).
+Situs rangkuman **review produk kecantikan terbaru** (makeup, skincare, parfum, unboxing luxury beauty, dan haircare/tools) dari referensi video publik Tasya Farasya (`@tasyafarasya25`) bergaya ringkas, padat, dan ringan di HP (*WebP* terkompresi, *system font*, pipeline statis otomatis ke Firebase Hosting, dilengkapi **Admin Dashboard** & **Auto-Publisher khusus produk kecantikan**).
 
 > **Catatan independen:** `tasyafarasya.web.app` bukan situs resmi channel YouTube Tasya Farasya (`@tasyafarasya25`). Seluruh artikel diringkas ulang secara orisinal dengan mencantumkan tautan referensi video publiknya.
 

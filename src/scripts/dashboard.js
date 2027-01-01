@@ -48,10 +48,10 @@ const NUM_FMT = new Intl.NumberFormat('id-ID');
 const LEGACY_LABEL = 'Belum tercatat (data lama)';
 
 const DEFAULT_SITE_SETTINGS = {
-  siteTitle: 'Ringkasan Beauty & Vlog Tasya Farasya',
-  tagline: 'Ringkasan video beauty, rahasia makeup MUA hits, unboxing luxury, Talksya, dan vlog terbaru dari referensi video publik Tasya Farasya (@tasyafarasya25): poin inti, estimasi harga produk, dan link toko resmi.',
-  footerText: 'Ringkasan Beauty, Makeup & Vlog Tasya Farasya — Padat, Jujur, Informatif',
-  noticeText: 'Ringkasan video & ulasan independen — bukan situs resmi channel YouTube Tasya Farasya.',
+  siteTitle: 'Review Produk Kecantikan Tasya Farasya',
+  tagline: 'Ringkasan review produk kecantikan terbaru dari referensi video publik Tasya Farasya (@tasyafarasya25): makeup, skincare, parfum, unboxing luxury, plus-minus jujur, estimasi harga, dan link toko resmi.',
+  footerText: 'Ringkasan Review Produk Kecantikan Tasya Farasya — Padat, Jujur, Informatif',
+  noticeText: 'Ringkasan review produk kecantikan independen — bukan situs resmi channel YouTube Tasya Farasya.',
   disclosureText: 'Tautan tombol Shopee di situs ini menggunakan tautan afiliasi yang membantu operasional situs tanpa biaya tambahan bagi pembeli. Harga dan stok dapat berubah sewaktu-waktu sesuai toko resmi Shopee.',
   bannerEnabled: false,
   bannerText: '',
@@ -66,8 +66,8 @@ const DEFAULT_SITE_SETTINGS = {
 
 const DEFAULT_SEO_SETTINGS = {
   metaDescription:
-    'Ringkasan video terbaru Tasya Farasya: rahasia makeup MUA hits, unboxing beauty luxury, Talksya, house tour, dan vlog amatir lengkap dengan poin inti, estimasi harga, serta tautan toko resmi Shopee. Ringan dibuka dari HP.',
-  titleTemplate: '{product}: Ringkasan, Estimasi Harga & Poin Inti — {site}',
+    'Ringkasan review produk kecantikan terbaru dari referensi video publik Tasya Farasya: makeup, skincare, parfum, unboxing luxury beauty, dan haircare lengkap dengan plus-minus jujur, estimasi harga, serta tautan resmi Shopee. Ringan dibuka dari HP.',
+  titleTemplate: '{product}: Review Ringkas, Harga & Plus-Minus — {site}',
   googleSiteVerification: '',
   bingSiteVerification: '',
   defaultOgImage: '',

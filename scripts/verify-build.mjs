@@ -11,6 +11,7 @@ import {
 import {
   appendRunLog,
   classifyArticleCategory,
+  classifyVideoEligibility,
   extractProductNameFromDescription,
   formatIsoDateWib,
   getGeminiCascade,
@@ -402,23 +403,46 @@ function testCategoryClassification() {
   }
 
   const tfCats = [
-    { slug: 'makeup-mua', name: 'Makeup & MUA Hits' },
-    { slug: 'unboxing-beauty', name: 'Unboxing & Beauty' },
-    { slug: 'talksya', name: 'Talksya & Obrolan' },
-    { slug: 'vlog-amatir', name: 'Vlog Amatir & Award' },
-    { slug: 'tour-lifestyle', name: 'House & Lifestyle Tour' },
+    { slug: 'makeup', name: 'Makeup & MUA' },
+    { slug: 'skincare', name: 'Skincare & Perawatan' },
+    { slug: 'parfum', name: 'Parfum & Fragrance' },
+    { slug: 'unboxing-luxury', name: 'Unboxing & Luxury Beauty' },
+    { slug: 'hair-tools', name: 'Haircare, Hairdo & Tools' },
   ];
   const tfCases = [
-    ['RAHASIA MAKEUP MUA HITS - BELAJAR OBRAS BULU MATA', 180000, 'makeup-mua'],
-    ['UNBOXING YSL ADVENT CALENDAR 2026', 7500000, 'unboxing-beauty'],
-    ['TALKSYA EPISODE 28 - Hipnoterapi With dr.Yuliana.cht', 150000, 'talksya'],
-    ['VLOG AMATIR - BELIIN BU ALA KADO', 1500000, 'vlog-amatir'],
-    ['AKHIRNYA TASYA FARASYA BISA HOUSE TOUR', 950000, 'tour-lifestyle'],
+    ['FOUNDATION MOP AKHIRNYA KEMBALI !', 249000, 'makeup'],
+    ['SKINMURCH RETINAL - apa aja sih manfaat pakai retinal?', 189000, 'skincare'],
+    ['BLIND TEST PARFUME MYKONOS - JUARA 1 HARUS VIRAL', 229000, 'parfum'],
+    ['UNBOXING YSL ADVENT CALENDAR 2026', 7500000, 'unboxing-luxury'],
+    ['Rahasia Hairdo Hits - diajarin cara sasak yang bener sama Koko Sanggul!', 195000, 'hair-tools'],
   ];
   for (const [text, price, expected] of tfCases) {
     assert.equal(classifyArticleCategory(text, price, tfCats), expected, `TF classify gagal untuk "${text}"`);
   }
-  console.log(`[verify] OK: Unit test classifyArticleCategory (${jrCases.length + gkCases.length + tfCases.length} skenario, termasuk kategori Tasya Farasya)`);
+
+  const mustSkipTitles = [
+    'VLOG AMATIR - ALHAMDULILLAH AKU Menang Tiktok Award Southeast Asia!!',
+    'AKHIRNYA TASYA FARASYA BISA HOUSE TOUR - Vlog amatir',
+    'YUHUUUU LESSSGOOO TOUR LAPANGAN PADEL AKUUU!!!!',
+    'TALKSYA EPISODE 28 - Hipnoterapi apakah di hipnotis?',
+    'VLOG AMATIR KE BALI NIKAHAN SAHABAT AKU - REVIEW FIRST CLASS GARUDA INDONESIA!',
+    'VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY',
+    'Keseruan 17an di Kantor - Vlog amatir',
+  ];
+  for (const title of mustSkipTitles) {
+    assert.equal(classifyVideoEligibility({ title, description: '' }).eligible, false, `Harus skip video non-kecantikan: "${title}"`);
+  }
+  const mustAllowTitles = [
+    'UNBOXING YSL ADVENT CALENDAR 2026',
+    'FOUNDATION MOP AKHIRNYA KEMBALI !',
+    'SKINMURCH RETINAL - apa aja sih manfaat pakai retinal?',
+    'BLIND TEST PARFUME MYKONOS - JUARA 1 HARUS VIRAL',
+    'ONE BRAND MAKE UP TUTORIAL MUAQ - FOUNDATION INI VIRAL? MARI KITA TEST',
+  ];
+  for (const title of mustAllowTitles) {
+    assert.equal(classifyVideoEligibility({ title, description: '' }).eligible, true, `Harus lolos video produk kecantikan: "${title}"`);
+  }
+  console.log(`[verify] OK: Unit test classifyArticleCategory (${jrCases.length + gkCases.length + tfCases.length} skenario) & filter produk kecantikan (${mustSkipTitles.length + mustAllowTitles.length} skenario)`);
 }
 
 async function checkWeightBudget() {

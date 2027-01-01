@@ -81,58 +81,85 @@ const NON_REVIEW_PATTERNS = [
   /\bgiveaway\b/i,
   /\blive\s+stream\b/i,
   /\bpengumuman\b/i,
+  /\bvlog\b/i,
+  /\bhouse\s*tour\b/i,
+  /\broom\s*tour\b/i,
+  /\btour\s+(?:lapangan|studio|kantor|rumah|villa|hotel)\b/i,
+  /\bpadel\b/i,
+  /\btalksya\b/i,
+  /\bpodcast\b/i,
+  /\btiktok\s*awards?\b/i,
+  /\bulang\s*tahun\b/i,
+  /\bultah\b/i,
+  /\b17an\b/i,
+  /\bhorr?or\b/i,
+  /\bjurnal\s*risa\b/i,
+  /\bpenunggu\b/i,
+  /\bpenulusuran\b/i,
+  /\bdiving\b/i,
+  /\bplaydate\b/i,
+  /\bbukber\b/i,
+  /\bjalan[\s-]*jalan\b/i,
+  /\bliburan\b/i,
+  /\bgaruda\s+indonesia\b/i,
+  /\bfirst\s+class\b/i,
+  /\bnikahan\b/i,
+  /\bphotoshoot\b/i,
+  /\breaction\b/i,
+  /\bmagang\b/i,
+  /\bq\s*&\s*a\b/i,
+  /\bbehind\s+the\s+scenes\b/i,
+  /\bnginep\b/i,
+  /\bbeliin\s+.*kado\b/i,
+  /\bmain\s+ke\s+studio\b/i,
+  /\bketemu\s+k[\s-]*pop\b/i,
+  /\blast\s+day\s+in\b/i,
+  /\bcome\s+to\s+dubai\b/i,
+  /\bmeluncur\s+ke\b/i,
+  /\bbawa\s+\d+\s+orang\b/i,
 ];
 
 const REVIEW_SIGNAL_PATTERNS = [
-  /\bunboxing\b/i,
-  /\bmakeup|make\s*up|mua\b/i,
-  /\bskincare|serum|sunscreen|cushion|foundation|lipstik|lipstick|blush|parfum|perfume|bulu\s*mata\b/i,
-  /\btalksya\b/i,
-  /\bvlog\s*amatir\b/i,
-  /\bhouse\s*tour|tour\b/i,
-  /\bysl|dior|chanel|mop\s*beauty|mother\s*of\s*pearl|wardah|make\s*over|somethinc|skintific\b/i,
-  /\badvent\s*calendar|tiktok\s*award|padel\b/i,
-  /\breview\b/i,
-  /\bhands[- ]?on\b/i,
-  /\btes\b/i,
-  /\bvs\b/i,
-  /\brekomendasi\b/i,
-  /\biphone\b/i,
-  /\bsamsung\b/i,
-  /\bgalaxy\b/i,
-  /\bxiaomi\b/i,
-  /\bredmi\b/i,
-  /\bpoco\b/i,
-  /\boppo\b/i,
-  /\bvivo\b/i,
-  /\biqoo\b/i,
-  /\brealme\b/i,
-  /\binfinix\b/i,
-  /\btecno\b/i,
-  /\bitel\b/i,
-  /\basus\b/i,
-  /\brog\b/i,
-  /\bhuawei\b/i,
-  /\bhonor\b/i,
-  /\bmacbook\b/i,
-  /\bipad\b/i,
-  /\blaptop\b/i,
-  /\btablet\b/i,
-  /\btws\b/i,
-  /\bsmartwatch\b/i,
-  /\bcharger\b/i,
-  /\bpower\s*bank\b/i,
-  /\bcamera|kamera\b/i,
-  /\bmonitor\b/i,
-  /\bmouse\b/i,
-  /\bkeyboard\b/i,
-  /\bheadphone\b/i,
-  /\bplaystation|ps5|nintendo|switch\b/i,
-  /\bhp\b/i,
-  /\bandroid\b/i,
+  /\bmakeup|make\s*up\b/i,
+  /\bmua\s*hit[sz]?\b/i,
+  /\brahasia\s+(?:makeup|make\s*up|mua|hairdo)\b/i,
+  /\bskincare|skin\s*care\b/i,
+  /\bserum|retinal|retinol|sunscreen|moisturizer|toner|cleanser|exfoliat|masker|sheet\s*mask\b/i,
+  /\bfoundation|cushion|concealer|bedak|powder|primer|setting\s*spray|continuous\s*mist\b/i,
+  /\blipstik|lipstick|lip\s*(?:cream|tint|gloss|velvet|matte|balm|oil|liner)\b/i,
+  /\bblush|bronzer|contour|highlighter|eyeshadow|mascara|eyeliner|brow|alis|bulu\s*mata\b/i,
+  /\bparfum|parfume|perfume|fragrance|edp\b|edt\b|body\s*mist\b/i,
+  /\bbody\s*(?:wash|lotion|scrub|care|serum)|bodywash\b/i,
+  /\bhairdo|hair\s*(?:care|oil|mask|serum|spray)|shampo|shampoo|sanggul\b/i,
+  /\badvent\s*calendar\b/i,
+  /\b(?:unboxing|haul|first\s*impression|one\s*brand|blind\s*test|best\s*product|tasya\s*farasya\s*approved|belanja\s*bulanan|kosmetik|beauty)\b/i,
+  /\b(?:ysl|dior|chanel|gucci|hermes|charlotte\s*tilbury|rare\s*beauty|huda\s*beauty|fenty|nars|mac\b|mop\b|mother\s*of\s*pearl|muaq|skinmurch|mykonos|wardah|make\s*over|somethinc|skintific|blp|barenbliss|itsmybase|mad\s*for\s*make\s*up|o\.two\.o|luxcrime|esqa|rose\s*all\s*day|avoskin|azarine|hmns|saff\s*&\s*co|scarlett|emina|maybelline|loreal|l'oreal|revlon|implora|omg\b|hanasui|glad2glow|originote|facetology)\b/i,
 ];
 
 const KNOWN_BRANDS = [
+  'YSL Beauty',
+  'MOP Beauty',
+  'Mother of Pearl',
+  'MUAQ',
+  'Skinmurch',
+  'Mykonos',
+  'Dior',
+  'Chanel',
+  'Huda Beauty',
+  'Wardah',
+  'Make Over',
+  'Somethinc',
+  'Skintific',
+  'BLP Beauty',
+  'Barenbliss',
+  'Itsmybase',
+  'Luxcrime',
+  'ESQA',
+  'Rose All Day',
+  'Avoskin',
+  'Azarine',
+  'HMNS',
+  'Maybelline',
   'Samsung',
   'Apple',
   'iPhone',
@@ -918,11 +945,11 @@ export function classifyVideoEligibility(video, { skipNonReview = true } = {}) {
   if (skipNonReview) {
     const looksNonReview = NON_REVIEW_PATTERNS.some((rx) => rx.test(title));
     const hasReviewSignal = REVIEW_SIGNAL_PATTERNS.some((rx) => rx.test(hay));
-    if (looksNonReview && !/\bunboxing|review|tes\s+kamera|vs\b/i.test(title)) {
-      return { eligible: false, reason: 'non_review_title' };
+    if (looksNonReview) {
+      return { eligible: false, reason: 'non_beauty_video' };
     }
     if (!hasReviewSignal) {
-      return { eligible: false, reason: 'no_gadget_review_signal' };
+      return { eligible: false, reason: 'no_beauty_product_signal' };
     }
   }
   return { eligible: true, reason: 'ok' };
@@ -1167,33 +1194,34 @@ export function classifyArticleCategory(text, priceIdr = 0, categories = []) {
   const has = (s) => slugSet.has(s);
   const pick = (preferred, fallback = slugs[0] || 'umum') => (has(preferred) ? preferred : fallback);
 
-  // Branch TF: Tasya Farasya beauty, makeup, Talksya, vlog & tour categories
-  if (has('makeup-mua') || has('unboxing-beauty') || has('talksya') || has('vlog-amatir') || has('tour-lifestyle')) {
+  // Branch TF: Tasya Farasya pure beauty product categories
+  if (has('makeup') || has('skincare') || has('parfum') || has('unboxing-luxury') || has('hair-tools')) {
     if (
-      has('talksya') &&
-      /\b(talksya|episode|hipnoterapi|psikolog|dokter|dr\.|podcast|obrolan|curhat|interview|bincang)\b/i.test(hay)
+      has('parfum') &&
+      /\b(parfum|parfume|perfume|fragrance|edp\b|edt\b|body\s*mist|mykonos|hmns|saff\s*&\s*co)\b/i.test(hay) &&
+      !/\badvent\s*calendar\b/i.test(hay)
     ) {
-      return 'talksya';
+      return 'parfum';
     }
     if (
-      has('makeup-mua') &&
-      /\b(mua\s*hits|rahasia\s*makeup|rahasia\s*mua|makeup|make\s*up|bulu\s*mata|obras|hairdo|sanggul|tutorial\s*makeup|cushion|foundation|eyeshadow|lipstik|glam\s*look|mop\s*beauty)\b/i.test(hay)
+      has('skincare') &&
+      /\b(skincare|skin\s*care|retinal|retinol|serum|sunscreen|moisturizer|toner|cleanser|exfoliat|masker|sheet\s*mask|skinmurch|avoskin|azarine|skintific|facetology|originote|body\s*wash|bodywash|body\s*lotion)\b/i.test(hay)
     ) {
-      return 'makeup-mua';
+      return 'skincare';
     }
     if (
-      has('unboxing-beauty') &&
-      /\b(unboxing|advent\s*calendar|ysl|dior|chanel|hermes|gucci|skincare|parfum|perfume|haul|review\s*(?:makeup|skincare|parfum|produk)|tasya\s*farasya\s*approved|beauty)\b/i.test(hay)
+      has('unboxing-luxury') &&
+      /\b(advent\s*calendar|unboxing.*(?:ysl|dior|chanel|gucci|hermes|luxury|holiday)|ysl\s+beauty|dior\s+beauty|chanel\s+beauty|luxury\s+beauty|holiday\s+set|best\s*products?)\b/i.test(hay)
     ) {
-      return 'unboxing-beauty';
+      return 'unboxing-luxury';
     }
     if (
-      has('tour-lifestyle') &&
-      /\b(house\s*tour|room\s*tour|tour\s*lapangan|padel|renovasi|rumah\s*baru|villa|studio\s*tour|lifestyle)\b/i.test(hay)
+      has('hair-tools') &&
+      /\b(hairdo|hair\s*(?:care|oil|mask|serum|spray)|shampo|shampoo|sasak|sanggul|koko\s*sanggul|catokan|hairdryer|brush\s*set|sponge\s*makeup)\b/i.test(hay)
     ) {
-      return 'tour-lifestyle';
+      return 'hair-tools';
     }
-    if (has('vlog-amatir')) return 'vlog-amatir';
+    if (has('makeup')) return 'makeup';
   }
 
   // Branch 0: audio categories (KitabAudio / audio-centric clones)
@@ -1647,7 +1675,7 @@ function buildAiPrompt(video, mainDesc, categories = []) {
     : '';
 
   return [
-    'Tulis ringkasan artikel ringkasan video beauty, makeup, unboxing, dan vlog berbahasa Indonesia yang padat, objektif, orisinal, dan ramah pembaca HP berdasarkan video publik YouTube Tasya Farasya berikut.',
+    'Tulis ringkasan artikel ringkasan artikel review produk kecantikan (makeup, skincare, parfum, haircare) berbahasa Indonesia yang padat, objektif, orisinal, dan ramah pembaca HP berdasarkan video publik YouTube Tasya Farasya berikut.',
     'Aturan ketat:',
     '- WAJIB ekstrak nama merek dan seri produk spesifik dari transkrip/subtitle video, deskripsi/chapter, dan komentar penonton.',
     '- DILARANG memakai nama atau merek generik/placeholder seperti "Tidak Disebutkan", "Edisi Kolaborasi", "Kustom / Butik", "Tablet Audio Unggulan", atau "HP Budget ...".',

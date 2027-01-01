@@ -3,23 +3,80 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T06:53:06.876Z",
-  "lastResult": "published:vlog-amatir-studio-bunda-maia",
+  "lastRunAt": "2027-01-01T07:01:04.485Z",
+  "lastResult": "cleaned:10-beauty-only",
   "processedIds": [
-    "vyrd_dD14Pk",
     "hmQQhTkJB9g",
-    "8N6LXtRgYP0",
     "sA4pp9HUNfg",
-    "KCIrnRAi964",
     "MtEbJZiO8SQ",
+    "11Q4KjXfoYk",
+    "d4nQSUfryq4",
+    "6RmYPJqrbJk",
+    "-ZNmcC5voss",
+    "bf7t_uoX8mo",
+    "IZaazeYX51Q",
+    "To2TDdOYPHk"
+  ],
+  "skippedIds": [
+    "vyrd_dD14Pk",
+    "8N6LXtRgYP0",
+    "KCIrnRAi964",
     "ycovWNUJFOU",
     "q00puUK_hJs",
     "Q2EbL31qvTQ",
     "MIMtI2HpKoU",
     "3OWzWqwZm9c"
   ],
-  "skippedIds": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "videoId": "vyrd_dD14Pk",
+      "title": "VLOG AMATIR - ALHAMDULILLAH AKU Menang Tiktok Award Southeast Asia!!",
+      "reason": "non_beauty:vlog_award",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "8N6LXtRgYP0",
+      "title": "WE DID IT! TIKTOK AWARDS 2026! 🏆 INI UNTUK KALIAN SEMUA ❤️",
+      "reason": "non_beauty:award",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "KCIrnRAi964",
+      "title": "TALKSYA EPISODE 28 - Hipnoterapi apakah di hipnotis? With dr.Yuliana.cht",
+      "reason": "non_beauty:talksya",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "ycovWNUJFOU",
+      "title": "VLOG AMATIR - BELIIN BU ALA KADO",
+      "reason": "non_beauty:vlog",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "q00puUK_hJs",
+      "title": "Keseruan 17an di Kantor - Vlog amatir",
+      "reason": "non_beauty:vlog",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "Q2EbL31qvTQ",
+      "title": "YUHUUUU LESSSGOOO TOUR LAPANGAN PADEL AKUUU!!!!",
+      "reason": "non_beauty:tour_padel",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "MIMtI2HpKoU",
+      "title": "AKHIRNYA TASYA FARASYA BISA HOUSE TOUR - Vlog amatir",
+      "reason": "non_beauty:house_tour",
+      "at": "2027-01-01T07:01:04.485Z"
+    },
+    {
+      "videoId": "3OWzWqwZm9c",
+      "title": "VLOG AMATIR - MAIN KE STUDIO BUNDA MAIA ESTIANTY ❤️",
+      "reason": "non_beauty:vlog",
+      "at": "2027-01-01T07:01:04.485Z"
+    }
+  ],
   "videos": [
     {
       "videoId": "vyrd_dD14Pk",
