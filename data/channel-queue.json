@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T07:23:32.846Z",
-  "lastResult": "published:5 (dubai-foxy-eyes-makeup-look...)",
+  "lastRunAt": "2027-01-01T07:27:18.835Z",
+  "lastResult": "published:5 (korean-idol-makeup-look-naomi-lane...)",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -24,7 +24,12 @@
     "B9KQ54OQNPU",
     "gA51KbqA-5o",
     "1uLClmaJvS8",
-    "LxWRhAsUhMU"
+    "LxWRhAsUhMU",
+    "yYRmwd7E3to",
+    "6F0WyQ2oytQ",
+    "pQp6gBw66pw",
+    "wu2j_pcwRrk",
+    "FKeGCKg5moc"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -180,6 +185,96 @@
       "title": "Tasyafarasya pernah ga disukain sama dosen pas kuliah - FKG TEAM #Talksya 26",
       "reason": "non_beauty_video",
       "at": "2027-01-01T07:23:10.300Z"
+    },
+    {
+      "videoId": "ECNRbB8cAzA",
+      "title": "Tasya Farasya best products 2024",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T07:26:38.488Z"
+    },
+    {
+      "videoId": "2BpR10RqjVo",
+      "title": "Kasus skincare overclaim with Doktif - Dokter Detektif #Talksya Eps 25",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:38.489Z"
+    },
+    {
+      "videoId": "_UIaugHwHf8",
+      "title": "ULANG TAHUN AYANG DAN ISA 💙 maryam and isa land!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:38.490Z"
+    },
+    {
+      "videoId": "TwfxOcpWJpY",
+      "title": "HORROR BGT penulusuran di kantor aku bareng jurnal risa",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:49.034Z"
+    },
+    {
+      "videoId": "0gNM1eZ3Qgk",
+      "title": "Kupas tuntas permasalahan kulit bareng expertnya - Tasya feat Dr. Adhi dari Bamed #Talksya Eps 24",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:49.034Z"
+    },
+    {
+      "videoId": "8V1saQ7Gy5s",
+      "title": "Ngobrol sama penunggu rumah aku with Jurnal Risa",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "Ktv0-mM_h0M",
+      "title": "SELAMAT ULANG TAHUN BU ALA! ❤️",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "7Cc3zq1QLPw",
+      "title": "Vlog Amatir : ngetest kemampuan anak magang Fujian! + 17an bersama TFJA",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "JmERNo6B--g",
+      "title": "VLOG AMATIR - Diving, Home Shopping, Playdate With Sophia Al Jufri & Uchel!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "xiJh93wOFbg",
+      "title": "REACTION VIDEO YOUTUBE PERTAMA AKU!! 😭",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "1rM8bjsIlms",
+      "title": "MAMPIR KE RUMAH BANG ARIEF MUHAMMAD DI MALL",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T07:26:57.765Z"
+    },
+    {
+      "videoId": "dboAf8Bdxzc",
+      "title": "NO CUT!! DANDAN BARENG AKU YUK",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T07:27:06.996Z"
+    },
+    {
+      "videoId": "GPYQxwR7UdQ",
+      "title": "VLOG AMATIR - SPESIAL AYANG YANG NGEVLOG",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:27:06.996Z"
+    },
+    {
+      "videoId": "QQpW5tsQwGI",
+      "title": "VLOG AMATIR - JALAN-JALAN KE BANGKOK THAILAND!!!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:27:06.997Z"
+    },
+    {
+      "videoId": "z6sb-1uQdq8",
+      "title": "VLOG AMATIR - SLEEP OVER WITH BUNA & ERICA, WISUDA AYANG, JXB KETEMU LUCINTA LUNA & GANTA SERU BGT!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:27:11.262Z"
     }
   ],
   "videos": [
@@ -571,11 +666,11 @@
     {
       "videoId": "yYRmwd7E3to",
       "title": "korean idol makeup look di muka arab - naomilane makeup",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-11-09",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2537,
-      "description": ""
+      "description": "Thank you so much guys find me on ig  @tasyafarasya\nfollow juga : @naomilane_makeup"
     },
     {
       "videoId": "TwfxOcpWJpY",
@@ -598,11 +693,11 @@
     {
       "videoId": "6F0WyQ2oytQ",
       "title": "BERHASIL GAK?! Korean Make Up look buat muka arab",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-09-21",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 703,
-      "description": ""
+      "description": "Thank you so much guys find me on ig  @tasyafarasya"
     },
     {
       "videoId": "8V1saQ7Gy5s",
@@ -670,11 +765,11 @@
     {
       "videoId": "pQp6gBw66pw",
       "title": "FACIAL WASH LOKAL 300 RIBU? - BIO BEAUTY LAB",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-07-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 470,
-      "description": ""
+      "description": "facewash bio beauty lab : https://s.shopee.co.id/6V3YRcNrj5\n\nThank you so much guys find me on ig  @tasyafarasya25"
     },
     {
       "videoId": "dboAf8Bdxzc",
@@ -706,11 +801,11 @@
     {
       "videoId": "wu2j_pcwRrk",
       "title": "BELANJA BULANAN FIRST IMPRESSION - GLAD 2 GLOW, TAVI, QL COSMETICS, EMINA, SALSA",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-06-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1382,
-      "description": ""
+      "description": "Thank you so much, guys. Find me on Instagram @tasyafarasya.\nHere's a list of the products I reviewed. If you want to buy and try them, click the link below!\nQL mascara https://s.shopee.co.id/8zkKO28n1n\n\nEmina airytint https://s.shopee.co.id/2VWqeF31oM\n\nTavi blush https://s.shopee.co.id/7UvWbSaO0c\n\nMOP setting spray https://s.shopee.co.id/4pulQPJNLN\n\nSalsa loose powder https://s.shopee.co.id/7Kc6P1MW3D\n\nMasami brush https://s.shopee.co.id/6pfpo8x11V\n\nHolika holika https://s.shopee.co.id/4VHv1tI5EH"
     },
     {
       "videoId": "z6sb-1uQdq8",
@@ -724,11 +819,11 @@
     {
       "videoId": "FKeGCKg5moc",
       "title": "Blind review parfum celebrity top indonesia dari nagita slavina, jessica mila, nicholas saputra",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-06-14",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1391,
-      "description": ""
+      "description": "Thank you so much guys find me on ig  @tasyafarasya25"
     },
     {
       "videoId": "wUYX--F3x68",
@@ -5791,6 +5886,115 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T07:27:18.835Z",
+      "trigger": "workflow_dispatch",
+      "runId": "53106760187",
+      "batchTarget": 5,
+      "status": "published",
+      "publishedCount": 5,
+      "skippedCount": 15,
+      "articles": [
+        {
+          "slug": "korean-idol-makeup-look-naomi-lane",
+          "productName": "Korean Idol Makeup Look Naomi Lane",
+          "videoId": "yYRmwd7E3to",
+          "videoDate": "2024-11-09",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "tender-touch-illuminating-finishing-powder",
+          "productName": "Tender Touch Illuminating Finishing Powder",
+          "videoId": "6F0WyQ2oytQ",
+          "videoDate": "2024-09-21",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "bio-beauty-lab-glycolic-brightening-cleanser",
+          "productName": "Bio Beauty Lab Glycolic Brightening Cleanser",
+          "videoId": "pQp6gBw66pw",
+          "videoDate": "2024-07-17",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "glad-2-glow-perfect-cover-cushion",
+          "productName": "Glad 2 Glow Perfect Cover Cushion",
+          "videoId": "wu2j_pcwRrk",
+          "videoDate": "2024-06-26",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "parfum-lokal-selebriti-indonesia",
+          "productName": "Parfum Lokal Selebriti Indonesia",
+          "videoId": "FKeGCKg5moc",
+          "videoDate": "2024-06-14",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "ECNRbB8cAzA",
+          "title": "Tasya Farasya best products 2024",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "2BpR10RqjVo",
+          "title": "Kasus skincare overclaim with Doktif - Dokter Detektif #Talksya Eps 25",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "_UIaugHwHf8",
+          "title": "ULANG TAHUN AYANG DAN ISA 💙 maryam and isa land!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "TwfxOcpWJpY",
+          "title": "HORROR BGT penulusuran di kantor aku bareng jurnal risa",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "0gNM1eZ3Qgk",
+          "title": "Kupas tuntas permasalahan kulit bareng expertnya - Tasya feat Dr. Adhi dari Bamed #Talksya Eps 24",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "8V1saQ7Gy5s",
+          "title": "Ngobrol sama penunggu rumah aku with Jurnal Risa",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "Ktv0-mM_h0M",
+          "title": "SELAMAT ULANG TAHUN BU ALA! ❤️",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "7Cc3zq1QLPw",
+          "title": "Vlog Amatir : ngetest kemampuan anak magang Fujian! + 17an bersama TFJA",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "JmERNo6B--g",
+          "title": "VLOG AMATIR - Diving, Home Shopping, Playdate With Sophia Al Jufri & Uchel!",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "xiJh93wOFbg",
+          "title": "REACTION VIDEO YOUTUBE PERTAMA AKU!! 😭",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "5 artikel diposting, 15 dilewati"
+    },
     {
       "at": "2027-01-01T07:23:32.846Z",
       "trigger": "workflow_dispatch",
