@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T07:20:00.210Z",
-  "lastResult": "published:3 (soft-matte-complete-foundation...)",
+  "lastRunAt": "2027-01-01T07:23:32.846Z",
+  "lastResult": "published:5 (dubai-foxy-eyes-makeup-look...)",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -19,7 +19,12 @@
     "gABIpw6eWik",
     "8CJNSFGjLss",
     "LEzmIYAPWu4",
-    "RMeOJdV027w"
+    "RMeOJdV027w",
+    "W30ulxx_soA",
+    "B9KQ54OQNPU",
+    "gA51KbqA-5o",
+    "1uLClmaJvS8",
+    "LxWRhAsUhMU"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -103,6 +108,78 @@
       "title": "KONSPIRASI DUNIA BEAUTY - DR INCOGNITO  #TALKSYA EPS 27",
       "reason": "non_beauty_video",
       "at": "2027-01-01T07:19:46.023Z"
+    },
+    {
+      "videoId": "R6ci1TkvTkI",
+      "title": "VLOG AMATIR - BAWA 60 ORANG MOP TEAM  KE KOREA",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:21:34.461Z"
+    },
+    {
+      "videoId": "Rur1C6NE1rk",
+      "title": "VLOG AMATIR - BAWA 20 ORANG KE BANGKOK",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:21:55.917Z"
+    },
+    {
+      "videoId": "Vs9paKbY5dU",
+      "title": "VLOG AMATIR - AKHIRNYA KETEMU HUDA BEAUTY💙💙",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:22:19.091Z"
+    },
+    {
+      "videoId": "ClRQO5PWZRk",
+      "title": "VLOG AMATIR - PERSIAPAN KETEMU HUDA BEAUTY & NGINEP VILLA HOROR DI ZURICH",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:22:19.091Z"
+    },
+    {
+      "videoId": "GQnZj1hzfwI",
+      "title": "VLOG AMATIR -  MELUNCUR KE SINGAPORE",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:22:19.091Z"
+    },
+    {
+      "videoId": "JtmTwmHDAQI",
+      "title": "VLOG AMATIR - BUKBER BERSAMA KEPALA BPOM  NAGITA SLAVINA, LUNA MAYA, FATYA BIYA DLL",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:22:19.091Z"
+    },
+    {
+      "videoId": "nKDhO7K12OI",
+      "title": "VLOG AMATIR - JALAN JALAN HARI TERAKHIR DI KOREA",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:22:47.906Z"
+    },
+    {
+      "videoId": "9HGxvDHCrdw",
+      "title": "VLOG AMATIR: KETEMU K POP IDOL KOREA",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:23:10.300Z"
+    },
+    {
+      "videoId": "t2GqXVKh9gY",
+      "title": "VLOG AMATIR  KOREA - LIAT MESIN 10 JUTA DOLLAR DI KOREA",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:23:10.300Z"
+    },
+    {
+      "videoId": "A0lUNqBUzA8",
+      "title": "VLOG AMATIR KE KOREA - PERTAMA KALI AKU NGERASAIN MINUS 10 DERAJAT",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:23:10.300Z"
+    },
+    {
+      "videoId": "TYkNqEqQHS8",
+      "title": "VLOG Amatir - Photoshoot with Isa dan Ayang bikin tarik nafass!!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:23:10.300Z"
+    },
+    {
+      "videoId": "oR-mFtBsKSE",
+      "title": "Tasyafarasya pernah ga disukain sama dosen pas kuliah - FKG TEAM #Talksya 26",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T07:23:10.300Z"
     }
   ],
   "videos": [
@@ -5714,6 +5791,115 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T07:23:32.846Z",
+      "trigger": "workflow_dispatch",
+      "runId": "53106217222",
+      "batchTarget": 5,
+      "status": "published",
+      "publishedCount": 5,
+      "skippedCount": 12,
+      "articles": [
+        {
+          "slug": "dubai-foxy-eyes-makeup-look",
+          "productName": "Dubai Foxy Eyes Makeup Look",
+          "videoId": "W30ulxx_soA",
+          "videoDate": "2026-01-01",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "nongchat-foundation",
+          "productName": "Nongchat Foundation",
+          "videoId": "B9KQ54OQNPU",
+          "videoDate": "2026-01-01",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "my-perfect-nude-lipstick",
+          "productName": "My Perfect Nude Lipstick",
+          "videoId": "gA51KbqA-5o",
+          "videoDate": "2026-01-01",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "powerstay-matte-cushion",
+          "productName": "Powerstay Matte Cushion",
+          "videoId": "1uLClmaJvS8",
+          "videoDate": "2026-01-01",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "hanfu-chinese-makeup-look",
+          "productName": "Hanfu Chinese Makeup Look",
+          "videoId": "LxWRhAsUhMU",
+          "videoDate": "2026-01-01",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "R6ci1TkvTkI",
+          "title": "VLOG AMATIR - BAWA 60 ORANG MOP TEAM  KE KOREA",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "Rur1C6NE1rk",
+          "title": "VLOG AMATIR - BAWA 20 ORANG KE BANGKOK",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "Vs9paKbY5dU",
+          "title": "VLOG AMATIR - AKHIRNYA KETEMU HUDA BEAUTY💙💙",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "ClRQO5PWZRk",
+          "title": "VLOG AMATIR - PERSIAPAN KETEMU HUDA BEAUTY & NGINEP VILLA HOROR DI ZURICH",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "GQnZj1hzfwI",
+          "title": "VLOG AMATIR -  MELUNCUR KE SINGAPORE",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "JtmTwmHDAQI",
+          "title": "VLOG AMATIR - BUKBER BERSAMA KEPALA BPOM  NAGITA SLAVINA, LUNA MAYA, FATYA BIYA DLL",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "nKDhO7K12OI",
+          "title": "VLOG AMATIR - JALAN JALAN HARI TERAKHIR DI KOREA",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "9HGxvDHCrdw",
+          "title": "VLOG AMATIR: KETEMU K POP IDOL KOREA",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "t2GqXVKh9gY",
+          "title": "VLOG AMATIR  KOREA - LIAT MESIN 10 JUTA DOLLAR DI KOREA",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "A0lUNqBUzA8",
+          "title": "VLOG AMATIR KE KOREA - PERTAMA KALI AKU NGERASAIN MINUS 10 DERAJAT",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "5 artikel diposting, 12 dilewati"
+    },
     {
       "at": "2027-01-01T07:20:00.210Z",
       "trigger": "workflow_dispatch",

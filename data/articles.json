@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T07:20:02.858Z",
+  "lastSyncedAt": "2027-01-01T07:23:35.945Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 14,
+  "totalArticles": 19,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -259,6 +259,240 @@
         "MUA": "Vinki Hanafi (@VinkiHanafi)",
         "Kategori": "Makeup & MUA",
         "Sumber": "YouTube @tasyafarasya25"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "dubai-foxy-eyes-makeup-look",
+      "title": "Review Foxy Eyes Dubai Glam Ala Imel Vilentcia",
+      "productName": "Dubai Foxy Eyes Makeup Look",
+      "brand": "Imel Vilentcia x Tasya Farasya",
+      "category": "makeup",
+      "priceIdr": 1500000,
+      "priceLabel": "~Rp 1,5 jt",
+      "score": 9.1,
+      "verdictBadge": "Must Try Look",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=W30ulxx_soA",
+      "youtubeTitle": "Efflortless glam ala Dubai with Imel Vilentcia! Pernah belajar make up sama MUAnya Huda Beauty!",
+      "image": "dubai-foxy-eyes-makeup-look.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Dubai Foxy Eyes Makeup Look",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DDubai%2520Foxy%2520Eyes%2520Makeup%2520Look&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_dubaifoxyeye",
+      "subId": "webapp_tasyafarasya_makeup_dubaifoxyeye",
+      "tldr": "Gaya makeup foxy eyes ala Dubai berbalut teknik tan skin dan complexion flawless yang tahan lama, ideal untuk acara spesial.",
+      "highlights": [
+        "Menggunakan teknik foxy eyes khas MUA Timur Tengah dengan gradasi presisi.",
+        "Pemilihan warna foundation ten skin yang memberikan ilusi kulit eksotis ala Dubai.",
+        "Pengaplikasian complexion menggabungkan produk Huda Beauty dan brand lokal.",
+        "Penggunaan bulu mata khusus bernuansa natural di bagian tengah hingga belakang.",
+        "Sentuhan highlighter dan contour tajam untuk efek visual seperti filter wajah."
+      ],
+      "pros": [
+        "Hasil akhir makeup sangat tegas, elegan, dan memberikan dimensi wajah yang kuat.",
+        "Teknik skin prep dan layering bedak membuat makeup lebih awet tanpa mudah longsor.",
+        "Cocok untuk pemilik undertone hangat atau yang menyukai tampilan kulit glowing kecoklatan."
+      ],
+      "cons": [
+        "Membutuhkan waktu pengerjaan yang relatif lama dan ketelitian tinggi.",
+        "Pilihan warna foundation dan bronzer yang sangat gelap mungkin kurang masuk untuk kulit terlalu terang."
+      ],
+      "buyIf": "Kamu menyukai tampilan makeup bold ala Timur Tengah, foxy eyes tajam, dan kulit eksotis glowing.",
+      "skipIf": "Kamu lebih menyukai riasan natural minimalis ala Korea atau tidak terbiasa menggunakan produk complexion berwarna gelap.",
+      "specs": {
+        "Theme": "Dubai Foxy Eyes",
+        "Technique": "Middle Eastern Glam",
+        "Key Products": "Huda Beauty, Laura Mercier, Charlotte Tilbury"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "nongchat-foundation",
+      "title": "Review Chinese Bridal Makeup Tren Terbaru",
+      "productName": "Nongchat Foundation",
+      "brand": "Nongchat",
+      "category": "makeup",
+      "priceIdr": 350000,
+      "priceLabel": "~Rp 350 rb",
+      "score": 8.8,
+      "verdictBadge": "Sangat Memuaskan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B9KQ54OQNPU",
+      "youtubeTitle": "RAHASIA MUA HITS  CHINESE BRIDAL MAKE UP DI MUKA ARAB",
+      "image": "nongchat-foundation.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Nongchat Foundation",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DNongchat%2520Foundation&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_nongchatfoun",
+      "subId": "webapp_tasyafarasya_makeup_nongchatfoun",
+      "tldr": "Foundation Nongchat memberikan hasil riasan pengantin ala Chinese wedding yang halus dan menempel sempurna, cocok untuk tampilan makeup profesional.",
+      "highlights": [
+        "Teknik Chizu-Saiki method untuk menurunkan temperatur kulit agar makeup lebih tahan lama.",
+        "Penggunaan primer ungu untuk meratakan warna kulit dan menyamarkan kusam.",
+        "Teknik contour dan highlight presisi untuk menciptakan dimensi wajah yang lebih tegas.",
+        "Penggunaan bulu mata klaster dan teknik pemasangan dari bawah untuk efek mata lebih besar.",
+        "Penerapan teknik ombre lips dan highlight tengah wajah untuk ilusi wajah lebih proporsional."
+      ],
+      "pros": [
+        "Formula foundation yang nyaman dan mudah dibaurkan pada berbagai jenis kulit.",
+        "Memberikan hasil akhir riasan yang segar, tahan lama, dan tidak mudah bergeser.",
+        "Sangat cocok dipadukan dengan teknik tata rias pengantin Asia modern."
+      ],
+      "cons": [
+        "Membutuhkan ketelitian dan waktu lebih dalam pengaplikasiannya.",
+        "Beberapa produk pelengkap yang digunakan cukup sulit ditemukan di pasaran lokal."
+      ],
+      "buyIf": "Anda seorang MUA atau peminat makeup yang ingin mempelajari teknik riasan pengantin ala Tiongkok modern yang presisi.",
+      "skipIf": "Anda mencari produk alas bedak instan yang praktis dan cepat diaplikasikan tanpa banyak lapisan produk.",
+      "specs": {
+        "Finish": "Flawless & Smooth",
+        "Coverage": "Medium to Full",
+        "Skin Type": "Semua Jenis Kulit",
+        "Origin": "Thailand"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "my-perfect-nude-lipstick",
+      "title": "Review Makeup Miss Universe oleh Ari Khayz: Tampil Flawless",
+      "productName": "My Perfect Nude Lipstick",
+      "brand": "Mother of Pearl",
+      "category": "makeup",
+      "priceIdr": 139000,
+      "priceLabel": "~Rp 139 rb",
+      "score": 9.1,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gA51KbqA-5o",
+      "youtubeTitle": "Di dandanin jadi miss universe sama ka arie khayz - rahasia makeup mua hitz",
+      "image": "my-perfect-nude-lipstick.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: My Perfect Nude Lipstick",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMy%2520Perfect%2520Nude%2520Lipstick&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_myperfectnud",
+      "subId": "webapp_tasyafarasya_makeup_myperfectnud",
+      "tldr": "Makeup ala Miss Universe dalam 45 menit dengan teknik less is more dari MUA hits Kak Ari Khayz yang praktis dan tahan lama.",
+      "highlights": [
+        "Teknik makeup kilat ala backstage Miss Universe selesai dalam waktu 45 menit.",
+        "Penggunaan produk dengan konsep less is more agar kulit tetap bernapas.",
+        "Kombinasi layering primer untuk hasil glowing dan tahan keringat.",
+        "Pengaplikasian warna blush dan contour khusus untuk pencahayaan panggung.",
+        "Pemilihan produk lokal berkualitas tinggi yang dipadukan secara profesional."
+      ],
+      "pros": [
+        "Hasil akhir tahan lama dan tidak mudah oxidize.",
+        "Teknik pengaplikasian efisien dan cepat tanpa produk berlebih.",
+        "Memberikan dimensi wajah yang tegas namun tetap natural."
+      ],
+      "cons": [
+        "Membutuhkan ketepatan dan jam terbang tinggi dalam teknik blending.",
+        "Beberapa produk stage mungkin terlalu tebal untuk pemakaian harian kasual."
+      ],
+      "buyIf": "Anda ingin mencoba teknik makeup panggung ala ajang kecantikan internasional yang tahan lama namun tetap ringan.",
+      "skipIf": "Anda menyukai gaya makeup super tebal dengan baking tradisional dan penggunaan produk yang sangat berat.",
+      "specs": {
+        "Brand": "Mother of Pearl dan Berbagai Merek Profesional",
+        "Kategori": "Makeup Panggung & Harian",
+        "Durasi Aplikasi": "Sekitar 45 Menit",
+        "Keunggulan": "Long Lasting dan Flawless"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "powerstay-matte-cushion",
+      "title": "Review Make Over Powerstay Matte Cushion di Makeup MUA Hits",
+      "productName": "Powerstay Matte Cushion",
+      "brand": "Make Over",
+      "category": "makeup",
+      "priceIdr": 220000,
+      "priceLabel": "~Rp 220 rb",
+      "score": 9.1,
+      "verdictBadge": "MUA Approved",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1uLClmaJvS8",
+      "youtubeTitle": "RAHASIA MAKE UP MUA HITS! makeup kamera wartawan approved with dany barca",
+      "image": "powerstay-matte-cushion.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Powerstay Matte Cushion",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPowerstay%2520Matte%2520Cushion&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_powerstaymat",
+      "subId": "webapp_tasyafarasya_makeup_powerstaymat",
+      "tldr": "Make Over Powerstay Matte Cushion memberikan hasil akhir satin yang tahan lama, high coverage, dan lolos uji kamera wartawan tanpa flashback.",
+      "highlights": [
+        "Digunakan oleh MUA profesional Dany Barca dalam sesi makeup khusus.",
+        "Memiliki coverage tinggi dengan hasil akhir matte yang menyatu seperti kulit.",
+        "Dipadukan dengan teknik khusus untuk tampilan ala selebriti Hollywood.",
+        "Tersedia dalam berbagai pilihan shade yang cocok untuk kulit lokal.",
+        "Sangat ramah kamera dan tidak mudah luntur meskipun terkena keringat."
+      ],
+      "pros": [
+        "Daya tutup tinggi menutupi noda jerawat dan kemerahan dengan sempurna.",
+        "Hasil akhir tidak membuat wajah terlihat terlalu datar atau 'dead matte'.",
+        "Formula tahan lama dan tidak mudah longsor di bawah sorotan lampu."
+      ],
+      "cons": [
+        "Butuh teknik pengaplikasian yang tepat agar tidak terlihat terlalu tebal.",
+        "Ketersediaan shade populer terkadang cepat habis di pasaran."
+      ],
+      "buyIf": "Anda mencari cushion lokal ber-coverage tinggi yang tahan lama dan terlihat mulus di depan kamera.",
+      "skipIf": "Anda lebih menyukai hasil akhir yang sangat dewy, basah, atau mengkilap.",
+      "specs": {
+        "Finish": "Satin Matte",
+        "Coverage": "High Coverage",
+        "Skin Type": "Semua Jenis Kulit",
+        "Origin": "Lokal Indonesia"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "hanfu-chinese-makeup-look",
+      "title": "Review Hanfu Makeup Ala MUA Hits Bersama Kak Fauzia Hanum",
+      "productName": "Hanfu Chinese Makeup Look",
+      "brand": "Fauzia Hanum x MOP",
+      "category": "makeup",
+      "priceIdr": 750000,
+      "priceLabel": "~Rp 750 rb",
+      "score": 9.1,
+      "verdictBadge": "Sangat Memukau",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LxWRhAsUhMU",
+      "youtubeTitle": "RAHASIA MAKE UP MUA HITS!   Douyin makeup turorial bersama ka fauziah hanum",
+      "image": "hanfu-chinese-makeup-look.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Hanfu Chinese Makeup Look",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHanfu%2520Chinese%2520Makeup%2520Look&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_hanfuchinese",
+      "subId": "webapp_tasyafarasya_makeup_hanfuchinese",
+      "tldr": "Tutorial Hanfu makeup gaya Tiongkok yang ekstra dan presisi tinggi, cocok untuk pecinta transformasi penampilan drastis dan pangling total.",
+      "highlights": [
+        "Teknik skin prep unik menggunakan balm dan matte setting spray untuk ketahanan maksimal.",
+        "Penggunaan foundation dengan teknik pijat ringan ala MUA profesional di Tiongkok.",
+        "Pembuatan agyosal mendalam dengan trik warna kontras untuk mata lebih besar.",
+        "Penerapan kontur hidung bersudut tegas khas riasan tradisional modern.",
+        "Penambahan bulu mata bawah bertingkat untuk hasil boneka yang maksimal."
+      ],
+      "pros": [
+        "Hasil akhir sangat pangling dan transformatif.",
+        "Teknik complexion tahan lama di iklim tropis.",
+        "Cocok untuk tema fotografi atau kostum khusus."
+      ],
+      "cons": [
+        "Proses aplikasi sangat rumit dan memakan waktu.",
+        "Kurang cocok untuk riasan harian yang natural."
+      ],
+      "buyIf": "Kamu ingin mencoba gaya riasan Tiongkok yang ekstra dramatis untuk acara khusus.",
+      "skipIf": "Kamu lebih menyukai gaya makeup natural sehari-hari yang cepat dan praktis.",
+      "specs": {
+        "gaya_makeup": "Hanfu / Douyin Chinese Makeup",
+        "tingkat_kesulitan": "Tinggi",
+        "ketahanan": "Tahan Lama",
+        "fokus_utama": "Mata dan Kontur Hidung"
       },
       "featured": false,
       "status": "publish"
