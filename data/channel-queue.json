@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T16:36:03.249Z",
-  "lastResult": "published:mother-of-pearl-day-to-day-series",
+  "lastRunAt": "2027-01-01T17:36:01.051Z",
+  "lastResult": "published:scarlett-body-care-and-c-power-face-mist-series",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -45,7 +45,8 @@
     "YXdcdPgMRQ8",
     "1vUg6YQsCCo",
     "fxxXPSD2PJM",
-    "iaDOPMSa6IQ"
+    "iaDOPMSa6IQ",
+    "TfMUeEOxa2M"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -489,6 +490,66 @@
       "title": "KEANU UDAH MENTOK PANSOS KE NAGITA #talksya Eps 21",
       "reason": "non_beauty_video",
       "at": "2027-01-01T16:35:57.060Z"
+    },
+    {
+      "videoId": "JD9oyST29o8",
+      "title": "HABIB HUSEIN JA’FAR MAU POLIGAMI GAK? #talksya Eps 20",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.138Z"
+    },
+    {
+      "videoId": "JfAb03I2yuo",
+      "title": "HABIB HUSEIN JAFAR BAHAS MENTAL HEALTH APAKAH KURANG IMAN?  Part 1 #talksya Eps 20",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.139Z"
+    },
+    {
+      "videoId": "NZf06Lu8VWk",
+      "title": "CLAIMNYA SIH BISA KERINGIN RAMBUT DALAM 4 MENIT AFFA IYAAA?",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T17:35:54.140Z"
+    },
+    {
+      "videoId": "dNOlg7ZGYXA",
+      "title": "VLOG AMATIR SPESIAL UNTUK SAUDARA KITA DI PALESTINA💙",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.140Z"
+    },
+    {
+      "videoId": "-Gla98yA-Ok",
+      "title": "TOUR KANTOR CINTA LAURA GEDE BGTT",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.140Z"
+    },
+    {
+      "videoId": "l8nYCCctwB8",
+      "title": "BELIIN BABA MOBILLL + NGINEP DI PRESIDENTIAL SUITE PULLMAN BUAT FASHION SHOW BARENG KA LUCKY HALIM",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.140Z"
+    },
+    {
+      "videoId": "AcOwNlE08d8",
+      "title": "YANG PUNYA PERMASALAHAN BIBIR KERING DAN PECAH2 KUMPUL",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T17:35:54.141Z"
+    },
+    {
+      "videoId": "NKd3PyzQoM8",
+      "title": "PERTAMA KALI NYOBAIN PARAGLAIDING TERUS AKU BELI MOBIL BARUU",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T17:35:54.141Z"
+    },
+    {
+      "videoId": "QAVO4ydM_1A",
+      "title": "AKU DIUNDANG KA NAJWA SHIHAB DEGDEGAAAN AAA",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T17:35:54.141Z"
+    },
+    {
+      "videoId": "RcmXlTSGfmM",
+      "title": "KEREN BGT ACTING MAUDYY!! GAMES TALKSYA EPS 19 #talksya Eps 19",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T17:35:54.141Z"
     }
   ],
   "videos": [
@@ -1591,11 +1652,11 @@
     {
       "videoId": "TfMUeEOxa2M",
       "title": "3 Product Scarlett Best of the Best 2023",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-11-05",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 356,
-      "description": ""
+      "description": "Thank you so much, guys. Find me on Instagram @tasyafarasya.\n\nYou can buy the product at:"
     },
     {
       "videoId": "oB3SfBdI6ao",
@@ -6172,6 +6233,79 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T17:36:01.051Z",
+      "trigger": "cron",
+      "runId": "53174216894",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 10,
+      "articles": [
+        {
+          "slug": "scarlett-body-care-and-c-power-face-mist-series",
+          "productName": "Scarlett Body Care and C Power Face Mist Series",
+          "videoId": "TfMUeEOxa2M",
+          "videoDate": "2023-11-05",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "JD9oyST29o8",
+          "title": "HABIB HUSEIN JA’FAR MAU POLIGAMI GAK? #talksya Eps 20",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "JfAb03I2yuo",
+          "title": "HABIB HUSEIN JAFAR BAHAS MENTAL HEALTH APAKAH KURANG IMAN?  Part 1 #talksya Eps 20",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "NZf06Lu8VWk",
+          "title": "CLAIMNYA SIH BISA KERINGIN RAMBUT DALAM 4 MENIT AFFA IYAAA?",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "dNOlg7ZGYXA",
+          "title": "VLOG AMATIR SPESIAL UNTUK SAUDARA KITA DI PALESTINA💙",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "-Gla98yA-Ok",
+          "title": "TOUR KANTOR CINTA LAURA GEDE BGTT",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "l8nYCCctwB8",
+          "title": "BELIIN BABA MOBILLL + NGINEP DI PRESIDENTIAL SUITE PULLMAN BUAT FASHION SHOW BARENG KA LUCKY HALIM",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "AcOwNlE08d8",
+          "title": "YANG PUNYA PERMASALAHAN BIBIR KERING DAN PECAH2 KUMPUL",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "NKd3PyzQoM8",
+          "title": "PERTAMA KALI NYOBAIN PARAGLAIDING TERUS AKU BELI MOBIL BARUU",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "QAVO4ydM_1A",
+          "title": "AKU DIUNDANG KA NAJWA SHIHAB DEGDEGAAAN AAA",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "RcmXlTSGfmM",
+          "title": "KEREN BGT ACTING MAUDYY!! GAMES TALKSYA EPS 19 #talksya Eps 19",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 10 dilewati"
+    },
     {
       "at": "2027-01-01T16:36:03.249Z",
       "trigger": "cron",
