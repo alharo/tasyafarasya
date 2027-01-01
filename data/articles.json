@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T12:37:01.015Z",
+  "lastSyncedAt": "2027-01-01T13:36:07.779Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 36,
+  "totalArticles": 37,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1708,6 +1708,53 @@
         "Powder": "Raine Beauty The Daily Radiant Matte Setting Powder",
         "Lips": "Sea Makeup Lacquer Shake Lip Ink",
         "Brows": "Pinkflash Setting Brow Wax"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "mother-of-pearl-bloom-maximum-intensity-pigment-blusher-tender",
+      "title": "Review Mother of Pearl Bloom & Tender Touch Blush MOP",
+      "productName": "Mother of Pearl Bloom Maximum Intensity Pigment Blusher & Tender",
+      "brand": "Mother of Pearl",
+      "category": "makeup",
+      "priceIdr": 139000,
+      "priceLabel": "~Rp 139 rb",
+      "score": 9.2,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2024-01-10",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YXdcdPgMRQ8",
+      "youtubeTitle": "KENAPA SIH BLUSH ON MOP KAYAK GITU?!?!",
+      "image": "mother-of-pearl-bloom-maximum-intensity-pigment-blusher-tender.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Mother of Pearl Bloom Maximum Intensity Pigment Blusher & Tender",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520Bloom%2520Maximum%2520Intensity%2520Pigment%2520Blusher%2520%2526%2520Tender&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear",
+      "subId": "webapp_tasyafarasya_makeup_motherofpear",
+      "tldr": "Koleksi blush on dari Mother of Pearl ini menawarkan pigmentasi tinggi dengan pilihan formula krim dan powder yang mudah diblend untuk hasil natural hingga bold.",
+      "highlights": [
+        "Memiliki dua jenis formula yaitu Bloom Maximum Intensity Pigment Blusher dan Tender Touch Soft Ombre Powder Blush.",
+        "Bloom Blusher menggunakan formulasi foundation yang memberikan pigmen warna blush sangat intens namun mudah diblend.",
+        "Tender Touch Powder Blush menghadirkan desain ombre dengan dua gradasi warna untuk hasil akhir yang mulus.",
+        "Produk sangat multifungsi dan dapat digunakan sebagai blush on, lipstik, hingga eyeshadow base.",
+        "Tidak merusak riasan di bawahnya meskipun diaplikasikan di atas bedak tabur."
+      ],
+      "pros": [
+        "Pigmentasi sangat tinggi dan tahan lama sepanjang hari.",
+        "Tekstur sangat lembut, mudah diblend menggunakan brush, sponge, maupun jari.",
+        "Packaging compact dan praktis untuk dibawa bepergian."
+      ],
+      "cons": [
+        "Intensitas warna yang terlalu tinggi dapat mengejutkan bagi pemula jika tidak diaplikasikan secara perlahan.",
+        "Ketersediaan stok sering cepat habis karena tingginya peminat."
+      ],
+      "buyIf": "Kamu mencari produk blush on multifungsi dengan pigmentasi tinggi, tahan lama, dan memiliki formula yang sangat mudah diblend di atas makeup apapun.",
+      "skipIf": "Kamu lebih menyukai blush on dengan intensitas warna yang sangat tipis dan natural tanpa perlu teknik blending.",
+      "specs": {
+        "Tipe Produk": "Cream Blush dan Powder Blush",
+        "Jumlah Shade": "Total 12 shade pilihan",
+        "Finish": "Velvet Matte dan Soft Ombre",
+        "Kelebihan": "Multifungsi, tahan lama, tidak patchy"
       },
       "featured": false,
       "status": "publish"
