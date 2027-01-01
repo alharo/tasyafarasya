@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T09:36:20.943Z",
-  "lastResult": "published:ms-glow-encapsulated-retinol-elixir",
+  "lastRunAt": "2027-01-01T10:36:02.630Z",
+  "lastResult": "published:mother-of-pearl-my-perfect-nude-lip-cream",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -38,7 +38,8 @@
     "emLw6RPLMVc",
     "xtHaiPHfvjM",
     "ue3iFVkcMWA",
-    "r2HazQ0_cjU"
+    "r2HazQ0_cjU",
+    "DQvpGv_MI4k"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -446,6 +447,12 @@
       "title": "Pernah sampe di telfon haters karena konten! - Talksya Eps #22 RayeAndrePila",
       "reason": "non_beauty_video",
       "at": "2027-01-01T09:35:55.355Z"
+    },
+    {
+      "videoId": "Hta1M2WGLM4",
+      "title": "BTS PHOTOSHOOT BARENG NAGITA RACHEL VENNYA DKK  & AKU DIPACKING-IN BAJU BUAT KE DUBAI!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T10:35:58.033Z"
     }
   ],
   "videos": [
@@ -1350,11 +1357,11 @@
     {
       "videoId": "DQvpGv_MI4k",
       "title": "MOP launching lip product lagi !!! Please welcome, My Perfect Nude Lip Cream 🦋",
-      "publishedAt": "2025-01-01",
-      "publishedText": "2 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2024-02-24",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 984,
-      "description": ""
+      "description": "Thank you so much, guys! Find me on Instagram @tasyafarasya\n\nMY MOST AWAITED MOP PRODUCT IS FINALLY LAUNCHING!\nPLEASE WELCOME TO MY PERFECT NUDE LIP CREAM🦋\n\nYou can buy MY PERFECT NUDE on February 25, 2024, and stay tuned to @mop.beauty for more updates!"
     },
     {
       "videoId": "KEXPB4JOLHA",
@@ -6129,6 +6136,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T10:36:02.630Z",
+      "trigger": "cron",
+      "runId": "53126461322",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "mother-of-pearl-my-perfect-nude-lip-cream",
+          "productName": "Mother of Pearl My Perfect Nude Lip Cream",
+          "videoId": "DQvpGv_MI4k",
+          "videoDate": "2024-02-24",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Hta1M2WGLM4",
+          "title": "BTS PHOTOSHOOT BARENG NAGITA RACHEL VENNYA DKK  & AKU DIPACKING-IN BAJU BUAT KE DUBAI!",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T09:36:20.943Z",
       "trigger": "cron",
