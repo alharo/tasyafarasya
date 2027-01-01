@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-01T18:36:00.723Z",
-  "lastResult": "published:mother-of-pearl-perfumery-10-varian",
+  "lastRunAt": "2027-01-01T19:36:04.719Z",
+  "lastResult": "published:wown-satin-glow-primer",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -47,7 +47,8 @@
     "fxxXPSD2PJM",
     "iaDOPMSa6IQ",
     "TfMUeEOxa2M",
-    "C8I5qfn5IzE"
+    "C8I5qfn5IzE",
+    "RJjEUNZ-By0"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -581,6 +582,78 @@
       "title": "SUKA DUKA MENJADI JANDA Nathania Angeline & Vicky Alaydrus #Talksya Eps 18",
       "reason": "non_beauty_video",
       "at": "2027-01-01T18:35:56.841Z"
+    },
+    {
+      "videoId": "ZSPyWhb_6kA",
+      "title": "DAY 5 PARIS - HAMPIR BELI BAJU 1.5M!!!! 🥲",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.402Z"
+    },
+    {
+      "videoId": "Ltj9KRl40Ig",
+      "title": "DAY 4 PARIS PINDAH KE HOTEL DI TENGAH OPERA",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.403Z"
+    },
+    {
+      "videoId": "FSyYVN1zKoU",
+      "title": "DAY 3 PARIS TASYA BANTING BANTINGAN SAMA ENZY DI LAB",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.403Z"
+    },
+    {
+      "videoId": "DZ2u9quJK2A",
+      "title": "Day 2 Paris   EXCLUSIVE INTERVIEW KENDALL JENNER NYARANIN DIA PAKE DASTER!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "8ilyZBVt_lw",
+      "title": "Day 1 Paris langsung Interview exclusive sama Aiswarya Rai The most Beautiful Lady in the world!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "ZTtFgqRSNrQ",
+      "title": "PERTAMA KALI JADI MODEL RUNWAY!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "OTdNuxClUQ8",
+      "title": "LATIHAN MERMAID PERTAMA KALI WITH COACH LANJUT KE KAMPUS AKU FKG TRISAKTI!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "d-ynY2nVKKw",
+      "title": "TES PENGETAHUAN FELICYA!!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "bQQxolOXxAk",
+      "title": "ALASAN SCARLETT PAKAI K-POP IDOL SEBAGAI BRAND AMBASSADOR - Felicya Angelista #Talksya Eps 17",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "Dr_FBoWgdAk",
+      "title": "BU ALA BIKIN PESTA ULANG TAHUN DI RUMAH HIJAUU SUPER RAMEEE!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "srV563GaT7Q",
+      "title": "FADIL JAIDI AUL TUTORIAL HIDUP GAMESNYA GARING TAPI BISA BIKIN NGAKAK 1 BULAN",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-01T19:35:56.404Z"
+    },
+    {
+      "videoId": "ntzLUl1VYr4",
+      "title": "TERTEKAN UNTUK JADI LUCU !  FADIL JAIDI & AUL TUTORAL HIDUB  #Talksya Eps 16",
+      "reason": "non_beauty_video",
+      "at": "2027-01-01T19:35:56.404Z"
     }
   ],
   "videos": [
@@ -1854,11 +1927,11 @@
     {
       "videoId": "RJjEUNZ-By0",
       "title": "Douyin Makeup sambil ngecek nama aku di google",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-09-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1080,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya"
     },
     {
       "videoId": "7mcGkZ_tASA",
@@ -6264,6 +6337,79 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T19:36:04.719Z",
+      "trigger": "cron",
+      "runId": "53188817561",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 12,
+      "articles": [
+        {
+          "slug": "wown-satin-glow-primer",
+          "productName": "Wown Satin Glow Primer",
+          "videoId": "RJjEUNZ-By0",
+          "videoDate": "2023-09-13",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "ZSPyWhb_6kA",
+          "title": "DAY 5 PARIS - HAMPIR BELI BAJU 1.5M!!!! 🥲",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "Ltj9KRl40Ig",
+          "title": "DAY 4 PARIS PINDAH KE HOTEL DI TENGAH OPERA",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "FSyYVN1zKoU",
+          "title": "DAY 3 PARIS TASYA BANTING BANTINGAN SAMA ENZY DI LAB",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "DZ2u9quJK2A",
+          "title": "Day 2 Paris   EXCLUSIVE INTERVIEW KENDALL JENNER NYARANIN DIA PAKE DASTER!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "8ilyZBVt_lw",
+          "title": "Day 1 Paris langsung Interview exclusive sama Aiswarya Rai The most Beautiful Lady in the world!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "ZTtFgqRSNrQ",
+          "title": "PERTAMA KALI JADI MODEL RUNWAY!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "OTdNuxClUQ8",
+          "title": "LATIHAN MERMAID PERTAMA KALI WITH COACH LANJUT KE KAMPUS AKU FKG TRISAKTI!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "d-ynY2nVKKw",
+          "title": "TES PENGETAHUAN FELICYA!!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "bQQxolOXxAk",
+          "title": "ALASAN SCARLETT PAKAI K-POP IDOL SEBAGAI BRAND AMBASSADOR - Felicya Angelista #Talksya Eps 17",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "Dr_FBoWgdAk",
+          "title": "BU ALA BIKIN PESTA ULANG TAHUN DI RUMAH HIJAUU SUPER RAMEEE!",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 12 dilewati"
+    },
     {
       "at": "2027-01-01T18:36:00.723Z",
       "trigger": "cron",

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T18:36:04.050Z",
+  "lastSyncedAt": "2027-01-01T19:36:06.532Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 42,
+  "totalArticles": 43,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1990,6 +1990,52 @@
         "Ketahanan": "6 hingga 8 jam",
         "Kategori Aroma": "Floral, Gourmand, Spice",
         "Harga": "Rp420.000"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "wown-satin-glow-primer",
+      "title": "Review Wown Satin Glow Primer: Dupe Mewah Harga Lokal",
+      "productName": "Wown Satin Glow Primer",
+      "brand": "Wown",
+      "category": "makeup",
+      "priceIdr": 150000,
+      "priceLabel": "~Rp 150 rb",
+      "score": 8.5,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-09-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RJjEUNZ-By0",
+      "youtubeTitle": "Douyin Makeup sambil ngecek nama aku di google",
+      "image": "wown-satin-glow-primer.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Wown Satin Glow Primer",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DWown%2520Satin%2520Glow%2520Primer&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_wownsatinglo",
+      "subId": "webapp_tasyafarasya_makeup_wownsatinglo",
+      "tldr": "Wown Satin Glow Primer memberikan kilau satin yang mirip produk high-end dengan harga terjangkau, cocok untuk kulit kusam.",
+      "highlights": [
+        "Memiliki tekstur satin glow yang menyerupai primer mewah",
+        "Memberikan efek kilau alami pada wajah sejak aplikasi pertama",
+        "Formula ringan yang nyaman digunakan sebagai dasar makeup",
+        "Membantu menciptakan tampilan kulit wajah yang lebih bersinar",
+        "Praktis dan mudah dibaurkan ke seluruh permukaan kulit"
+      ],
+      "pros": [
+        "Memberikan efek glowing instan tanpa terlihat berminyak",
+        "Tekstur sangat mirip dengan produk high-end ternama",
+        "Harga jauh lebih terjangkau dibanding duitenya"
+      ],
+      "cons": [
+        "Mengandung partikel shimmer yang mungkin terlalu glowing untuk kulit berminyak",
+        "Ketersediaan terbatas di beberapa platform"
+      ],
+      "buyIf": "Kamu mencari primer wajah dengan hasil akhir glowing natural ala produk high-end tanpa menguras dompet.",
+      "skipIf": "Kamu memiliki tipe kulit yang sangat berminyak dan lebih menyukai primer berjenis mattifying.",
+      "specs": {
+        "Finish": "Satin Glow",
+        "Type": "Face Primer",
+        "Size": "Standard"
       },
       "featured": false,
       "status": "publish"
