@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": false,
   "lastCatalogSyncAt": "2027-01-01T06:30:00.000Z",
-  "lastRunAt": "2027-01-01T06:30:00.000Z",
-  "lastResult": "seeded:10-latest-videos",
+  "lastRunAt": "2027-01-01T06:48:02.256Z",
+  "lastResult": "idle: menunggu video baru",
   "processedIds": [
     "vyrd_dD14Pk",
     "hmQQhTkJB9g",
@@ -73,6 +73,18 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T06:48:02.256Z",
+      "trigger": "workflow_dispatch",
+      "runId": "53102720190",
+      "batchTarget": 1,
+      "status": "idle",
+      "publishedCount": 0,
+      "skippedCount": 0,
+      "articles": [],
+      "skipped": [],
+      "message": "Tidak ada video baru yang memenuhi syarat"
+    },
     {
       "at": "2027-01-01T06:30:00.000Z",
       "trigger": "local",
