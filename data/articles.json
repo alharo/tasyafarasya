@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T09:36:03.174Z",
+  "lastSyncedAt": "2027-01-02T10:36:01.454Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 57,
+  "totalArticles": 58,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -3016,6 +3016,75 @@
         "Tipe Produk": "Parfum Wanita",
         "Aroma Utama": "Kopi dan Vanila",
         "Indikator Palsu": "Tercium Bau Plastik"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "mother-of-pearl-x-tex-saverio-eyeshadow-palette",
+      "title": "Review MOP x Tex Saverio Eyeshadow & Eye Series",
+      "productName": "Mother of Pearl x Tex Saverio Eyeshadow Palette",
+      "brand": "Mother of Pearl",
+      "category": "makeup",
+      "priceIdr": 369000,
+      "priceLabel": "~Rp 369 rb",
+      "score": 9.2,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-03-24",
+      "youtubeUrl": "https://www.youtube.com/watch?v=frKHhZch1ec",
+      "youtubeTitle": "Mother of Pearl x Tex Saverio full info product",
+      "image": "mother-of-pearl-x-tex-saverio-eyeshadow-palette.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Mother of Pearl x Tex Saverio Eyeshadow Palette",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520x%2520Tex%2520Saverio%2520Eyeshadow%2520Palette&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear",
+      "affiliateLinks": [
+        {
+          "label": "Mother of Pearl x Tex Saverio Eyeshadow Palette",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520x%2520Tex%2520Saverio%2520Eyeshadow%2520Palette&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear_p1",
+          "subId": "webapp_tasyafarasya_makeup_motherofpear_p1"
+        },
+        {
+          "label": "Mother of Pearl Abracadabrow",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520Abracadabrow&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear_p2",
+          "subId": "webapp_tasyafarasya_makeup_motherofpear_p2"
+        },
+        {
+          "label": "Mother of Pearl Browgraphy",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520Browgraphy&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear_p3",
+          "subId": "webapp_tasyafarasya_makeup_motherofpear_p3"
+        },
+        {
+          "label": "Mother of Pearl Fanta Black Eyeliner",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMother%2520of%2520Pearl%2520Fanta%2520Black%2520Eyeliner&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_motherofpear_p4",
+          "subId": "webapp_tasyafarasya_makeup_motherofpear_p4"
+        }
+      ],
+      "subId": "webapp_tasyafarasya_makeup_motherofpear",
+      "tldr": "Palet eyeshadow kolaborasi mewah dari MOP x Tex Saverio dengan harga Rp369.000, sangat cocok untuk kolektor makeup dan MUA profesional.",
+      "highlights": [
+        "Kolaborasi eksklusif perdana bersama desainer Tex Saverio dengan desain kupu-kupu yang unik.",
+        "Palet eyeshadow memiliki magnet yang dapat digabungkan antar varian.",
+        "Terdiri dari 15 warna dengan berbagai finish seperti matte, chrome, dan glitter.",
+        "Formula mudah dibaurkan dan sangat pigmented tanpa fallout berlebih.",
+        "Dilengkapi produk pelengkap mata seperti Abracadabrow dan Fanta Black Eyeliner."
+      ],
+      "pros": [
+        "Desain kemasan sangat mewah, ringan, dan fungsional.",
+        "Pilihan warna sangat beragam dari natural hingga bold yang wearable.",
+        "Pigmentasi tinggi namun mudah di-build dan dibaurkan oleh pemula."
+      ],
+      "cons": [
+        "Ketersediaan terbatas dan untuk saat ini hanya rilis offline di Sociolla.",
+        "Harga mungkin terasa lumayan untuk sebagian pengguna kasual."
+      ],
+      "buyIf": "Anda adalah penggemar makeup koleksi terbatas, MUA, atau pecinta eyeshadow dengan variasi warna lengkap.",
+      "skipIf": "Anda hanya mencari palet makeup harian yang praktis dan minimalis tanpa warna-warna berani.",
+      "specs": {
+        "Varian": "Popping, Blazing, Bing",
+        "Isi": "15 warna per palet",
+        "Peluncuran": "28 Maret di Sociolla",
+        "Fitur": "Magnetic palette system"
       },
       "featured": false,
       "status": "publish"
