@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T10:35:58.195Z",
-  "lastResult": "published:mother-of-pearl-x-tex-saverio-eyeshadow-palette",
+  "lastRunAt": "2027-01-02T11:36:17.867Z",
+  "lastResult": "published:somethinc-game-changer-tripeptide-eye-concentrate-gel",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -63,7 +63,8 @@
     "PC5E6Lq26uQ",
     "-Iq9sBqzaSs",
     "B7ryIqEJAJk",
-    "frKHhZch1ec"
+    "frKHhZch1ec",
+    "xSG3YcZpR7s"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -963,6 +964,12 @@
       "title": "Vlog amatir Dateng Ke Event bareng bu ala sampe fashion show brand galih",
       "reason": "non_beauty_video",
       "at": "2027-01-02T10:35:53.449Z"
+    },
+    {
+      "videoId": "gdkbygebO_8",
+      "title": "OLD MONEY vs LOUD fashion - APA BEDANYA? - Fendibeau & Harumips #Talksya Eps.5",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T11:36:13.045Z"
     }
   ],
   "videos": [
@@ -2830,11 +2837,11 @@
     {
       "videoId": "xSG3YcZpR7s",
       "title": "IPS - Ilmu Pengetahuan Somethinc😍Tasya vs Ci Irene, siapa pemenangnya???",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-03-20",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 755,
-      "description": ""
+      "description": "Thank you so much guys for watching!!!\nTalksya is a show when you are Talk Talk bersama Tasya # CHUAKSS\n\nFind us on Instagram @Tasyafarasya  @renevalerie"
     },
     {
       "videoId": "h_avkpqg-b4",
@@ -6646,6 +6653,34 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T11:36:17.867Z",
+      "trigger": "cron",
+      "runId": "53291748101",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "somethinc-game-changer-tripeptide-eye-concentrate-gel",
+          "productName": "Somethinc Game Changer Tripeptide Eye Concentrate Gel",
+          "videoId": "xSG3YcZpR7s",
+          "videoDate": "2023-03-20",
+          "category": "skincare",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "gdkbygebO_8",
+          "title": "OLD MONEY vs LOUD fashion - APA BEDANYA? - Fendibeau & Harumips #Talksya Eps.5",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-02T10:35:58.195Z",
       "trigger": "cron",
