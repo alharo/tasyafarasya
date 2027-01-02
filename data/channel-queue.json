@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T00:36:09.325Z",
-  "lastResult": "published:le-correcteur-de-chanel-concealing-eye-care",
+  "lastRunAt": "2027-01-02T01:36:03.318Z",
+  "lastResult": "published:mother-of-pearl-makeup-collection",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -53,7 +53,8 @@
     "OtIwlyMUSRs",
     "-QFhzHU5GHQ",
     "BNwX1ffv1Nc",
-    "78jJc8lf_9w"
+    "78jJc8lf_9w",
+    "KKj2JX0qUwE"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -2136,11 +2137,11 @@
     {
       "videoId": "KKj2JX0qUwE",
       "title": "BALI DAY 1 - GULAT SAMA BABA AHMAD + KESERUAN ROADSHOW MOP",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-08-02",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1897,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya\n@mop.beauty"
     },
     {
       "videoId": "jWu7aDAvwsQ",
@@ -6402,6 +6403,28 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T01:36:03.318Z",
+      "trigger": "cron",
+      "runId": "53230333528",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "mother-of-pearl-makeup-collection",
+          "productName": "Mother of Pearl Makeup Collection",
+          "videoId": "KKj2JX0qUwE",
+          "videoDate": "2023-08-02",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T00:36:09.325Z",
       "trigger": "cron",
