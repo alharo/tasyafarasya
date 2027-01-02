@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T07:36:07.065Z",
-  "lastResult": "published:eloi-coco-body-mist-red-velvet",
+  "lastRunAt": "2027-01-02T08:36:24.192Z",
+  "lastResult": "published:vinna-gracia-wedding-makeup-look",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -60,7 +60,8 @@
     "pFbUBTzeDTI",
     "g59sS1S6iag",
     "o8FDPuEHphM",
-    "PC5E6Lq26uQ"
+    "PC5E6Lq26uQ",
+    "-Iq9sBqzaSs"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -924,6 +925,36 @@
       "title": "Vlog amatir-Tas hermes aku dilukis cantik bgt sambil talkshow di 8th anniv sociolla bahas sunscreen",
       "reason": "non_beauty_video",
       "at": "2027-01-02T07:35:57.528Z"
+    },
+    {
+      "videoId": "5zSMY1xAAD8",
+      "title": "Tebak isi didalam box! Sampe jerit jeritan! - Nagita Slavina",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T08:36:02.920Z"
+    },
+    {
+      "videoId": "b9zqKSvrg-Y",
+      "title": "Nagita Slavina gasuka dipuji?? #Talksya Eps.7",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T08:36:02.921Z"
+    },
+    {
+      "videoId": "6N5X_TqTnsA",
+      "title": "Vlog amatir - MOP collab Jewelry !!! akhirnya bisa di reveal 🥺 mop x croix collection",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T08:36:02.922Z"
+    },
+    {
+      "videoId": "3jULe4J4SH8",
+      "title": "TEBAK NAMA NAMA ARTIS - BANYAK YG BIKIN TASYA HANUM BINGUNG",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T08:36:02.922Z"
+    },
+    {
+      "videoId": "1eUdicm2o5A",
+      "title": "Beban Jaga nama baik keluarga dan tuntutan pekerjaan? - Tasya Sayeed & Hanum Mega #Talksya Eps.6",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T08:36:02.923Z"
     }
   ],
   "videos": [
@@ -6607,6 +6638,54 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T08:36:24.192Z",
+      "trigger": "cron",
+      "runId": "53273058349",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 5,
+      "articles": [
+        {
+          "slug": "vinna-gracia-wedding-makeup-look",
+          "productName": "Vinna Gracia Wedding Makeup Look",
+          "videoId": "-Iq9sBqzaSs",
+          "videoDate": "2024-01-02",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "5zSMY1xAAD8",
+          "title": "Tebak isi didalam box! Sampe jerit jeritan! - Nagita Slavina",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "b9zqKSvrg-Y",
+          "title": "Nagita Slavina gasuka dipuji?? #Talksya Eps.7",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "6N5X_TqTnsA",
+          "title": "Vlog amatir - MOP collab Jewelry !!! akhirnya bisa di reveal 🥺 mop x croix collection",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "3jULe4J4SH8",
+          "title": "TEBAK NAMA NAMA ARTIS - BANYAK YG BIKIN TASYA HANUM BINGUNG",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "1eUdicm2o5A",
+          "title": "Beban Jaga nama baik keluarga dan tuntutan pekerjaan? - Tasya Sayeed & Hanum Mega #Talksya Eps.6",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 5 dilewati"
+    },
     {
       "at": "2027-01-02T07:36:07.065Z",
       "trigger": "cron",

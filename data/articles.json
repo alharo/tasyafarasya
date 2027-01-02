@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T07:36:09.202Z",
+  "lastSyncedAt": "2027-01-02T08:36:27.381Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 55,
+  "totalArticles": 56,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -1966,6 +1966,53 @@
         "Jumlah Shade": "Total 12 shade pilihan",
         "Finish": "Velvet Matte dan Soft Ombre",
         "Kelebihan": "Multifungsi, tahan lama, tidak patchy"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vinna-gracia-wedding-makeup-look",
+      "title": "Review Makeup Wedding Vinna Gracia Rahasia Mua Hits",
+      "productName": "Vinna Gracia Wedding Makeup Look",
+      "brand": "Vinna Gracia MUA",
+      "category": "makeup",
+      "priceIdr": 5000000,
+      "priceLabel": "~Rp 5 jt",
+      "score": 9.2,
+      "verdictBadge": "MUA Approved",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2024-01-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-Iq9sBqzaSs",
+      "youtubeTitle": "RAHASIA MUA HITS - catch up kehidupan sambil belajar makeup wedding vinna gracia",
+      "image": "vinna-gracia-wedding-makeup-look.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Vinna Gracia Wedding Makeup Look",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DVinna%2520Gracia%2520Wedding%2520Makeup%2520Look&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_makeup_vinnagraciaw",
+      "affiliateLinks": [],
+      "subId": "webapp_tasyafarasya_makeup_vinnagraciaw",
+      "tldr": "Pelajari teknik makeup wedding profesional bersama MUA hits Vinna Gracia, mulai dari simplifikasi skincare prep hingga trik complexion tahan lama.",
+      "highlights": [
+        "Penyederhanaan step Skincare sebelum foundation untuk mencegah makeup geser",
+        "Teknik penempelan bulu mata bertumpuk untuk mata terlihat lebih tegas",
+        "Penggunaan concealer di area dalam wajah sekaligus sebagai highlight",
+        "Kunci eyeshadow 4 langkah praktis yang mudah diaplikasikan pemula",
+        "Tips menjaga ketahanan makeup wedding seharian tanpa baking berlebih"
+      ],
+      "pros": [
+        "Hasil akhir natural glam yang tidak mengubah karakter asli wajah klien",
+        "Teknik blend complexion yang sangat detail dan tahan lama",
+        "Sangat informatif bagi pemula maupun calon MUA profesional"
+      ],
+      "cons": [
+        "Membutuhkan jam terbang tinggi untuk menguasai teknik jahit mata",
+        "Durasi pengerjaan complexion membutuhkan ketelitian ekstra"
+      ],
+      "buyIf": "Kamu ingin mempelajari rahasia teknik makeup pengantin profesional ala MUA hits untuk hasil yang flawless dan tahan lama.",
+      "skipIf": "Kamu sedang mencari review produk skincare atau makeup spesifik dengan panduan swatch instan.",
+      "specs": {
+        "Kategori": "Makeup Wedding",
+        "Gaya Makeup": "Natural Glam",
+        "Fokus Utama": "Complexion & Mata"
       },
       "featured": false,
       "status": "publish"
