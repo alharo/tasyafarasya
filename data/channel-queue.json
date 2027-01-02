@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T03:36:07.773Z",
-  "lastResult": "published:wardah-colorfit-mattifying-powder",
+  "lastRunAt": "2027-01-02T04:35:58.939Z",
+  "lastResult": "published:le-labo-eau-de-parfum",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -56,7 +56,8 @@
     "78jJc8lf_9w",
     "KKj2JX0qUwE",
     "tlChPNnEHnc",
-    "GAzb5SSWAz0"
+    "GAzb5SSWAz0",
+    "pFbUBTzeDTI"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -740,6 +741,48 @@
       "title": "KAMUS PARAGON - PADA BISA JAWAB GA YA?",
       "reason": "no_beauty_product_signal",
       "at": "2027-01-02T02:35:52.905Z"
+    },
+    {
+      "videoId": "f3XeTnF2SXs",
+      "title": "nyobain kamar water villa di maldives 170 juta per malem!! worth it !!!  -  Part 3",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T04:35:54.785Z"
+    },
+    {
+      "videoId": "dDU7zmxHerg",
+      "title": "NEKAT BGT KETEMU HIU GABISA BERENANG LEPAS PELAMPUNG! !! Part 2",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T04:35:54.787Z"
+    },
+    {
+      "videoId": "FV52gS-L29Y",
+      "title": "KETINGGALAN PASPOR PAS MAU BERANGKAT KE MALDIVES !! PART 1",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T04:35:54.787Z"
+    },
+    {
+      "videoId": "p-NMBZrXiF4",
+      "title": "beli buah belasan juta rekomendasi Jerome & Ka Nagita - hari terakhir di jepang - vlog amatir part 9",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T04:35:54.787Z"
+    },
+    {
+      "videoId": "0GfNye0BV3g",
+      "title": "RAHAT BGT ACA NGIDAM DANAU-AMAL SALAH HARGA BELI JAKET OFF-WHITE 800 RB TERNYATA  8 JUTA PART 8",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T04:35:54.787Z"
+    },
+    {
+      "videoId": "ca_8VGtxpls",
+      "title": "NGOSONGIN LEMARIII! baju jutaan aku jual ratus ribu ajaa - vlog amatir",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T04:35:54.787Z"
+    },
+    {
+      "videoId": "NKV_S_y6MpQ",
+      "title": "Ayang happy bgt di Tokyo Disneyland  !!!!  - vlog amatir japan part 7",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T04:35:54.787Z"
     }
   ],
   "videos": [
@@ -2274,11 +2317,11 @@
     {
       "videoId": "pFbUBTzeDTI",
       "title": "ngakak banget Makeover amal malah jadi Debt collector😂 /Belanja baju lucu buat abel cantika!! part 6",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-07-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1509,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya"
     },
     {
       "videoId": "fxtaVu0Qj8U",
@@ -6423,6 +6466,64 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T04:35:58.939Z",
+      "trigger": "cron",
+      "runId": "53248983255",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 7,
+      "articles": [
+        {
+          "slug": "le-labo-eau-de-parfum",
+          "productName": "Le Labo Eau de Parfum",
+          "videoId": "pFbUBTzeDTI",
+          "videoDate": "2023-07-03",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "f3XeTnF2SXs",
+          "title": "nyobain kamar water villa di maldives 170 juta per malem!! worth it !!!  -  Part 3",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "dDU7zmxHerg",
+          "title": "NEKAT BGT KETEMU HIU GABISA BERENANG LEPAS PELAMPUNG! !! Part 2",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "FV52gS-L29Y",
+          "title": "KETINGGALAN PASPOR PAS MAU BERANGKAT KE MALDIVES !! PART 1",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "p-NMBZrXiF4",
+          "title": "beli buah belasan juta rekomendasi Jerome & Ka Nagita - hari terakhir di jepang - vlog amatir part 9",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "0GfNye0BV3g",
+          "title": "RAHAT BGT ACA NGIDAM DANAU-AMAL SALAH HARGA BELI JAKET OFF-WHITE 800 RB TERNYATA  8 JUTA PART 8",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "ca_8VGtxpls",
+          "title": "NGOSONGIN LEMARIII! baju jutaan aku jual ratus ribu ajaa - vlog amatir",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "NKV_S_y6MpQ",
+          "title": "Ayang happy bgt di Tokyo Disneyland  !!!!  - vlog amatir japan part 7",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 7 dilewati"
+    },
     {
       "at": "2027-01-02T03:36:07.773Z",
       "trigger": "cron",
