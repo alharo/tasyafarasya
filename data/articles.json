@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T23:36:03.908Z",
+  "lastSyncedAt": "2027-01-02T00:36:12.580Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 47,
+  "totalArticles": 48,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -2222,6 +2222,53 @@
         "Ketahanan": "Tahan lama seharian",
         "Jenis Produk": "Makeup",
         "Kondisi Event": "Sangat ramai"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "le-correcteur-de-chanel-concealing-eye-care",
+      "title": "Review Le Correcteur de Chanel Concealing Eye Care",
+      "productName": "Le Correcteur de Chanel Concealing Eye Care",
+      "brand": "Chanel",
+      "category": "skincare",
+      "priceIdr": 850000,
+      "priceLabel": "~Rp 850 rb",
+      "score": 8.8,
+      "verdictBadge": "Must Try",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-08-06",
+      "youtubeUrl": "https://www.youtube.com/watch?v=78jJc8lf_9w",
+      "youtubeTitle": "ROADSHOW KEDUA AKU KE SURABAYA SAMBIL TREATMENT DI CHANEL 😍😍",
+      "image": "le-correcteur-de-chanel-concealing-eye-care.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Le Correcteur de Chanel Concealing Eye Care",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLe%2520Correcteur%2520de%2520Chanel%2520Concealing%2520Eye%2520Care&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_skincare_lecorrecteur",
+      "subId": "webapp_tasyafarasya_skincare_lecorrecteur",
+      "tldr": "Le Correcteur de Chanel Concealing Eye Care memberikan coverage penuh dengan formula skincare mewah. Worth it untuk penggemar luxury beauty.",
+      "highlights": [
+        "Diuji langsung selama roadshow MOP di Surabaya",
+        "Memiliki tekstur yang pekat dengan coverage tinggi",
+        "Menggabungkan fungsi skincare dan concealer",
+        "Memberikan hasil akhir yang halus di area mata",
+        "Produk eksklusif dari butik Chanel Tunjungan Plaza"
+      ],
+      "pros": [
+        "Coverage sangat tinggi untuk menutupi ketidaksempurnaan",
+        "Formula mengandung perawatan kulit untuk area mata",
+        "Nyaman digunakan seharian tanpa membuat kering"
+      ],
+      "cons": [
+        "Harga tergolong tinggi khas produk luxury brand",
+        "Ketersediaan produk terbatas di butik tertentu"
+      ],
+      "buyIf": "Kamu mencari produk concealer high-end yang sekaligus merawat kulit area mata dengan coverage optimal.",
+      "skipIf": "Kamu memiliki anggaran terbatas untuk produk complexion harian.",
+      "specs": {
+        "Brand": "Chanel",
+        "Product Type": "Concealing Eye Care",
+        "Category": "Skincare & Makeup",
+        "Finish": "Smooth and Flawless"
       },
       "featured": false,
       "status": "publish"
