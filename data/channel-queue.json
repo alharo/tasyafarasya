@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T06:36:10.499Z",
-  "lastResult": "published:make-over-powerstay-24h-matte-powder-foundation",
+  "lastRunAt": "2027-01-02T07:36:07.065Z",
+  "lastResult": "published:eloi-coco-body-mist-red-velvet",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -59,7 +59,8 @@
     "GAzb5SSWAz0",
     "pFbUBTzeDTI",
     "g59sS1S6iag",
-    "o8FDPuEHphM"
+    "o8FDPuEHphM",
+    "PC5E6Lq26uQ"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -905,6 +906,24 @@
       "title": "BONGKAR MAKEUP BIKIN PUYENGGGG! skalian giveaway!",
       "reason": "non_beauty_video",
       "at": "2027-01-02T06:36:02.222Z"
+    },
+    {
+      "videoId": "WHYSYSwMXlg",
+      "title": "Co parenting ga semudah itu abang biru capek pindah - pindah rumah - Rachel Vennya #Talksya Eps.8",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T07:35:57.526Z"
+    },
+    {
+      "videoId": "YhOLt2v7kFg",
+      "title": "Produk baru focallure mana yg yes mana yg NO ?!",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T07:35:57.528Z"
+    },
+    {
+      "videoId": "6lVqCN8YcqQ",
+      "title": "Vlog amatir-Tas hermes aku dilukis cantik bgt sambil talkshow di 8th anniv sociolla bahas sunscreen",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T07:35:57.528Z"
     }
   ],
   "videos": [
@@ -2673,11 +2692,11 @@
     {
       "videoId": "PC5E6Lq26uQ",
       "title": "Bisa bisanya body mist kayak gini???!!  Murah banget pulaa!",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-04-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 726,
-      "description": ""
+      "description": "thankyou so much guys!\nfind me on ig @tasyafarasya\nKalian bisa beli ini di  :\n\nCek selengkapnya di @eloicocoofficial\n\nTiktok:   / eloicocoofficial  \n\nShopee: https://shope.ee/2VLTraJI88\n\nTokopedia: https://tokopedia.link/2t7oWwgNIsb\n\nKode Voucher: ELOITEMP for 10k off\rUntuk pembelian product pr package yang isi 5 dan isi 3"
     },
     {
       "videoId": "5zSMY1xAAD8",
@@ -6588,6 +6607,44 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T07:36:07.065Z",
+      "trigger": "cron",
+      "runId": "53266996929",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 3,
+      "articles": [
+        {
+          "slug": "eloi-coco-body-mist-red-velvet",
+          "productName": "Eloi Coco Body Mist Red Velvet",
+          "videoId": "PC5E6Lq26uQ",
+          "videoDate": "2023-04-10",
+          "category": "parfum",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "WHYSYSwMXlg",
+          "title": "Co parenting ga semudah itu abang biru capek pindah - pindah rumah - Rachel Vennya #Talksya Eps.8",
+          "reason": "non_beauty_video"
+        },
+        {
+          "videoId": "YhOLt2v7kFg",
+          "title": "Produk baru focallure mana yg yes mana yg NO ?!",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "6lVqCN8YcqQ",
+          "title": "Vlog amatir-Tas hermes aku dilukis cantik bgt sambil talkshow di 8th anniv sociolla bahas sunscreen",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 3 dilewati"
+    },
     {
       "at": "2027-01-02T06:36:10.499Z",
       "trigger": "cron",
