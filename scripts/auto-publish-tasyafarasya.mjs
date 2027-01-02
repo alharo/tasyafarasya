@@ -6,6 +6,7 @@ import { GoogleGenAI } from '@google/genai';
 import {
   cleanShopeeOriginUrl,
   extractYouTubeId,
+  formatShopeeSubId,
   parseCsv,
   sanitizeSlug,
   validateProductCompliance,
@@ -54,6 +55,7 @@ const CSV_HEADERS = [
   'specs_json',
   'featured',
   'status',
+  'affiliate_links_json',
 ];
 
 const FORBIDDEN_VIDEO_PATTERNS = [
@@ -247,13 +249,18 @@ const MONTH_MAP = {
   mar: '03',
   apr: '04',
   may: '05',
+  mei: '05',
   jun: '06',
   jul: '07',
   aug: '08',
+  agu: '08',
+  ags: '08',
   sep: '09',
   oct: '10',
+  okt: '10',
   nov: '11',
   dec: '12',
+  des: '12',
 };
 
 export function formatIsoDateWib(dateInput) {
@@ -268,15 +275,22 @@ export function formatIsoDateWib(dateInput) {
 }
 
 export function parseEnglishDateToIso(text = '') {
-  const m = String(text || '').match(
+  const str = String(text || '');
+  const en = str.match(
     /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+(\d{1,2}),\s+(\d{4})\b/i
   );
-  if (!m) return '';
-  const mm = MONTH_MAP[m[1].slice(0, 3).toLowerCase()];
-  if (!mm) return '';
-  const dd = String(Number(m[2])).padStart(2, '0');
-  const yyyy = m[3];
-  return `${yyyy}-${mm}-${dd}`;
+  if (en) {
+    const mm = MONTH_MAP[en[1].slice(0, 3).toLowerCase()];
+    if (mm) return `${en[3]}-${mm}-${String(Number(en[2])).padStart(2, '0')}`;
+  }
+  const id = str.match(
+    /\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|Mei|May|Jun|Jul|Agu|Ags|Aug|Sep|Okt|Oct|Nov|Des|Dec)[a-z]*\s+(\d{4})\b/i
+  );
+  if (id) {
+    const mm = MONTH_MAP[id[2].slice(0, 3).toLowerCase()];
+    if (mm) return `${id[3]}-${mm}-${String(Number(id[1])).padStart(2, '0')}`;
+  }
+  return '';
 }
 
 export function parseRelativeDateWib(text = '', nowMs = Date.now()) {
@@ -448,9 +462,29 @@ async function fetchInnertubeApiKey() {
 
 const SHOPEE_SHORT_HOSTS = new Set(['id.shp.ee', 'shp.ee', 'shope.ee', 's.shopee.co.id']);
 const SHOPEE_MAIN_HOSTS = new Set(['shopee.co.id', 'www.shopee.co.id', 'm.shopee.co.id']);
-const BOILERPLATE_CUT_RX = /barang bekas review|gear yang saya pakai|email kerjasama/i;
+const GENERIC_SHORT_HOSTS = new Set([
+  'bit.ly',
+  'bitly.com',
+  's.id',
+  'tinyurl.com',
+  'cutt.ly',
+  'rb.gy',
+  'rebrand.ly',
+  'shorturl.at',
+  't.ly',
+  'invl.io',
+  'invol.co',
+  'invle.co',
+  'goeco.mobi',
+  'goeco.asia',
+  'ow.ly',
+]);
+const NON_SHOPEE_LABEL_RX =
+  /\b(tokopedia|tokped|tiktok|tik\s*tok|lazada|blibli|bukalapak|v-?mall|instagram|twitter|facebook|whatsapp|wa\.me|youtube|telegram|discord|saweria|squig|kitab\s*audio|alat\s*shooting|website\s*resmi|official\s*web)\b/i;
+const BOILERPLATE_CUT_RX = /barang bekas review|beberapa toko hp yang oke|gear yang saya pakai|email kerjasama|alat shooting/i;
 const SPONSORED_ACCESSORY_RX =
-  /\b(case|casing|tempered\s*glass|screen\s*protector|card\s*holder|wall\s*chag?er|powerbank|power\s*bank|charger|kabel|cable|stand|skin|strap|pouch|unitag|spigen|sharge|slim\s*armor|nano\s*pop)\b/i;
+  /\b(tempered\s*glass|screen\s*protector|card\s*holder|wall\s*chag?er|unitag|spigen|sharge|slim\s*armor|nano\s*pop|esim|flexmax|perdana\s+xl|xl\s+ultra)\b/i;
+const SHOPEE_DISALLOWED_PATH_RX = /^\/(search|cart|checkout|user|buyer|mall|flash_sale|m)(?:\/|$)/i;
 
 function unwrapYouTubeRedirect(rawUrl) {
   const s = String(rawUrl || '').trim();
@@ -475,92 +509,282 @@ function isShopeeHost(rawUrl) {
   }
 }
 
+function isGenericShortHost(rawUrl) {
+  try {
+    const h = new URL(String(rawUrl || '').trim()).hostname.toLowerCase();
+    return GENERIC_SHORT_HOSTS.has(h);
+  } catch {
+    return false;
+  }
+}
+
+function isValidShopeeOriginPath(pathname) {
+  const p = String(pathname || '').toLowerCase();
+  if (SHOPEE_DISALLOWED_PATH_RX.test(p)) return false;
+  return (
+    /^\/universal-link\/(?:product|opaanlp)\/\d+\/\d+/i.test(p) ||
+    /^\/opaanlp\/\d+\/\d+/i.test(p) ||
+    /^\/product\/\d+\/\d+/i.test(p) ||
+    /-i\.\d+\.\d+/i.test(p) ||
+    (/^\/[a-z0-9._-]+\/?$/i.test(p) && !/^\/universal-link\/?$/i.test(p))
+  );
+}
+
+function extractLineAndSection(fullText, start) {
+  let line = '';
+  let section = '';
+  if (start >= 0 && start < fullText.length) {
+    const lineStart = fullText.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
+    const nextNl = fullText.indexOf('\n', start);
+    const lineEnd = nextNl === -1 ? fullText.length : nextNl;
+    line = fullText.slice(lineStart, lineEnd).trim();
+
+    const beforeLines = fullText.slice(0, lineStart).split('\n').map((l) => l.trim()).filter(Boolean);
+    for (let i = beforeLines.length - 1; i >= 0; i -= 1) {
+      const l = beforeLines[i];
+      if (/https?:\/\//i.test(l)) continue;
+      if (/^\d{1,2}:\d{2}/.test(l)) continue;
+      section = l;
+      break;
+    }
+  }
+  return { line, section };
+}
+
 function buildDescriptionLinks(fullText, commandRuns = [], cutIdx = -1) {
-  if (!fullText || !Array.isArray(commandRuns)) return [];
+  if (!fullText) return [];
   const seen = new Set();
   const out = [];
-  for (const run of commandRuns) {
-    const rawUrl = run?.onTap?.innertubeCommand?.urlEndpoint?.url;
-    if (!rawUrl) continue;
-    const start = Number.isFinite(Number(run.startIndex)) ? Number(run.startIndex) : -1;
-    if (cutIdx >= 0 && start >= cutIdx) continue;
-    const url = unwrapYouTubeRedirect(rawUrl);
-    if (!url || !/^https?:\/\//i.test(url)) continue;
-
-    // Extract surrounding line and nearest preceding section header
-    let line = '';
-    let section = '';
-    if (start >= 0 && start < fullText.length) {
-      const lineStart = fullText.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
-      const nextNl = fullText.indexOf('\n', start);
-      const lineEnd = nextNl === -1 ? fullText.length : nextNl;
-      line = fullText.slice(lineStart, lineEnd).trim();
-
-      const beforeLines = fullText.slice(0, lineStart).split('\n').map((l) => l.trim()).filter(Boolean);
-      for (let i = beforeLines.length - 1; i >= 0; i -= 1) {
-        const l = beforeLines[i];
-        if (/^https?:\/\//i.test(l) || /https?:\/\//i.test(l)) continue;
-        if (/^\d{1,2}:\d{2}/.test(l)) continue;
-        section = l;
-        break;
-      }
-    }
-
-    const dedupeKey = `${url}|${start}`;
-    if (seen.has(dedupeKey)) continue;
+  const pushEntry = (url, start) => {
+    if (!url || !/^https?:\/\//i.test(url)) return;
+    if (cutIdx >= 0 && start >= cutIdx) return;
+    const normUrl = url.replace(/[.,;!?)\]]+$/, '');
+    const dedupeKey = `${normUrl}|${start}`;
+    if (seen.has(dedupeKey)) return;
     seen.add(dedupeKey);
-    out.push({ url, start, line, label: line, section });
+    const { line, section } = extractLineAndSection(fullText, start);
+    out.push({ url: normUrl, start, line, label: line, section });
+  };
+
+  if (Array.isArray(commandRuns)) {
+    for (const run of commandRuns) {
+      const rawUrl = run?.onTap?.innertubeCommand?.urlEndpoint?.url;
+      if (!rawUrl) continue;
+      const start = Number.isFinite(Number(run.startIndex)) ? Number(run.startIndex) : -1;
+      pushEntry(unwrapYouTubeRedirect(rawUrl), start);
+    }
+  }
+
+  // Fallback scan for plain-text URLs missing from commandRuns
+  const trimmed = cutIdx >= 0 ? fullText.slice(0, cutIdx) : fullText;
+  const rx = /https?:\/\/[^\s<>()]+/gi;
+  for (const m of trimmed.matchAll(rx)) {
+    const start = Number.isFinite(m.index) ? m.index : -1;
+    const raw = m[0].replace(/[.,;!?)\]]+$/, '');
+    if (raw.includes('...') || raw.includes('\u2026')) continue;
+    const dupLine = out.some((e) => e.start >= 0 && Math.abs(e.start - start) <= 4 && e.url.startsWith(raw.slice(0, Math.min(24, raw.length))));
+    if (!dupLine) pushEntry(raw, start);
   }
   return out;
 }
 
-export async function resolveShopeeUrl(rawUrl) {
+const PRESERVE_ACRONYMS = new Set([
+  'IEM', 'TWS', 'DAC', 'ANC', 'USB', 'OLED', 'LED', 'HD', '5G', '4K', 'PC', 'TV', 'HP',
+  'PRO', 'MAX', 'MUA', 'EDP', 'EDT', 'SPF', 'YSL', 'BLP', 'BNB', 'MOP', 'KZ', 'CCA',
+  'QCY', 'FIIO', 'TOZO', 'OPPO', 'ASUS', 'ROG', 'MSI', 'AMD', 'RTX', 'GTX', 'SSD',
+  'NAS', 'UPS', 'POCO', 'TCL', 'SE', 'AI', 'EQ',
+]);
+
+function formatProductLabel(raw) {
+  const s = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!s) return '';
+  if (s === s.toUpperCase() && /[A-Z]{4,}/.test(s)) {
+    return s
+      .split(' ')
+      .map((w) => {
+        const clean = w.replace(/[^A-Z0-9]/g, '');
+        if (!clean) return w;
+        if (PRESERVE_ACRONYMS.has(clean)) return w;
+        if (/^\d+[A-Z]*$/.test(clean)) return w;
+        return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+      })
+      .join(' ');
+  }
+  return s;
+}
+
+const GENERIC_LINK_LABEL_RX =
+  /^(?:shopee|shoope|shoppe|link|beli|beli\s+di\s+sini|pembelian|link\s+pembelian|purchase\s+link|toko(?:\s+resmi)?|official\s+store|os(?:\s+shopee)?|pinjaman\s+unit|alternate\s*\d*|di\s+sini|cek\s+harga|order|checkout|product|produk|voucher(?:\s+code)?)$/i;
+
+export function cleanProductLinkLabel(line = '', section = '') {
+  let s = String(line || '')
+    .replace(/[\u200B-\u200F\u2060\uFEFF]/g, '')
+    .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, '')
+    .trim();
+  if (!s) return '';
+  if (s.includes('|')) {
+    const first = s.split('|').find((part) => part.trim().length > 0) || '';
+    s = first.trim();
+  }
+  const urlIdx = s.search(/https?:\/\//i);
+  const beforeUrl = urlIdx >= 0 ? s.slice(0, urlIdx) : s;
+  const numMatches = [...beforeUrl.matchAll(/(?:^|[!?.]\s+)\d{1,2}[.)]\s+/g)];
+  if (numMatches.length > 0) {
+    const last = numMatches[numMatches.length - 1];
+    s = beforeUrl.slice(last.index + last[0].length);
+  } else {
+    s = beforeUrl;
+  }
+  s = s
+    .replace(/https?:\/\/\S+/gi, ' ')
+    .replace(/^\s*(?:\d{1,2}[.)]\s*|[-–—•*▪▸►]+\s*)+/, '')
+    .replace(/^(?:vs\.?|versus)\s+/i, '')
+    .replace(
+      /^(?:link\s+)?(?:pembelian\s+|beli\s+(?:di\s+)?)?(?:shopee|shoope|shoppe|toko(?:\s+resmi)?|official\s+store|os\s+shopee|pinjaman\s+unit|alternate\s*\d*)\s*[:：\-–—]?\s*/i,
+      ''
+    )
+    .replace(/\s*[-–—]?\s*\([^)]*$/, '')
+    .replace(/^[:：\-–—|/.,\s]+|[:：\-–—|/.,\s]+$/g, '')
+    .replace(/\s+link$/i, '')
+    .replace(/^[:：\-–—|/.,\s]+|[:：\-–—|/.,\s]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (s.length < 2 || s.length > 80) return '';
+  if (GENERIC_LINK_LABEL_RX.test(s)) return '';
+  if (/^(?:informasi\s+pembelian|product\s+purchase\s+information|kode\s+voucher)\b/i.test(s)) return '';
+  if (/\b(?:kalau\s+kalian|if\s+you\s+want|bisa\s+klik|click\s+the\s+link|list\s+product)\b/i.test(s)) return '';
+  return formatProductLabel(s.slice(0, 80).trim());
+}
+
+export async function resolveShopeeUrl(rawUrl, { allowGenericShortener = false } = {}) {
   let cur = unwrapYouTubeRedirect(rawUrl);
-  if (!cur || !isShopeeHost(cur)) return '';
+  if (!cur) return '';
+  const allowedInitial = isShopeeHost(cur) || (allowGenericShortener && isGenericShortHost(cur));
+  if (!allowedInitial) return '';
   try {
     const initial = new URL(cur);
     if (initial.protocol === 'http:') {
       initial.protocol = 'https:';
       cur = initial.toString();
     }
-    if (SHOPEE_MAIN_HOSTS.has(initial.hostname.toLowerCase()) && !/^\/universal-link\//i.test(initial.pathname)) {
+    const initHost = initial.hostname.toLowerCase();
+    if (initHost === 's.shopee.co.id' && initial.pathname === '/an_redir') {
+      return cleanShopeeOriginUrl(initial.searchParams.get('origin_link') || '');
+    }
+    if (SHOPEE_MAIN_HOSTS.has(initHost) && !/^\/universal-link\//i.test(initial.pathname)) {
+      if (initial.pathname === '/buyer/login' && initial.searchParams.get('next')) {
+        const unwrapped = cleanShopeeOriginUrl(initial.searchParams.get('next'));
+        if (unwrapped && isValidShopeeOriginPath(new URL(unwrapped).pathname)) return unwrapped;
+        return '';
+      }
+      if (!isValidShopeeOriginPath(initial.pathname)) return '';
       return cleanShopeeOriginUrl(cur);
     }
   } catch {
     return '';
   }
 
-  for (let hop = 0; hop < 6; hop += 1) {
+  for (let hop = 0; hop < 8; hop += 1) {
     let parsed;
     try {
       parsed = new URL(cur);
     } catch {
       return '';
     }
-    const host = parsed.hostname.toLowerCase();
-    const isShortOrUniv = SHOPEE_SHORT_HOSTS.has(host) || /^\/universal-link\//i.test(parsed.pathname);
-    if (!isShortOrUniv) {
-      return SHOPEE_MAIN_HOSTS.has(host) ? cleanShopeeOriginUrl(cur) : '';
+    if (parsed.protocol === 'http:') {
+      parsed.protocol = 'https:';
+      cur = parsed.toString();
     }
+    const host = parsed.hostname.toLowerCase();
+    const pathname = parsed.pathname;
+
+    if (host === 's.shopee.co.id' && pathname === '/an_redir') {
+      const cleaned = cleanShopeeOriginUrl(parsed.searchParams.get('origin_link') || '');
+      if (cleaned && isValidShopeeOriginPath(new URL(cleaned).pathname)) return cleaned;
+      return '';
+    }
+
+    if (SHOPEE_MAIN_HOSTS.has(host)) {
+      if (pathname === '/buyer/login' && parsed.searchParams.get('next')) {
+        const cleaned = cleanShopeeOriginUrl(parsed.searchParams.get('next'));
+        if (cleaned && isValidShopeeOriginPath(new URL(cleaned).pathname)) return cleaned;
+        return '';
+      }
+      if (
+        /^\/product\/\d+\/\d+/i.test(pathname) ||
+        /-i\.\d+\.\d+/i.test(pathname) ||
+        /^\/opaanlp\/\d+\/\d+/i.test(pathname) ||
+        /^\/universal-link\/(?:product|opaanlp)\/\d+\/\d+/i.test(pathname)
+      ) {
+        return cleanShopeeOriginUrl(cur);
+      }
+      if (!/^\/universal-link\//i.test(pathname)) {
+        return isValidShopeeOriginPath(pathname) ? cleanShopeeOriginUrl(cur) : '';
+      }
+    } else if (!SHOPEE_SHORT_HOSTS.has(host) && !(allowGenericShortener && GENERIC_SHORT_HOSTS.has(host))) {
+      return '';
+    }
+
     try {
       const res = await fetch(cur, {
         method: 'GET',
         redirect: 'manual',
         headers: { 'User-Agent': UA },
+        signal: AbortSignal.timeout(8000),
       });
       const loc = res.headers.get('location');
       if (!loc) {
-        return SHOPEE_MAIN_HOSTS.has(host) ? cleanShopeeOriginUrl(cur) : '';
+        if (SHOPEE_MAIN_HOSTS.has(host) && isValidShopeeOriginPath(pathname)) {
+          return cleanShopeeOriginUrl(cur);
+        }
+        return '';
       }
       cur = new URL(loc, cur).toString();
     } catch {
       return '';
     }
   }
-  return cleanShopeeOriginUrl(cur);
+  try {
+    const finalParsed = new URL(cur);
+    if (SHOPEE_MAIN_HOSTS.has(finalParsed.hostname.toLowerCase()) && isValidShopeeOriginPath(finalParsed.pathname)) {
+      return cleanShopeeOriginUrl(cur);
+    }
+  } catch {}
+  return '';
 }
 
-export function selectBestShopeeCandidate(
+const GENERIC_LABEL_WORD_RX =
+  /^(beli|pembelian|link|shopee|toko|official|store|resmi|pinjaman|unit|di|sini|cek|harga|order|checkout|product|produk|promo|diskon|gratis|ongkir|via|dan|atau|alternate)$/;
+
+function tokenizeMatchWords(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9+]+/g, ' ')
+    .split(/\s+/)
+    .filter((t) => t.length >= 2 && !/^(hp|dan|the|for|series|edition|resmi|official|review|baru|kelas|jutaan)$/.test(t));
+}
+
+function scoreTokenMatch(tokens, targetText) {
+  const words = String(targetText || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9+]+/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+  let matched = 0;
+  let suffixPenalty = 0;
+  if (tokens.length && words.length) {
+    for (const tok of tokens) {
+      if (words.includes(tok)) {
+        matched += 1;
+      } else if (/^\d+$/.test(tok) && words.some((w) => new RegExp(`^${tok}[a-z]+$`).test(w))) {
+        suffixPenalty += 12;
+      }
+    }
+  }
+  return { matched, suffixPenalty, words };
+}
+
+export function extractShopeeCandidates(
   mainDescription = '',
   descriptionLinks = [],
   { productName = '', videoTitle = '', category = '' } = {}
@@ -574,19 +798,16 @@ export function selectBestShopeeCandidate(
     /aksesoris|wearable/i.test(String(category || '')) ||
     SPONSORED_ACCESSORY_RX.test(String(videoTitle || ''));
 
-  const prodTokens = String(productName || '')
-    .toLowerCase()
-    .replace(/[^a-z0-9+]+/g, ' ')
-    .split(/\s+/)
-    .filter((t) => t.length >= 2 && !/^(hp|dan|the|for|series|edition|resmi|official|review|baru|kelas|jutaan)$/.test(t));
-
-  const GENERIC_LABEL_WORD_RX =
-    /^(beli|pembelian|link|shopee|toko|official|store|resmi|pinjaman|unit|di|sini|cek|harga|order|checkout|product|produk|promo|diskon|gratis|ongkir|via|dan|atau)$/;
+  const prodTokens = tokenizeMatchWords(productName);
   const candidates = [];
 
   for (const entry of descriptionLinks || []) {
     const rawUrl = typeof entry === 'string' ? entry : entry?.url;
-    if (!rawUrl || !isShopeeHost(rawUrl)) continue;
+    if (!rawUrl) continue;
+    const shopeeDirect = isShopeeHost(rawUrl);
+    const genericShort = !shopeeDirect && isGenericShortHost(rawUrl);
+    if (!shopeeDirect && !genericShort) continue;
+
     const start = typeof entry === 'object' && Number.isFinite(Number(entry.start)) ? Number(entry.start) : -1;
     if (cutIdx >= 0 && start >= maxOffset) continue;
 
@@ -594,11 +815,12 @@ export function selectBestShopeeCandidate(
     const section = String((typeof entry === 'object' && entry.section) || '');
     const context = `${line} ${section}`;
 
-    // Skip boilerplate links even if caller passed pre-sliced text
     if (BOILERPLATE_CUT_RX.test(context)) continue;
-
-    // Skip sponsored accessory links on non-accessory gadget/phone reviews
     if (!isAccessoryReview && SPONSORED_ACCESSORY_RX.test(context)) continue;
+    if (genericShort) {
+      if (NON_SHOPEE_LABEL_RX.test(line) && !/shopee/i.test(line)) continue;
+      if (!/shopee/i.test(context) && NON_SHOPEE_LABEL_RX.test(section)) continue;
+    }
 
     let parsed;
     try {
@@ -612,46 +834,62 @@ export function selectBestShopeeCandidate(
 
     let score = 0;
     const isDirectProduct =
+      genericShort ||
       SHOPEE_SHORT_HOSTS.has(host) ||
-      /^\/universal-link\/product\//i.test(pathname) ||
+      /^\/universal-link\/(?:product|opaanlp)\//i.test(pathname) ||
       /^\/opaanlp\/\d+\/\d+/i.test(pathname) ||
       /^\/product\/\d+\/\d+/i.test(pathname) ||
       /-i\.\d+\.\d+/i.test(pathname);
     const isStore =
       SHOPEE_MAIN_HOSTS.has(host) &&
       /^\/[a-z0-9._-]+\/?$/i.test(pathname) &&
-      !/^\/(cart|checkout|user|buyer|mall|flash_sale|m|universal-link|opaanlp)/i.test(pathname);
+      !SHOPEE_DISALLOWED_PATH_RX.test(pathname) &&
+      !/^\/(?:universal-link|opaanlp)\/?$/i.test(pathname);
 
     if (isDirectProduct) score += 50;
     else if (isStore) score += 20;
     else continue;
 
+    const label = cleanProductLinkLabel(line, section);
     const labelBeforeUrl = line.replace(/https?:\/\/\S+/gi, ' ').toLowerCase();
-    const labelWords = labelBeforeUrl.replace(/[^a-z0-9+]+/g, ' ').split(/\s+/).filter(Boolean);
-    let matched = 0;
-    let suffixPenalty = 0;
+    const { matched, suffixPenalty, words: labelWords } = scoreTokenMatch(prodTokens, labelBeforeUrl);
     if (prodTokens.length && labelWords.length) {
-      for (const tok of prodTokens) {
-        if (labelWords.includes(tok)) {
-          matched += 1;
-        } else if (/^\d+$/.test(tok) && labelWords.some((w) => new RegExp(`^${tok}[a-z]+$`).test(w))) {
-          // e.g. line says "iQOO 16s" when productName is "iQOO 16"
-          suffixPenalty += 12;
-        }
-      }
       if (matched === prodTokens.length) score += 30;
       else if (matched > 0) score += matched * 12;
       score -= suffixPenalty;
     }
 
-    candidates.push({ rawUrl, score, matched, isDirectProduct, labelWords });
+    candidates.push({
+      rawUrl,
+      start,
+      score,
+      matched,
+      isDirectProduct,
+      isStore,
+      label,
+      labelWords,
+      isGenericShortener: genericShort,
+    });
   }
 
+  return candidates;
+}
+
+export function selectBestShopeeCandidate(
+  mainDescription = '',
+  descriptionLinks = [],
+  { productName = '', videoTitle = '', category = '' } = {}
+) {
+  const candidates = extractShopeeCandidates(mainDescription, descriptionLinks, {
+    productName,
+    videoTitle,
+    category,
+  });
+  const prodTokens = tokenizeMatchWords(productName);
   const isMultiLink = candidates.length >= 2;
   let bestUrl = '';
   let bestScore = -1;
   for (const c of candidates) {
-    // Avoid picking an unrelated product link from multi-product or labeled lines
     if (prodTokens.length > 0 && c.matched === 0) {
       if (isMultiLink) continue;
       if (c.isDirectProduct && c.labelWords.some((w) => !GENERIC_LABEL_WORD_RX.test(w))) continue;
@@ -661,8 +899,97 @@ export function selectBestShopeeCandidate(
       bestUrl = c.rawUrl;
     }
   }
-
   return bestUrl;
+}
+
+export function extractMultiProductsFromText(
+  videoTitle = '',
+  mainDescription = '',
+  productName = '',
+  { allowTitleHeuristics = true } = {}
+) {
+  const cleanTitle = String(videoTitle || '')
+    .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, '')
+    .replace(/\s*\|.*$/, '')
+    .replace(/\s*#\d+\s*$/, '')
+    .trim();
+  const safeDesc = String(mainDescription || '');
+  const cutIdx = safeDesc.search(BOILERPLATE_CUT_RX);
+  const desc = cutIdx >= 0 ? safeDesc.slice(0, cutIdx) : safeDesc;
+  const out = [];
+  const seen = new Set();
+  const pushProd = (raw) => {
+    const s = String(raw || '')
+      .replace(/[\u200B-\u200F\u2060\uFEFF]/g, '')
+      .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, '')
+      .replace(/^(?:review|unboxing|kupas\s+tuntas|battle(?:\s+cat\s+food)?|tes|uji|baru|ini\s+dia|vs\.?|versus)\s*[:\-–—]?\s*/i, '')
+      .replace(/\s*[!?].*$/, '')
+      .replace(/^[:\-–—|/.,\s]+|[:\-–—|/.,!?\s]+$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (s.length < 3 || s.length > 60) return;
+    if (/^(?:harga|hp\s+lama|versi\s+lama|kompetitor|lainnya|semua|dll|dsb)$/i.test(s)) return;
+    const key = s.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    out.push(formatProductLabel(s));
+  };
+
+  // 1. Explicit no-link lines ("Name: -") inside Shopee/Tokopedia link block
+  if (/shopee|tokopedia|tiktokshop/i.test(desc)) {
+    for (const rawLine of desc.split('\n')) {
+      const m = rawLine.trim().match(/^([A-Za-z0-9][A-Za-z0-9+\-.'& ]{2,55})\s*:\s*[-–—]\s*(?:\|.*)?$/);
+      if (m && !NON_SHOPEE_LABEL_RX.test(m[1])) pushProd(m[1]);
+    }
+  }
+
+  if (allowTitleHeuristics) {
+    // 2. Explicit "vs" / "versus" battle in cleanTitle only
+    if (out.length < 2 && /\b(?:vs\.?|versus)\b/i.test(cleanTitle)) {
+      const cleaned = cleanTitle
+        .replace(/^(?:.*?\b(?:battle(?:\s+cat\s+food)?|compare|komparasi|perbandingan|nyobain|cobain|balap|adu|tes|uji|review|unboxing)\s*[:\-–—]?\s*)/i, '')
+        .replace(/\.\s+.*$/, '')
+        .trim();
+      const parts = cleaned.split(/\s+(?:vs\.?|versus)\s+/i).map((p) => p.replace(/\s*[-–—]\s+.*$/, '').trim()).filter(Boolean);
+      const rejectVsRx =
+        /\b(?:asli|kw|palsu|ori|original|semua|lainnya|kompetitor|terkencang|termurah|terbaik|murah|mahal|low\s+bajet|budget|under\s+\d+|harga|hp\s+lama|versi\s+lama)\b|(?:\d+\s*)?(?:jt|juta(?:an)?|rb|ribu(?:an)?)\b|^\d+\s*k\b/i;
+      if (
+        parts.length >= 2 &&
+        parts.length <= 8 &&
+        parts.every((p) => p.length >= 3 && p.length <= 60 && !rejectVsRx.test(p))
+      ) {
+        parts.forEach(pushProd);
+      }
+    }
+
+    // 3. Multi-item comma + dan/& list in title sharing a leading brand token (e.g. "Uno Cat Pouch, Uno Cat Canned, dan Uno Cat Creamy Treats")
+    if (out.length < 2 && cleanTitle.includes(',') && /(?:\bdan\b|&)/i.test(cleanTitle)) {
+      const stripped = cleanTitle
+        .replace(/^(?:review|unboxing|kupas\s+tuntas|tes|rekomendasi|cobain)(?:\s+(?:lengkap|jujur|produk|semua))?\s*[:\-–—]?\s*/i, '')
+        .replace(/[!?.]+$/g, '')
+        .trim();
+      if (!/[:!]|\s-\s/.test(stripped)) {
+        const parts = stripped
+          .split(/\s*,\s*(?:dan\s+|&\s*)?|\s+(?:dan|&)\s+/i)
+          .map((p) => p.trim())
+          .filter(Boolean);
+        const taglineRx =
+          /\b(?:mah|\d+w|esim|magsafe|kipas|tipis|mewah|canggih|tangguh|badak|kencang|irit|spesial|nonton|ringan|terjangkau|fitur|review|smartwatch|spotify|apple\s+music|youtube\s+music|episode|selipin|mulut|murah|bagus|awet|kenceng|jujur|lengkap|terbaru|terbaik|worth|keren|enak|mantap)\b/i;
+        const brandTokens = parts.map((p) => p.toLowerCase().split(/\s+/)[0]).filter((t) => t.length >= 2);
+        const sharedBrand = brandTokens.some((t, i) => brandTokens.indexOf(t) !== i);
+        if (
+          parts.length >= 2 &&
+          parts.length <= 6 &&
+          sharedBrand &&
+          parts.every((p) => p.length >= 3 && p.length <= 55 && !taglineRx.test(p))
+        ) {
+          parts.forEach(pushProd);
+        }
+      }
+    }
+  }
+
+  return out.length >= 2 ? out.slice(0, 12) : [];
 }
 
 export function buildShopeeSearchKeyword(productName = '') {
@@ -681,7 +1008,11 @@ export function buildShopeeSearchKeyword(productName = '') {
   return s || String(productName || '').trim();
 }
 
-async function resolveArticleShopeeUrl({
+function buildSearchUrlForProduct(name) {
+  return `https://shopee.co.id/search?keyword=${encodeURIComponent(buildShopeeSearchKeyword(name))}`;
+}
+
+async function resolveArticleShopeeLinks({
   mainDescription = '',
   descriptionLinks = [],
   productName = '',
@@ -691,34 +1022,185 @@ async function resolveArticleShopeeUrl({
   subId = '',
   defaultSubId = 'webapp_tasyafarasya',
   slug = '',
+  detectedProducts = [],
 }) {
-  const candidate = selectBestShopeeCandidate(mainDescription, descriptionLinks, {
+  const candidates = extractShopeeCandidates(mainDescription, descriptionLinks, {
     productName,
     videoTitle,
     category,
-  });
-  let targetUrl = '';
-  let source = 'shopee_search';
-  if (candidate) {
-    const resolved = await resolveShopeeUrl(candidate);
-    if (resolved) {
-      targetUrl = resolved;
-      source = 'video_shopee';
+  }).slice(0, 20);
+
+  // Resolve candidates in parallel batches of 4
+  const resolvedList = [];
+  const seenOrigin = new Set();
+  for (let i = 0; i < candidates.length; i += 4) {
+    const chunk = candidates.slice(i, i + 4);
+    const results = await Promise.all(
+      chunk.map(async (c) => {
+        const originUrl = await resolveShopeeUrl(c.rawUrl, { allowGenericShortener: c.isGenericShortener });
+        return { ...c, originUrl };
+      })
+    );
+    for (const r of results) {
+      if (!r.originUrl || seenOrigin.has(r.originUrl)) continue;
+      seenOrigin.add(r.originUrl);
+      resolvedList.push(r);
     }
   }
-  if (!targetUrl) {
-    const kw = buildShopeeSearchKeyword(productName);
-    targetUrl = `https://shopee.co.id/search?keyword=${encodeURIComponent(kw)}`;
+
+  const prodTokens = tokenizeMatchWords(productName);
+  const titleTokens = tokenizeMatchWords(videoTitle);
+  const labeledResolved = resolvedList.filter((c) => Boolean(c.label));
+  const isMultiResolved = labeledResolved.length >= 2;
+  let primaryCandidate = null;
+  let bestScore = -1;
+  for (const c of resolvedList) {
+    if (prodTokens.length > 0 && c.matched === 0) {
+      if (isMultiResolved) continue;
+      if (c.isDirectProduct && c.labelWords.some((w) => !GENERIC_LABEL_WORD_RX.test(w))) {
+        const tMatch = scoreTokenMatch(titleTokens, c.label).matched;
+        if (tMatch === 0) continue;
+      }
+    }
+    if (c.score > bestScore) {
+      bestScore = c.score;
+      primaryCandidate = c;
+    }
   }
-  return {
-    affiliateUrl: wrapShopeeAffiliateUrl(targetUrl, shopeeAffiliateId, subId, {
-      defaultSubId,
-      category,
-      slug,
-    }),
-    source,
-    originUrl: targetUrl,
+  if (!primaryCandidate && resolvedList.length === 1) {
+    const only = resolvedList[0];
+    const sharesTitleTok = titleTokens.length > 0 && scoreTokenMatch(titleTokens, only.label).matched > 0;
+    if (!only.label || only.matched > 0 || sharesTitleTok) primaryCandidate = only;
+  }
+
+  let primaryOrigin = primaryCandidate?.originUrl || buildSearchUrlForProduct(productName);
+  let source = primaryCandidate ? 'video_shopee' : 'shopee_search';
+
+  const aiProds = Array.isArray(detectedProducts)
+    ? detectedProducts.map((p) => String(p || '').trim()).filter((p) => p.length >= 2).slice(0, 12)
+    : [];
+  const multiProds =
+    aiProds.length >= 2
+      ? aiProds
+      : extractMultiProductsFromText(videoTitle, mainDescription, productName, {
+          allowTitleHeuristics: labeledResolved.length < 2,
+        });
+
+  const items = [];
+  const usedOrigins = new Set();
+  const usedLabels = new Set();
+  const pushItem = (label, originUrl) => {
+    const cleanLbl = String(label || '').replace(/\s+/g, ' ').trim().slice(0, 100);
+    if (!cleanLbl || !originUrl) return;
+    const lblKey = cleanLbl.toLowerCase();
+    if (usedOrigins.has(originUrl) || usedLabels.has(lblKey)) return;
+    usedOrigins.add(originUrl);
+    usedLabels.add(lblKey);
+    items.push({ label: cleanLbl, originUrl });
   };
+
+  if (multiProds.length >= 2 || labeledResolved.length >= 2 || (labeledResolved.length === 1 && !primaryCandidate)) {
+    // 1. Match each detected product against labeled resolved description links
+    for (const pName of multiProds) {
+      const pToks = tokenizeMatchWords(pName);
+      let bestMatch = null;
+      let bestMatchScore = 0;
+      for (const c of labeledResolved) {
+        if (usedOrigins.has(c.originUrl)) continue;
+        const { matched, suffixPenalty } = scoreTokenMatch(pToks, c.label);
+        const sc = matched * 12 - suffixPenalty;
+        if (matched > 0 && sc > bestMatchScore) {
+          bestMatchScore = sc;
+          bestMatch = c;
+        }
+      }
+      if (bestMatch) {
+        const finalLbl = bestMatch.label.length > pName.length ? bestMatch.label : pName;
+        pushItem(finalLbl, bestMatch.originUrl);
+      } else {
+        pushItem(pName, buildSearchUrlForProduct(pName));
+      }
+    }
+
+    // 2. Append any remaining unmatched labeled resolved description links
+    for (const c of labeledResolved) {
+      if (!usedOrigins.has(c.originUrl)) {
+        pushItem(c.label, c.originUrl);
+      }
+    }
+
+    // 2b. Attach an unlabeled direct product link (e.g. primary video product) if not already matched
+    if (labeledResolved.length >= 2 && productName) {
+      const unlabeledDirect = resolvedList.find((c) => !c.label && c.isDirectProduct && !usedOrigins.has(c.originUrl));
+      const fullyMatched =
+        prodTokens.length > 0 &&
+        items.some((it) => scoreTokenMatch(prodTokens, it.label).matched === prodTokens.length);
+      if (unlabeledDirect && !fullyMatched) {
+        items.unshift({ label: String(productName).trim().slice(0, 100), originUrl: unlabeledDirect.originUrl });
+        usedOrigins.add(unlabeledDirect.originUrl);
+        if (!primaryCandidate || scoreTokenMatch(prodTokens, primaryCandidate.label).matched < prodTokens.length) {
+          primaryOrigin = unlabeledDirect.originUrl;
+          source = 'video_shopee';
+        }
+      }
+    }
+
+    // 3. Ensure primary productName is included if nothing in items matches it (e.g. Aune AR3000 case)
+    if (
+      productName &&
+      items.length >= 1 &&
+      !primaryCandidate &&
+      multiProds.length === 0 &&
+      !/\b(rekomendasi|kompilasi|battle|rangkaian|koleksi|haul|daftar|pilihan|terbaik|vs\.?)\b/i.test(productName)
+    ) {
+      const hasPrimaryMatch =
+        usedOrigins.has(primaryOrigin) ||
+        items.some((it) => {
+          const { matched, suffixPenalty } = scoreTokenMatch(prodTokens, it.label);
+          return prodTokens.length > 0 && matched >= Math.min(prodTokens.length, 2) && suffixPenalty === 0;
+        });
+      if (!hasPrimaryMatch) {
+        items.unshift({ label: String(productName).trim().slice(0, 100), originUrl: primaryOrigin });
+      }
+    }
+  }
+
+  // Drop search-only items whose tokens are a strict subset of a more specific item
+  const itemTokenSets = items.map((it) => new Set(tokenizeMatchWords(it.label)));
+  const dedupedItems = items.filter((it, idx) => {
+    if (!it.originUrl.includes('/search?keyword=')) return true;
+    const tokSet = itemTokenSets[idx];
+    if (tokSet.size === 0) return true;
+    return !itemTokenSets.some((other, oIdx) => {
+      if (oIdx === idx || other.size <= tokSet.size) return false;
+      for (const t of tokSet) {
+        if (!other.has(t)) return false;
+      }
+      return true;
+    });
+  });
+
+  const meta = { defaultSubId, category, slug };
+  const cappedItems = dedupedItems.length >= 2 ? dedupedItems.slice(0, 20) : [];
+  const affiliateLinks = cappedItems.map((it, idx) => {
+    const itemSubId = formatShopeeSubId(`${subId}_p${idx + 1}`, meta);
+    return {
+      label: it.label,
+      subId: itemSubId,
+      url: wrapShopeeAffiliateUrl(it.originUrl, shopeeAffiliateId, itemSubId, meta),
+    };
+  });
+
+  return {
+    affiliateUrl: wrapShopeeAffiliateUrl(primaryOrigin, shopeeAffiliateId, subId, meta),
+    affiliateLinks,
+    source,
+    originUrl: primaryOrigin,
+  };
+}
+
+async function resolveArticleShopeeUrl(opts) {
+  return resolveArticleShopeeLinks(opts);
 }
 
 async function fetchTopVideoComments(commentsToken, apiKey, maxCount = 12) {
@@ -773,7 +1255,7 @@ async function fetchExactVideoMeta(videoId, apiKey) {
       client: {
         clientName: 'WEB',
         clientVersion: '2.20261222.00.00',
-        hl: 'en',
+        hl: 'id',
         gl: 'ID',
         timeZone: 'Asia/Jakarta',
         utcOffsetMinutes: 420,
@@ -789,7 +1271,7 @@ async function fetchExactVideoMeta(videoId, apiKey) {
         method: 'POST',
         headers: {
           'User-Agent': UA,
-          'Accept-Language': 'en-US,en;q=0.9',
+          'Accept-Language': 'id-ID,id;q=0.9,en;q=0.8',
           'Content-Type': 'application/json',
         },
         body,
@@ -820,7 +1302,7 @@ async function fetchExactVideoMeta(videoId, apiKey) {
           o.videoSecondaryInfoRenderer?.attributedDescription;
         if (ad) {
           if (ad.content && String(ad.content).length > description.length) {
-            description = String(ad.content).slice(0, 4000);
+            description = String(ad.content).slice(0, 12000);
           }
           if (Array.isArray(ad.commandRuns) && ad.commandRuns.length > commandRuns.length) {
             commandRuns = ad.commandRuns;
@@ -1539,6 +2021,7 @@ async function buildDeterministicArticle(video, existingSlugs, existingProductNa
     image_alt: `Thumbnail video YouTube Tasya Farasya: ${productName}`,
     affiliate_url: shopeeRes.affiliateUrl,
     affiliate_url_source: shopeeRes.source,
+    affiliate_links_json: shopeeRes.affiliateLinks?.length > 1 ? JSON.stringify(shopeeRes.affiliateLinks) : '',
     sub_id: subId,
     tldr: ensureTldr(shortDesc, productName),
     highlights: [
@@ -1689,7 +2172,7 @@ function buildAiPrompt(video, mainDesc, categories = []) {
     `Judul video: ${video.title}`,
     `Tanggal: ${video.publishedAt}`,
     `Deskripsi & chapter video:\n${mainDesc || '(deskripsi kosong)'}${commentLines}`,
-    'Format: highlights (5 poin), pros (3 poin), cons (2-3 poin), score (7.0-9.5), price_idr (estimasi realistis Rupiah bulat), verdict_badge (maks 3 kata tanpa tahun).',
+    'Format: highlights (5 poin), pros (3 poin), cons (2-3 poin), score (7.0-9.5), price_idr (estimasi realistis Rupiah bulat), verdict_badge (maks 3 kata tanpa tahun), products (opsional: jika video membahas/membandingkan lebih dari 1 produk spesifik yang dibeli terpisah seperti battle, haul, daftar rekomendasi, atau seri produk berbeda, isi array berisi nama bersih tiap produk maks. 12; jika hanya 1 produk, isi [product_name]).',
   ].filter(Boolean).join('\n');
 }
 
@@ -1721,7 +2204,7 @@ async function finalizeAiArticleData({
     : classifyArticleCategory(`${productName} ${video.title}`, priceIdr, cats);
   const score = Math.min(9.8, Math.max(6.0, Number(data.score) || 8.4)).toFixed(1);
   const subId = `${defaultSubId}_${category.replace(/-/g, '')}_${slug.replace(/-/g, '').slice(0, 12)}`;
-  const shopeeRes = await resolveArticleShopeeUrl({
+  const shopeeRes = await resolveArticleShopeeLinks({
     mainDescription: mainDesc,
     descriptionLinks: video.descriptionLinks || [],
     productName,
@@ -1731,6 +2214,7 @@ async function finalizeAiArticleData({
     subId,
     defaultSubId,
     slug,
+    detectedProducts: Array.isArray(data.products) ? data.products : [],
   });
 
   const cleanBrandRaw = cleanAiText(data.brand);
@@ -1770,6 +2254,7 @@ async function finalizeAiArticleData({
     image_alt: `Thumbnail video YouTube Tasya Farasya: ${productName}`,
     affiliate_url: shopeeRes.affiliateUrl,
     affiliate_url_source: shopeeRes.source,
+    affiliate_links_json: shopeeRes.affiliateLinks?.length > 1 ? JSON.stringify(shopeeRes.affiliateLinks) : '',
     ai_model: aiModel,
     ai_mode: aiMode,
     sub_id: subId,
@@ -1819,6 +2304,7 @@ async function generateArticleWithGemini(
         type: 'object',
         additionalProperties: { type: 'string' },
       },
+      products: { type: 'array', items: { type: 'string' } },
     },
     required: [
       'title',
@@ -1847,7 +2333,7 @@ async function generateArticleWithGemini(
     schema,
   };
 
-  const jsonFallbackPrompt = `${prompt}\n\nKembalikan HANYA objek JSON valid tanpa teks tambahan atau markdown fence, dengan kunci: title, product_name, brand, category (${allowedSlugs.join('|')}), price_idr (integer), score (number), verdict_badge, tldr, highlights (array 5 string), pros (array 3 string), cons (array 2-3 string), buy_if, skip_if, specs (object key-value string).`;
+  const jsonFallbackPrompt = `${prompt}\n\nKembalikan HANYA objek JSON valid tanpa teks tambahan atau markdown fence, dengan kunci: title, product_name, brand, category (${allowedSlugs.join('|')}), price_idr (integer), score (number), verdict_badge, tldr, highlights (array 5 string), pros (array 3 string), cons (array 2-3 string), buy_if, skip_if, specs (object key-value string), products (opsional array string).`;
 
   let parsedData = null;
   let usedModel = '';
@@ -2013,7 +2499,7 @@ async function generateArticleWithExternalLlm(
   const allowedSlugs = categories.map((c) => c.slug);
   const mainDesc = String(video.mainDescription || video.description || '').slice(0, 3500);
   const youtubeUrl = `https://www.youtube.com/watch?v=${video.videoId}`;
-  const prompt = `${buildAiPrompt(video, mainDesc, categories)}\n\nKembalikan HANYA objek JSON valid tanpa markdown dengan kunci wajib: title, product_name, brand, category (${allowedSlugs.join('|')}), price_idr (integer), score (number), verdict_badge, tldr, highlights (array 5 string), pros (array 3 string), cons (array 2-3 string), buy_if, skip_if, specs (object key-value string).`;
+  const prompt = `${buildAiPrompt(video, mainDesc, categories)}\n\nKembalikan HANYA objek JSON valid tanpa markdown dengan kunci wajib: title, product_name, brand, category (${allowedSlugs.join('|')}), price_idr (integer), score (number), verdict_badge, tldr, highlights (array 5 string), pros (array 3 string), cons (array 2-3 string), buy_if, skip_if, specs (object key-value string), products (opsional array string).`;
 
   let lastErr = null;
   let sawQuotaError = false;
@@ -2224,6 +2710,96 @@ async function runSyncDates(csvRows, queue) {
   }
 }
 
+async function runSyncLinks(csvRows) {
+  const settings = await fetchRemoteSiteSettings();
+  const shopeeAffiliateId =
+    settings.shopeeAffiliateId || String(process.env.SHOPEE_AFFILIATE_ID || '').trim();
+  const defaultSubId = settings.defaultSubId || 'webapp_tasyafarasya';
+  let cachedApiKey = '';
+  const getApiKey = async () => {
+    if (!cachedApiKey) cachedApiKey = await fetchInnertubeApiKey();
+    return cachedApiKey;
+  };
+
+  let checked = 0;
+  let directUpgraded = 0;
+  let multiProductCount = 0;
+  let failed = 0;
+
+  for (const row of csvRows) {
+    const vid = extractYouTubeId(row.youtube_url);
+    if (!vid) {
+      if (shopeeAffiliateId && row.affiliate_url) {
+        row.affiliate_url = wrapShopeeAffiliateUrl(row.affiliate_url, shopeeAffiliateId, row.sub_id, {
+          defaultSubId,
+          category: row.category,
+          slug: row.slug,
+        });
+      }
+      continue;
+    }
+    checked += 1;
+    const prevUrl = String(row.affiliate_url || '').trim();
+    const prevWasSearch = /shopee\.co\.id(?:%2f|\/)search/i.test(prevUrl) || !prevUrl;
+    try {
+      const apiKey = await getApiKey();
+      const meta = await fetchExactVideoMeta(vid, apiKey);
+      const detectedProducts = extractMultiProductsFromText(row.youtube_title, meta.mainDescription, row.product_name);
+      const res = await resolveArticleShopeeLinks({
+        mainDescription: meta.mainDescription,
+        descriptionLinks: meta.descriptionLinks || [],
+        productName: row.product_name,
+        videoTitle: row.youtube_title,
+        category: row.category,
+        shopeeAffiliateId,
+        subId: row.sub_id,
+        defaultSubId,
+        slug: row.slug,
+        detectedProducts,
+      });
+
+      if (res.source === 'video_shopee') {
+        if (prevWasSearch || res.affiliateUrl !== prevUrl) directUpgraded += 1;
+        row.affiliate_url = res.affiliateUrl;
+      } else if (prevWasSearch) {
+        row.affiliate_url = res.affiliateUrl;
+      } else if (shopeeAffiliateId) {
+        row.affiliate_url = wrapShopeeAffiliateUrl(prevUrl, shopeeAffiliateId, row.sub_id, {
+          defaultSubId,
+          category: row.category,
+          slug: row.slug,
+        });
+      }
+
+      if (res.affiliateLinks.length > 1) {
+        row.affiliate_links_json = JSON.stringify(res.affiliateLinks);
+        multiProductCount += 1;
+        console.log(`[sync-links] MULTI ${row.slug} (${vid}): ${res.affiliateLinks.length} produk (src=${res.source})`);
+      } else {
+        row.affiliate_links_json = '';
+        console.log(`[sync-links] OK ${row.slug} (${vid}): src=${res.source}${res.source === 'video_shopee' && prevWasSearch ? ' [UPGRADED]' : ''}`);
+      }
+      await new Promise((r) => setTimeout(r, 120));
+    } catch (err) {
+      failed += 1;
+      console.warn(`[sync-links] ERROR ${row.slug} (${vid}): ${err.message}`);
+      if (shopeeAffiliateId && !prevWasSearch) {
+        row.affiliate_url = wrapShopeeAffiliateUrl(prevUrl, shopeeAffiliateId, row.sub_id, {
+          defaultSubId,
+          category: row.category,
+          slug: row.slug,
+        });
+      }
+    }
+  }
+
+  await fs.writeFile(CSV_PATH, serializeCsv(CSV_HEADERS, csvRows), 'utf8');
+  console.log(
+    `[sync-links] Selesai: checked=${checked}, directUpgraded=${directUpgraded}, multiProductCount=${multiProductCount}, failed=${failed}.`
+  );
+  if (failed > 0 && checked > 0 && failed === checked) process.exitCode = 1;
+}
+
 export function resolveTriggerMeta({ eventName = '', sourceInput = '', hasForceFlag = false } = {}) {
   const ev = String(eventName || '').trim();
   const isCron = ev === 'schedule' || (ev === 'workflow_dispatch' && String(sourceInput || '').trim().toLowerCase() === 'cron');
@@ -2239,6 +2815,7 @@ async function main() {
   const args = new Set(rawArgs);
   const initOnly = args.has('--init-queue');
   const syncDatesOnly = args.has('--sync-dates');
+  const syncLinksOnly = args.has('--sync-links');
   const dryRun = args.has('--dry-run');
   const { trigger: runTrigger, forceRun } = resolveTriggerMeta({
     eventName: process.env.GITHUB_EVENT_NAME,
@@ -2252,6 +2829,10 @@ async function main() {
 
   if (syncDatesOnly) {
     await runSyncDates(csvRows, queue);
+    return;
+  }
+  if (syncLinksOnly) {
+    await runSyncLinks(csvRows);
     return;
   }
 

@@ -176,6 +176,7 @@ const SHOPEE_STRIP_KEYS = new Set([
   'exp_group',
   'extraparams',
   '__mobile__',
+  'v4',
 ]);
 
 function cleanSubSlot(val) {
@@ -202,7 +203,7 @@ export function formatShopeeSubId(
   return built || 'webapp_tasyafarasya';
 }
 
-export function cleanShopeeOriginUrl(candidate) {
+export function cleanShopeeOriginUrl(candidate, _depth = 0) {
   let u;
   try {
     u = new URL(String(candidate ?? '').trim());
@@ -214,9 +215,13 @@ export function cleanShopeeOriginUrl(candidate) {
   if (host !== 'shopee.co.id' && host !== 'www.shopee.co.id' && host !== 'm.shopee.co.id') {
     return '';
   }
-  if (/^\/universal-link\/product\//i.test(u.pathname)) {
+  if (_depth < 1 && u.pathname === '/buyer/login' && u.searchParams.get('next')) {
+    return cleanShopeeOriginUrl(u.searchParams.get('next'), _depth + 1);
+  }
+  if (/^\/universal-link\//i.test(u.pathname)) {
     u.pathname = u.pathname.replace(/^\/universal-link/i, '');
-  } else if (/^\/opaanlp\/(\d+)\/(\d+)/i.test(u.pathname)) {
+  }
+  if (/^\/opaanlp\/(\d+)\/(\d+)/i.test(u.pathname)) {
     u.pathname = u.pathname.replace(/^\/opaanlp\/(\d+)\/(\d+).*/i, '/product/$1/$2');
   }
   for (const key of Array.from(u.searchParams.keys())) {
@@ -319,6 +324,13 @@ export function validateProductCompliance(item) {
   const affiliateUrl = String(item.affiliateUrl ?? item.affiliate_url ?? '').trim();
   if (!isValidHttpsUrl(affiliateUrl)) {
     reasons.push('URL afiliasi wajib menggunakan HTTPS yang valid');
+  }
+  if (Array.isArray(item.affiliateLinks) && item.affiliateLinks.length > 0) {
+    for (const entry of item.affiliateLinks) {
+      if (!isValidHttpsUrl(String(entry?.url ?? '').trim())) {
+        reasons.push(`URL afiliasi produk "${entry?.label || 'tanpa label'}" wajib HTTPS yang valid`);
+      }
+    }
   }
 
   const textToScan = [
@@ -428,6 +440,33 @@ function parseSpecsJson(val) {
   }
 }
 
+function parseAffiliateLinksJson(val) {
+  let list = [];
+  if (Array.isArray(val)) {
+    list = val;
+  } else {
+    const raw = String(val ?? '').trim();
+    if (!raw) return [];
+    try {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) list = parsed;
+    } catch {
+      return [];
+    }
+  }
+  const out = [];
+  for (const entry of list) {
+    if (!entry || typeof entry !== 'object') continue;
+    const label = String(entry.label ?? '').replace(/\s+/g, ' ').trim().slice(0, 100);
+    const url = String(entry.url ?? '').trim();
+    const subId = String(entry.subId ?? entry.sub_id ?? '').trim().slice(0, 80);
+    if (!label || !isValidHttpsUrl(url)) continue;
+    out.push({ label, url, subId });
+    if (out.length >= 20) break;
+  }
+  return out;
+}
+
 function parseNumber(val, fallback = 0) {
   const num = Number(String(val ?? '').replace(/[^0-9.-]/g, ''));
   return Number.isFinite(num) ? num : fallback;
@@ -462,6 +501,7 @@ function normalizeRow(raw, config) {
     image: rawImage || (ytId ? `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg` : ''),
     imageAlt: String(raw.image_alt ?? raw.imageAlt ?? raw.product_name ?? '').trim(),
     affiliateUrl: String(raw.affiliate_url ?? raw.affiliateUrl ?? '').trim(),
+    affiliateLinks: parseAffiliateLinksJson(raw.affiliate_links_json ?? raw.affiliateLinks),
     subId: String(raw.sub_id ?? raw.subId ?? defaultSubId).trim(),
     tldr: String(raw.tldr ?? '').trim(),
     highlights: Array.isArray(raw.highlights) ? raw.highlights : parsePipeList(raw.highlights),
@@ -774,17 +814,25 @@ async function main() {
   const mergedBySlug = new Map();
   const rejected = [];
 
+  const wrapItemAffLinks = (item) => {
+    const meta = { defaultSubId: activeDefaultSubId, category: item.category, slug: item.slug };
+    item.affiliateUrl = wrapShopeeAffiliateUrl(item.affiliateUrl, activeShopeeAffiliateId, item.subId, meta);
+    if (Array.isArray(item.affiliateLinks) && item.affiliateLinks.length > 0) {
+      item.affiliateLinks = item.affiliateLinks.map((entry, idx) => {
+        const entrySubId = formatShopeeSubId(entry.subId || `${item.subId}_p${idx + 1}`, meta);
+        return {
+          ...entry,
+          subId: entrySubId,
+          url: wrapShopeeAffiliateUrl(entry.url, activeShopeeAffiliateId, entrySubId, meta),
+        };
+      });
+    }
+  };
+
   for (const raw of rawRows) {
     const item = normalizeRow(raw, config);
     if (fsOverlay.hiddenSlugs.has(item.slug)) continue;
-    if (affWrapActive) {
-      item.affiliateUrl = wrapShopeeAffiliateUrl(
-        item.affiliateUrl,
-        activeShopeeAffiliateId,
-        item.subId,
-        { defaultSubId: activeDefaultSubId, category: item.category, slug: item.slug }
-      );
-    }
+    if (affWrapActive) wrapItemAffLinks(item);
     const check = validateProductCompliance(item);
     if (!check.valid) {
       rejected.push({ name: item.productName || raw.slug || '(tanpa nama)', reasons: check.reasons });
@@ -800,14 +848,10 @@ async function main() {
     if (prev && (!item.specs || Object.keys(item.specs).length === 0)) {
       item.specs = prev.specs || {};
     }
-    if (affWrapActive) {
-      item.affiliateUrl = wrapShopeeAffiliateUrl(
-        item.affiliateUrl,
-        activeShopeeAffiliateId,
-        item.subId,
-        { defaultSubId: activeDefaultSubId, category: item.category, slug: item.slug }
-      );
+    if (prev && (!item.affiliateLinks || item.affiliateLinks.length === 0)) {
+      item.affiliateLinks = prev.affiliateLinks || [];
     }
+    if (affWrapActive) wrapItemAffLinks(item);
     const check = validateProductCompliance(item);
     if (!check.valid) {
       rejected.push({ name: item.productName || raw.slug || '(tanpa nama)', reasons: check.reasons });

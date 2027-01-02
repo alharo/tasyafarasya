@@ -21,6 +21,9 @@ import {
   parseJsonFromModelOutput,
   parseRelativeDateWib,
   resolveTriggerMeta,
+  cleanProductLinkLabel,
+  extractMultiProductsFromText,
+  extractShopeeCandidates,
   selectBestShopeeCandidate,
 } from './auto-publish-tasyafarasya.mjs';
 import { buildIcoFromPng, buildRobotsTxt, formatReviewTitle, resolveActiveCategories, resolveSiteMeta } from './build.mjs';
@@ -105,6 +108,9 @@ function testVideoDateParsing() {
   assert.notEqual(parseRelativeDateWib('3 bln lalu', fixedNow), '2026-12-29');
   assert.notEqual(parseRelativeDateWib('1 thn lalu', fixedNow), '2026-12-29');
   assert.notEqual(parseRelativeDateWib('2 mgg lalu', fixedNow), '2026-12-29');
+  assert.equal(parseEnglishDateToIso('12 Nov 2026'), '2026-11-12');
+  assert.equal(parseEnglishDateToIso('21 Agu 2026'), '2026-08-21');
+  assert.equal(parseEnglishDateToIso('Telah tayang perdana pada 24 Des 2023'), '2023-12-24');
   console.log('[verify] OK: Unit test parsing tanggal YouTube WIB (8 skenario)');
 }
 
@@ -114,7 +120,43 @@ function testShopeeCleaningAndExtraction() {
   assert.equal(cleanShopeeOriginUrl(dirtyUniv), 'https://shopee.co.id/product/1568183210/49272345069', 'Harus bersihkan param pelacak & universal-link');
   const dirtyOpa = 'https://shopee.co.id/opaanlp/377464282/48769235674?__mobile__=1&exp_group=rollout&gads_t_sig=xyz';
   assert.equal(cleanShopeeOriginUrl(dirtyOpa), 'https://shopee.co.id/product/377464282/48769235674', 'Harus normalisasi /opaanlp/ ke /product/ dan hapus __mobile__');
+  const dirtyUnivOpa = 'https://shopee.co.id/universal-link/opaanlp/180536873/21486813261?__mobile__=1&mmp_pid=an_11350870421&v4=1';
+  assert.equal(cleanShopeeOriginUrl(dirtyUnivOpa), 'https://shopee.co.id/product/180536873/21486813261', 'Harus normalisasi /universal-link/opaanlp/ ke /product/ dan hapus v4');
+  const loginNext = 'https://shopee.co.id/buyer/login?next=' + encodeURIComponent('https://shopee.co.id/product/1/2?utm_source=x');
+  assert.equal(cleanShopeeOriginUrl(loginNext), 'https://shopee.co.id/product/1/2', 'Harus unwrap /buyer/login?next=');
   assert.equal(cleanShopeeOriginUrl('https://shopee.co.id/studioponsel?/'), 'https://shopee.co.id/studioponsel', 'Harus bersihkan akhiran ?/');
+
+  const otherAff = 'https://s.shopee.co.id/an_redir?origin_link=' + encodeURIComponent('https://shopee.co.id/product/1/2') + '&affiliate_id=11308940227&sub_id=other';
+  const replaced = new URL(wrapShopeeAffiliateUrl(otherAff, '11366240034', 'webapp_test'));
+  assert.equal(replaced.searchParams.get('affiliate_id'), '11366240034', 'Harus ganti affiliate_id lama');
+  assert.equal(replaced.searchParams.get('origin_link'), 'https://shopee.co.id/product/1/2');
+  assert.equal(cleanProductLinkLabel('1.\u2060 \u2060Mascara otwoo https://s.shopee.co.id/6zyh7k4Hbd'), 'Mascara otwoo');
+  assert.equal(cleanProductLinkLabel('Fiio EH11: https://s.shopee.co.id/20xoWMFUac | https://vt.tokopedia.com/t/abc'), 'Fiio EH11');
+  const bitlyCands = extractShopeeCandidates('Shopee: https://bit.ly/4jR3iF8\nTokopedia: https://bit.ly/4BJm8ns', [
+    { url: 'https://bit.ly/4jR3iF8', line: 'Shopee: https://bit.ly/4jR3iF8', start: 0 },
+    { url: 'https://bit.ly/4BJm8ns', line: 'Tokopedia: https://bit.ly/4BJm8ns', start: 31 },
+  ], { productName: 'HUAWEI MatePad Air Z' });
+  assert.equal(bitlyCands.length, 1);
+  assert.equal(bitlyCands[0].isGenericShortener, true);
+  assert.equal(extractMultiProductsFromText('REVIEW UNO CAT POUCH, UNO CAT CANNED, DAN UNO CAT CREAMY TREATS! | Radiokucing #220', '').length, 3);
+  assert.equal(extractMultiProductsFromText('BATTLE CAT FOOD : CATTIE CARE VS CATTIE CARE BEAUTY | Radiokucing #209', '').length, 2);
+  assert.deepEqual(extractMultiProductsFromText('REVIEW SNACK KUCING DENGAN BENTUK UNIK! KANIVA SOFT BAR!', ''), []);
+  // Regression tests: generic headings, typos, embedded numbering, vs/tagline filters
+  assert.equal(cleanProductLinkLabel('Shoope : https://shopee.co.id/x-i.1.2'), '');
+  assert.equal(cleanProductLinkLabel('OS Shopee : https://shopee.co.id/acer.official.id'), '');
+  assert.equal(cleanProductLinkLabel('Link Pembelian: https://shopee.co.id/product/1/2'), '');
+  assert.equal(cleanProductLinkLabel('Informasi pembelian produk HAYLOU beserta kode voucher (terbatas)： https://s.shopee.co.id/abc'), '');
+  assert.equal(cleanProductLinkLabel('HAYLOU Watch 4S Link : https://s.shopee.co.id/abc'), 'HAYLOU Watch 4S');
+  assert.equal(cleanProductLinkLabel('vs Earfun Tune Pro: https://s.shopee.co.id/abc'), 'Earfun Tune Pro');
+  assert.equal(cleanProductLinkLabel('Earfun Wave Pro - (earpads replacement: https://tokped | https://s.shopee.co.id/abc'), 'Earfun Wave Pro');
+  assert.equal(cleanProductLinkLabel('Here is a list! 1. Otwoo Mascara https://s.shopee.co.id/abc'), 'Otwoo Mascara');
+  assert.deepEqual(extractMultiProductsFromText('Makin Tipis, Premium, dan Canggih dengan Fitur AI! - HUAWEI MatePad Air (2026)', ''), []);
+  assert.deepEqual(extractMultiProductsFromText('PARFUME RACIKAN VS ASLI BLIND TEST!', ''), []);
+  assert.deepEqual(extractMultiProductsFromText('Baseus BP1 Ultra vs TWS Under 500ribu lainnya', ''), []);
+  assert.deepEqual(extractMultiProductsFromText('Nyobain Macbook 13juta vs 200 Juta', ''), []);
+  // Uno Cat Pouch / makeup pouch / IEM cable must NOT be skipped on non-gadget repos
+  assert.equal(extractShopeeCandidates('Uno Cat Pouch: https://s.shopee.co.id/abc', [{ url: 'https://s.shopee.co.id/abc', line: 'Uno Cat Pouch: https://s.shopee.co.id/abc', start: 0 }], { productName: 'Uno Cat Pouch', category: 'wet-food' }).length, 1);
+
 
   // selectBestShopeeCandidate: prefer iQOO 16 over iQOO 16s
   const iqooDesc = 'Beli iQOO 16 di sini:\niQOO 16: https://id.shp.ee/6PSQNCx1\niQOO 16s: https://id.shp.ee/zTigEMMg\n\nBarang bekas review: https://shopee.co.id/bekas';
@@ -686,6 +728,17 @@ async function checkPages() {
         assert.ok(faqLd && faqLd.mainEntity?.length === 3, `${rel}: FAQPage wajib 3 pertanyaan`);
       }
       assert.ok(bcLd && bcLd.itemListElement?.length === 3, `${rel}: BreadcrumbList review wajib 3 level`);
+      if (Array.isArray(art?.affiliateLinks) && art.affiliateLinks.length > 1) {
+        assert.ok(html.includes('id="produk-shopee"'), `${rel}: wajib #produk-shopee untuk multi-produk`);
+        assert.ok(html.includes('<ul class="prod-links" role="list">'), `${rel}: daftar produk wajib role="list"`);
+        const prodBtns = html.match(/<a\b[^>]*data-prod-link="\d+"[^>]*>/gi) ?? [];
+        assert.equal(prodBtns.length, art.affiliateLinks.length, `${rel}: jumlah tombol data-prod-link (${prodBtns.length}) != affiliateLinks (${art.affiliateLinks.length})`);
+        for (const btn of prodBtns) {
+          assert.match(btn, /rel="sponsored nofollow noopener noreferrer"/, `${rel}: rel tombol produk salah`);
+          assert.match(btn, /target="_blank"/, `${rel}: target="_blank" tombol produk wajib ada`);
+          assert.match(btn, /aria-label="Cek Shopee — [^"]+"/, `${rel}: aria-label tombol produk wajib ada`);
+        }
+      }
     }
 
     if (rel.startsWith('kategori/')) {

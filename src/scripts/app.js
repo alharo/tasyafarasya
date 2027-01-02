@@ -40,7 +40,7 @@
   function safeUrl(u) {
     return typeof u === 'string' && /^https:\/\//i.test(u.trim()) ? u.trim() : '';
   }
-  const STRIP_QS = new Set(['sp_atk', 'xptdk', 'uls_trackid', 'c', 'pid', 'affiliate_id', 'sub_id', 'mmp_pid', 'd_id', 'smtt', 'deep_and_web', 'exp_group', 'extraparams', '__mobile__']);
+  const STRIP_QS = new Set('sp_atk,xptdk,uls_trackid,c,pid,affiliate_id,sub_id,mmp_pid,d_id,smtt,deep_and_web,exp_group,extraparams,__mobile__,v4'.split(','));
   const cleanSlot = (v) => String(v ?? '').trim().replace(/[^a-zA-Z0-9_]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 45);
   function formatShopeeSubId(subId, meta = {}) {
     const raw = String(subId ?? '').trim();
@@ -56,8 +56,8 @@
       if (u.protocol !== 'https:') return '';
       const h = u.hostname.toLowerCase();
       if (h !== 'shopee.co.id' && h !== 'www.shopee.co.id' && h !== 'm.shopee.co.id') return '';
-      if (/^\/universal-link\/product\//i.test(u.pathname)) u.pathname = u.pathname.replace(/^\/universal-link/i, '');
-      else if (/^\/opaanlp\/(\d+)\/(\d+)/i.test(u.pathname)) u.pathname = u.pathname.replace(/^\/opaanlp\/(\d+)\/(\d+).*/i, '/product/$1/$2');
+      if (/^\/universal-link\//i.test(u.pathname)) u.pathname = u.pathname.replace(/^\/universal-link/i, '');
+      if (/^\/opaanlp\/(\d+)\/(\d+)/i.test(u.pathname)) u.pathname = u.pathname.replace(/^\/opaanlp\/(\d+)\/(\d+).*/i, '/product/$1/$2');
       for (const k of Array.from(u.searchParams.keys())) {
         const lk = k.toLowerCase();
         if (lk.startsWith('utm_') || lk.startsWith('gads_') || lk.startsWith('af_') || STRIP_QS.has(lk) || ((k === '/' || k === '') && !u.searchParams.get(k))) u.searchParams.delete(k);
@@ -749,7 +749,7 @@
           changed = true;
           if (pageSlug === item.slug && safeUrl(item.affiliateUrl)) {
             const nextAff = resolveAffUrl(item.affiliateUrl, item.subId, item.category, item.slug);
-            qsa(`[data-affiliate-link="true"][data-slug="${CSS.escape(item.slug)}"]`).forEach((a) => {
+            qsa(`[data-affiliate-link="true"][data-slug="${CSS.escape(item.slug)}"]:not([data-prod-link])`).forEach((a) => {
               a.href = nextAff;
               if (item.subId) a.setAttribute('data-sub-id', item.subId);
             });

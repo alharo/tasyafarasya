@@ -846,6 +846,7 @@ async function build() {
           image: a.image,
           imageAlt: a.imageAlt,
           affiliateUrl: a.affiliateUrl,
+          affiliateLinks: Array.isArray(a.affiliateLinks) ? a.affiliateLinks : [],
           subId: a.subId,
           tldr: a.tldr,
           highlights: a.highlights,
@@ -1140,6 +1141,24 @@ async function build() {
     const cleanPros = (a.pros || []).map((x) => String(x || '').trim()).filter(Boolean);
     const cleanCons = (a.cons || []).map((x) => String(x || '').trim()).filter(Boolean);
     const ytId = extractYouTubeId(a.youtubeUrl);
+    const prodLinks = Array.isArray(a.affiliateLinks) && a.affiliateLinks.length > 1 ? a.affiliateLinks : [];
+    const multiProd = prodLinks.length > 1;
+    const prodLinksSection = multiProd
+      ? `
+          <section id="produk-shopee" class="block prod-links-block" aria-labelledby="produk-shopee-heading">
+            <h2 id="produk-shopee-heading">Cek Shopee per Produk (${prodLinks.length})</h2>
+            <ul class="prod-links" role="list">
+              ${prodLinks
+                .map(
+                  (p, idx) => `<li class="prod-item">
+                <span class="prod-name">${esc(p.label)}</span>
+                <a class="btn btn-primary btn-sm" href="${esc(p.url)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-prod-link="${idx + 1}" data-slug="${esc(a.slug)}" data-sub-id="${esc(p.subId || a.subId)}" data-category="${esc(a.category)}" aria-label="Cek Shopee — ${esc(p.label)}">Cek Shopee &rarr;</a>
+              </li>`
+                )
+                .join('\n              ')}
+            </ul>
+          </section>`
+      : '';
 
     const body = `
       <div class="container">
@@ -1183,7 +1202,11 @@ async function build() {
               </div>
             </div>
             <div class="watch-actions">
-              <a class="btn btn-primary" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Cek Harga di Shopee &rarr;</a>
+              ${
+                multiProd
+                  ? `<a class="btn btn-primary" href="#produk-shopee">Cek ${prodLinks.length} Produk di Shopee &darr;</a>`
+                  : `<a class="btn btn-primary" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Cek Harga di Shopee &rarr;</a>`
+              }
               <button type="button" class="btn btn-compare" data-compare-toggle="${esc(a.slug)}" aria-pressed="false">Bandingkan</button>
               <a class="btn btn-secondary btn-sm" href="/bandingkan">Semua Tabel</a>
             </div>
@@ -1197,6 +1220,7 @@ async function build() {
             <p class="verdict-tldr">${esc(a.tldr)}</p>
             <p class="disclaimer-inline">Harga &amp; stok dapat berubah sewaktu-waktu di ${esc(a.sellerTier)} / toko resmi Shopee. Tautan mengandung afiliasi tanpa biaya tambahan bagi pembeli.</p>
           </section>
+          ${prodLinksSection}
 
           <section class="block">
             <h2>5 Poin Inti Review</h2>
@@ -1264,7 +1288,11 @@ async function build() {
               <strong>Tertarik dengan ${esc(a.productName)}?</strong>
               <p style="font-size:0.84rem; color:var(--ink-2);">Cek ketersediaan garansi resmi dan promo voucher aktif hari ini.</p>
             </div>
-            <a class="btn btn-primary" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Buka di Shopee &rarr;</a>
+            ${
+              multiProd
+                ? `<a class="btn btn-primary" href="#produk-shopee">Pilih ${prodLinks.length} Produk &uarr;</a>`
+                : `<a class="btn btn-primary" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Buka di Shopee &rarr;</a>`
+            }
           </section>
 
           ${
@@ -1303,7 +1331,11 @@ async function build() {
         <span class="mobile-buy-name">${esc(a.productName)}</span>
         <span class="mobile-buy-price">${esc(a.priceLabel)}</span>
       </div>
-      <a class="btn btn-primary btn-sm" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Cek Shopee &rarr;</a>
+      ${
+        multiProd
+          ? `<a class="btn btn-primary btn-sm" href="#produk-shopee">Cek ${prodLinks.length} Produk &darr;</a>`
+          : `<a class="btn btn-primary btn-sm" href="${esc(a.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-link="true" data-slug="${esc(a.slug)}" data-sub-id="${esc(a.subId)}" data-category="${esc(a.category)}">Cek Shopee &rarr;</a>`
+      }
     </div>`;
 
     const articleLd = {
