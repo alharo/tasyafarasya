@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T08:36:27.381Z",
+  "lastSyncedAt": "2027-01-02T09:36:03.174Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Tasya Farasya Approved",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 56,
+  "totalArticles": 57,
   "articles": [
     {
       "slug": "unboxing-ysl-advent-calendar-2026",
@@ -2969,6 +2969,53 @@
         "Jenis": "Body Mist",
         "Harga": "Rp100.000",
         "Varian Unggulan": "Red Velvet, One Wish, Masky Chic"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "yves-saint-laurent-black-opium",
+      "title": "Review Parfum Yves Saint Laurent Black Opium Asli Vs Palsu",
+      "productName": "Yves Saint Laurent Black Opium",
+      "brand": "Yves Saint Laurent",
+      "category": "parfum",
+      "priceIdr": 2500000,
+      "priceLabel": "~Rp 2,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Wajib Cek Keaslian",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2023-03-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B7ryIqEJAJk",
+      "youtubeTitle": "REAL VS FAKE LADY DIOR 70JT VS 6JT",
+      "image": "yves-saint-laurent-black-opium.webp",
+      "imageAlt": "Thumbnail video YouTube Tasya Farasya: Yves Saint Laurent Black Opium",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DYves%2520Saint%2520Laurent%2520Black%2520Opium&affiliate_id=11366240034&sub_id=webapp_tasyafarasya_parfum_yvessaintlau",
+      "affiliateLinks": [],
+      "subId": "webapp_tasyafarasya_parfum_yvessaintlau",
+      "tldr": "Uji keaslian parfum Yves Saint Laurent Black Opium menunjukkan perbedaan aroma kopi yang kuat pada produk asli dan aroma plastik pada produk palsu.",
+      "highlights": [
+        "Pengujian buta untuk membedakan parfum asli dan palsu",
+        "Parfum asli memiliki aroma kopi yang khas dan mendalam",
+        "Produk palsu terdeteksi dari aroma kimia atau plastik yang menyengat",
+        "Tekstur minyak dan botol menjadi indikator tambahan keaslian",
+        "Pentingnya mengenali aroma otentik sebelum membeli parfum mewah"
+      ],
+      "pros": [
+        "Aroma kopi yang kaya dan tahan lama pada varian asli",
+        "Kemasan dan detail botol produk asli sangat rapi",
+        "Membantu konsumen agar tidak tertipu produk tiruan"
+      ],
+      "cons": [
+        "Produk palsu semakin mirip secara visual dengan aslinya",
+        "Perbedaan aroma bisa sulit dibedakan bagi pemula"
+      ],
+      "buyIf": "Anda ingin memastikan membeli parfum Yves Saint Laurent Black Opium yang 100% original.",
+      "skipIf": "Anda sudah sangat ahli membedakan parfum tanpa perlu tes aroma.",
+      "specs": {
+        "Tipe Produk": "Parfum Wanita",
+        "Aroma Utama": "Kopi dan Vanila",
+        "Indikator Palsu": "Tercium Bau Plastik"
       },
       "featured": false,
       "status": "publish"
