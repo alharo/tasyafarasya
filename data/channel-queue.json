@@ -3,8 +3,8 @@
   "channelHandle": "@tasyafarasya25",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2027-01-01T06:51:05.332Z",
-  "lastRunAt": "2027-01-02T05:36:21.177Z",
-  "lastResult": "published:mop-eye-series",
+  "lastRunAt": "2027-01-02T06:36:10.499Z",
+  "lastResult": "published:make-over-powerstay-24h-matte-powder-foundation",
   "processedIds": [
     "hmQQhTkJB9g",
     "sA4pp9HUNfg",
@@ -58,7 +58,8 @@
     "tlChPNnEHnc",
     "GAzb5SSWAz0",
     "pFbUBTzeDTI",
-    "g59sS1S6iag"
+    "g59sS1S6iag",
+    "o8FDPuEHphM"
   ],
   "skippedIds": [
     "vyrd_dD14Pk",
@@ -886,6 +887,24 @@
       "title": "Jangan Asal Pilih Nama Anak ! - Habib Syahdu #Talksya Eps.9",
       "reason": "non_beauty_video",
       "at": "2027-01-02T05:36:10.403Z"
+    },
+    {
+      "videoId": "Mh_QOoFh88A",
+      "title": "ELOI COCO GABISA DIEM",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T06:36:02.220Z"
+    },
+    {
+      "videoId": "-pIVPhJGx-E",
+      "title": "Truth or drink with rachel vennya",
+      "reason": "no_beauty_product_signal",
+      "at": "2027-01-02T06:36:02.221Z"
+    },
+    {
+      "videoId": "eAlo_75ElCg",
+      "title": "BONGKAR MAKEUP BIKIN PUYENGGGG! skalian giveaway!",
+      "reason": "non_beauty_video",
+      "at": "2027-01-02T06:36:02.222Z"
     }
   ],
   "videos": [
@@ -2618,11 +2637,11 @@
     {
       "videoId": "o8FDPuEHphM",
       "title": "KELAS MAKEUP ! - belajar tirusin pipi chubby",
-      "publishedAt": "2024-01-02",
-      "publishedText": "3 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2023-04-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 939,
-      "description": ""
+      "description": "Thankyou so much guys!\nFind me on ig @tasyafarasya"
     },
     {
       "videoId": "WHYSYSwMXlg",
@@ -6569,6 +6588,44 @@
   ],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T06:36:10.499Z",
+      "trigger": "cron",
+      "runId": "53260964331",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 3,
+      "articles": [
+        {
+          "slug": "make-over-powerstay-24h-matte-powder-foundation",
+          "productName": "Make Over Powerstay 24H Matte Powder Foundation",
+          "videoId": "o8FDPuEHphM",
+          "videoDate": "2023-04-15",
+          "category": "makeup",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Mh_QOoFh88A",
+          "title": "ELOI COCO GABISA DIEM",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "-pIVPhJGx-E",
+          "title": "Truth or drink with rachel vennya",
+          "reason": "no_beauty_product_signal"
+        },
+        {
+          "videoId": "eAlo_75ElCg",
+          "title": "BONGKAR MAKEUP BIKIN PUYENGGGG! skalian giveaway!",
+          "reason": "non_beauty_video"
+        }
+      ],
+      "message": "1 artikel diposting, 3 dilewati"
+    },
     {
       "at": "2027-01-02T05:36:21.177Z",
       "trigger": "cron",
